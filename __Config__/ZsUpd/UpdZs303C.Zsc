@@ -1,0 +1,23 @@
+//
+//	System Update
+//
+[FileInfo]
+Content=ZsUpd300
+Version=10.02.0002
+Date=2014.02.13
+Name=ZIMO System Update
+Code=300
+[/FileInfo]
+//--------------------------	Modul
+[Step]
+Num=1
+Type=ZS300LPC2478
+Name=Zs300C, LPC2478
+File=Zs300C.Bin
+[/Step]
+[Step]
+Num=2
+Name=Update Done
+Type=DONE
+File=
+[/Step]

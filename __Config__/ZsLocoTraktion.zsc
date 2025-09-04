@@ -1,0 +1,1962 @@
+//
+//             Lok Datenbank
+//
+[FileInfo]
+Content=ZsDb.Loco
+Name=Traktions Test
+[/FileInfo]
+//
+//
+//************************************	44: Traktion Test 1.1
+[Loco]
+TSE=DCC.128
+Addr=500
+Name=T 1.1
+Image=7004
+//--	Lok Info
+PartNum=P:
+State=Wunsch
+Company=ÖBB
+Info=01|Traktion Test 1.1
+//------	Geschwindigkeiten
+SpeedFwd=160
+SpeedRev=50
+SpeedRng=30
+System-AZ=0
+System-BZ=0
+Decoder-AZ=0
+Decoder-BZ=0
+//--	Tacho
+[Tacho]
+Design=206
+[/Tacho]
+//------	Lok Funktionen
+//  F00:	Licht
+[Fx]
+Num=0
+Mode=Switch
+Image=741
+[/Fx]
+//  F01:	
+[Fx]
+Num=1
+Mode=Switch
+Image=701
+[/Fx]
+//  F02:
+[Fx]
+Num=2
+Mode=Switch
+Image=702
+[/Fx]
+//  F03:
+[Fx]
+Num=3
+Mode=Switch
+Image=703
+[/Fx]
+//  F04:
+[Fx]
+Num=4
+Mode=Switch
+Image=704
+[/Fx]
+//  F05:
+[Fx]
+Num=5
+Mode=Switch
+Image=705
+[/Fx]
+//  F06:
+[Fx]
+Num=6
+Mode=Switch
+Image=706
+[/Fx]
+//  F07:
+[Fx]
+Num=7
+Mode=Switch
+Image=707
+[/Fx]
+//  F08:
+[Fx]
+Num=8
+Mode=Switch
+Image=708
+[/Fx]
+//  F09:	Mute
+[Fx]
+Num=9
+Mode=Switch
+Image=770
+[/Fx]
+//  F10:
+[Fx]
+Num=10
+Mode=Switch
+Image=710
+[/Fx]
+//  F11:
+[Fx]
+Num=11
+Mode=Switch
+Image=711
+[/Fx]
+//  F12:
+[Fx]
+Num=12
+Mode=Switch
+Image=712
+[/Fx]
+//  F13:
+[Fx]
+Num=13
+Mode=Switch
+Image=713
+[/Fx]
+//  F14:
+[Fx]
+Num=14
+Mode=Switch
+Image=714
+[/Fx]
+//  F15
+[Fx]
+Num=15
+Mode=Switch
+Image=715
+[/Fx]
+//  F16
+[Fx]
+Num=16
+Mode=Switch
+Image=716
+[/Fx]
+//  F17
+[Fx]
+Num=17
+Mode=Switch
+Image=717
+[/Fx]
+//  F18
+[Fx]
+Num=18
+Mode=Switch
+Image=718
+[/Fx]
+//  F19
+[Fx]
+Num=19
+Mode=Switch
+Image=719
+[/Fx]
+//  F20
+[Fx]
+Num=20
+Mode=Switch
+Image=720
+[/Fx]
+//  F21
+[Fx]
+Num=21
+Mode=Switch
+Image=721
+[/Fx]
+//  F22
+[Fx]
+Num=22
+Mode=Switch
+Image=722
+[/Fx]
+//  F23
+[Fx]
+Num=23
+Mode=Switch
+Image=723
+[/Fx]
+//  F24
+[Fx]
+Num=24
+Mode=Switch
+Image=724
+[/Fx]
+//  F25
+[Fx]
+Num=25
+Mode=Switch
+Image=725
+[/Fx]
+//  F26
+[Fx]
+Num=26
+Mode=Switch
+Image=726
+[/Fx]
+//  F27
+[Fx]
+Num=27
+Mode=Switch
+Image=727
+[/Fx]
+//  F28
+[Fx]
+Num=28
+Mode=Switch
+Image=728
+[/Fx]
+//  F29
+[Fx]
+Num=29
+Mode=Switch
+Image=729
+[/Fx]
+//  F30
+[Fx]
+Num=30
+Mode=Switch
+Image=730
+[/Fx]
+//  F31
+[Fx]
+Num=31
+Mode=Switch
+Image=731
+[/Fx]
+[/Loco]
+//************************************	44: Traktion Test 1.2
+[Loco]
+TSE=DCC.128
+Addr=501
+Name=T 1.2
+Image=7004
+//--	Lok Info
+PartNum=P:
+State=Wunsch
+Company=ÖBB
+Info=01|Traktion Test 1.2
+//------	Geschwindigkeiten
+SpeedFwd=160
+SpeedRev=50
+SpeedRng=30
+System-AZ=0
+System-BZ=0
+Decoder-AZ=0
+Decoder-BZ=0
+//--	Tacho
+[Tacho]
+Design=206
+[/Tacho]
+//------	Lok Funktionen
+//  F00:	Licht
+[Fx]
+Num=0
+Mode=Switch
+Image=741
+[/Fx]
+//  F01:	
+[Fx]
+Num=1
+Mode=Switch
+Image=701
+[/Fx]
+//  F02:
+[Fx]
+Num=2
+Mode=Switch
+Image=702
+[/Fx]
+//  F03:
+[Fx]
+Num=3
+Mode=Switch
+Image=703
+[/Fx]
+//  F04:
+[Fx]
+Num=4
+Mode=Switch
+Image=704
+[/Fx]
+//  F05:
+[Fx]
+Num=5
+Mode=Switch
+Image=705
+[/Fx]
+//  F06:
+[Fx]
+Num=6
+Mode=Switch
+Image=706
+[/Fx]
+//  F07:
+[Fx]
+Num=7
+Mode=Switch
+Image=707
+[/Fx]
+//  F08:
+[Fx]
+Num=8
+Mode=Switch
+Image=708
+[/Fx]
+//  F09:	Mute
+[Fx]
+Num=9
+Mode=Switch
+Image=770
+[/Fx]
+//  F10:
+[Fx]
+Num=10
+Mode=Switch
+Image=710
+[/Fx]
+//  F11:
+[Fx]
+Num=11
+Mode=Switch
+Image=711
+[/Fx]
+//  F12:
+[Fx]
+Num=12
+Mode=Switch
+Image=712
+[/Fx]
+//  F13:
+[Fx]
+Num=13
+Mode=Switch
+Image=713
+[/Fx]
+//  F14:
+[Fx]
+Num=14
+Mode=Switch
+Image=714
+[/Fx]
+//  F15
+[Fx]
+Num=15
+Mode=Switch
+Image=715
+[/Fx]
+//  F16
+[Fx]
+Num=16
+Mode=Switch
+Image=716
+[/Fx]
+//  F17
+[Fx]
+Num=17
+Mode=Switch
+Image=717
+[/Fx]
+//  F18
+[Fx]
+Num=18
+Mode=Switch
+Image=718
+[/Fx]
+//  F19
+[Fx]
+Num=19
+Mode=Switch
+Image=719
+[/Fx]
+//  F20
+[Fx]
+Num=20
+Mode=Switch
+Image=720
+[/Fx]
+//  F21
+[Fx]
+Num=21
+Mode=Switch
+Image=721
+[/Fx]
+//  F22
+[Fx]
+Num=22
+Mode=Switch
+Image=722
+[/Fx]
+//  F23
+[Fx]
+Num=23
+Mode=Switch
+Image=723
+[/Fx]
+//  F24
+[Fx]
+Num=24
+Mode=Switch
+Image=724
+[/Fx]
+//  F25
+[Fx]
+Num=25
+Mode=Switch
+Image=725
+[/Fx]
+//  F26
+[Fx]
+Num=26
+Mode=Switch
+Image=726
+[/Fx]
+//  F27
+[Fx]
+Num=27
+Mode=Switch
+Image=727
+[/Fx]
+//  F28
+[Fx]
+Num=28
+Mode=Switch
+Image=728
+[/Fx]
+//  F29
+[Fx]
+Num=29
+Mode=Switch
+Image=729
+[/Fx]
+//  F30
+[Fx]
+Num=30
+Mode=Switch
+Image=730
+[/Fx]
+//  F31
+[Fx]
+Num=31
+Mode=Switch
+Image=731
+[/Fx]
+[/Loco]
+//************************************	44: Traktion Test 2.1
+[Loco]
+TSE=DCC.128
+Addr=511
+Name=T 2.1
+Image=7024
+//--	Lok Info
+PartNum=P:
+State=Wunsch
+Company=ÖBB
+Info=01|Traktion Test 2.1
+//------	Geschwindigkeiten
+SpeedFwd=160
+SpeedRev=50
+SpeedRng=30
+System-AZ=0
+System-BZ=0
+Decoder-AZ=0
+Decoder-BZ=0
+//--	Tacho
+[Tacho]
+Design=206
+[/Tacho]
+//------	Lok Funktionen
+//  F00:	Licht
+[Fx]
+Num=0
+Mode=Switch
+Image=741
+[/Fx]
+//  F01:	
+[Fx]
+Num=1
+Mode=Switch
+Image=701
+[/Fx]
+//  F02:
+[Fx]
+Num=2
+Mode=Switch
+Image=702
+[/Fx]
+//  F03:
+[Fx]
+Num=3
+Mode=Switch
+Image=703
+[/Fx]
+//  F04:
+[Fx]
+Num=4
+Mode=Switch
+Image=704
+[/Fx]
+//  F05:
+[Fx]
+Num=5
+Mode=Switch
+Image=705
+[/Fx]
+//  F06:
+[Fx]
+Num=6
+Mode=Switch
+Image=706
+[/Fx]
+//  F07:
+[Fx]
+Num=7
+Mode=Switch
+Image=707
+[/Fx]
+//  F08:
+[Fx]
+Num=8
+Mode=Switch
+Image=708
+[/Fx]
+//  F09:	Mute
+[Fx]
+Num=9
+Mode=Switch
+Image=770
+[/Fx]
+//  F10:
+[Fx]
+Num=10
+Mode=Switch
+Image=710
+[/Fx]
+//  F11:
+[Fx]
+Num=11
+Mode=Switch
+Image=711
+[/Fx]
+//  F12:
+[Fx]
+Num=12
+Mode=Switch
+Image=712
+[/Fx]
+//  F13:
+[Fx]
+Num=13
+Mode=Switch
+Image=713
+[/Fx]
+//  F14:
+[Fx]
+Num=14
+Mode=Switch
+Image=714
+[/Fx]
+//  F15
+[Fx]
+Num=15
+Mode=Switch
+Image=715
+[/Fx]
+//  F16
+[Fx]
+Num=16
+Mode=Switch
+Image=716
+[/Fx]
+//  F17
+[Fx]
+Num=17
+Mode=Switch
+Image=717
+[/Fx]
+//  F18
+[Fx]
+Num=18
+Mode=Switch
+Image=718
+[/Fx]
+//  F19
+[Fx]
+Num=19
+Mode=Switch
+Image=719
+[/Fx]
+//  F20
+[Fx]
+Num=20
+Mode=Switch
+Image=720
+[/Fx]
+//  F21
+[Fx]
+Num=21
+Mode=Switch
+Image=721
+[/Fx]
+//  F22
+[Fx]
+Num=22
+Mode=Switch
+Image=722
+[/Fx]
+//  F23
+[Fx]
+Num=23
+Mode=Switch
+Image=723
+[/Fx]
+//  F24
+[Fx]
+Num=24
+Mode=Switch
+Image=724
+[/Fx]
+//  F25
+[Fx]
+Num=25
+Mode=Switch
+Image=725
+[/Fx]
+//  F26
+[Fx]
+Num=26
+Mode=Switch
+Image=726
+[/Fx]
+//  F27
+[Fx]
+Num=27
+Mode=Switch
+Image=727
+[/Fx]
+//  F28
+[Fx]
+Num=28
+Mode=Switch
+Image=728
+[/Fx]
+//  F29
+[Fx]
+Num=29
+Mode=Switch
+Image=729
+[/Fx]
+//  F30
+[Fx]
+Num=30
+Mode=Switch
+Image=730
+[/Fx]
+//  F31
+[Fx]
+Num=31
+Mode=Switch
+Image=731
+[/Fx]
+[/Loco]
+//************************************	44: Traktion Test 2.2
+[Loco]
+TSE=DCC.128
+Addr=512
+Name=T 2.2
+Image=7024
+//--	Lok Info
+PartNum=P:
+State=Wunsch
+Company=ÖBB
+Info=01|Traktion Test 2.2
+//------	Geschwindigkeiten
+SpeedFwd=160
+SpeedRev=50
+SpeedRng=30
+System-AZ=0
+System-BZ=0
+Decoder-AZ=0
+Decoder-BZ=0
+//--	Tacho
+[Tacho]
+Design=206
+[/Tacho]
+//------	Lok Funktionen
+//  F00:	Licht
+[Fx]
+Num=0
+Mode=Switch
+Image=741
+[/Fx]
+//  F01:	
+[Fx]
+Num=1
+Mode=Switch
+Image=701
+[/Fx]
+//  F02:
+[Fx]
+Num=2
+Mode=Switch
+Image=702
+[/Fx]
+//  F03:
+[Fx]
+Num=3
+Mode=Switch
+Image=703
+[/Fx]
+//  F04:
+[Fx]
+Num=4
+Mode=Switch
+Image=704
+[/Fx]
+//  F05:
+[Fx]
+Num=5
+Mode=Switch
+Image=705
+[/Fx]
+//  F06:
+[Fx]
+Num=6
+Mode=Switch
+Image=706
+[/Fx]
+//  F07:
+[Fx]
+Num=7
+Mode=Switch
+Image=707
+[/Fx]
+//  F08:
+[Fx]
+Num=8
+Mode=Switch
+Image=708
+[/Fx]
+//  F09:	Mute
+[Fx]
+Num=9
+Mode=Switch
+Image=770
+[/Fx]
+//  F10:
+[Fx]
+Num=10
+Mode=Switch
+Image=710
+[/Fx]
+//  F11:
+[Fx]
+Num=11
+Mode=Switch
+Image=711
+[/Fx]
+//  F12:
+[Fx]
+Num=12
+Mode=Switch
+Image=712
+[/Fx]
+//  F13:
+[Fx]
+Num=13
+Mode=Switch
+Image=713
+[/Fx]
+//  F14:
+[Fx]
+Num=14
+Mode=Switch
+Image=714
+[/Fx]
+//  F15
+[Fx]
+Num=15
+Mode=Switch
+Image=715
+[/Fx]
+//  F16
+[Fx]
+Num=16
+Mode=Switch
+Image=716
+[/Fx]
+//  F17
+[Fx]
+Num=17
+Mode=Switch
+Image=717
+[/Fx]
+//  F18
+[Fx]
+Num=18
+Mode=Switch
+Image=718
+[/Fx]
+//  F19
+[Fx]
+Num=19
+Mode=Switch
+Image=719
+[/Fx]
+//  F20
+[Fx]
+Num=20
+Mode=Switch
+Image=720
+[/Fx]
+//  F21
+[Fx]
+Num=21
+Mode=Switch
+Image=721
+[/Fx]
+//  F22
+[Fx]
+Num=22
+Mode=Switch
+Image=722
+[/Fx]
+//  F23
+[Fx]
+Num=23
+Mode=Switch
+Image=723
+[/Fx]
+//  F24
+[Fx]
+Num=24
+Mode=Switch
+Image=724
+[/Fx]
+//  F25
+[Fx]
+Num=25
+Mode=Switch
+Image=725
+[/Fx]
+//  F26
+[Fx]
+Num=26
+Mode=Switch
+Image=726
+[/Fx]
+//  F27
+[Fx]
+Num=27
+Mode=Switch
+Image=727
+[/Fx]
+//  F28
+[Fx]
+Num=28
+Mode=Switch
+Image=728
+[/Fx]
+//  F29
+[Fx]
+Num=29
+Mode=Switch
+Image=729
+[/Fx]
+//  F30
+[Fx]
+Num=30
+Mode=Switch
+Image=730
+[/Fx]
+//  F31
+[Fx]
+Num=31
+Mode=Switch
+Image=731
+[/Fx]
+[/Loco]
+//************************************	44: Traktion Test 2.3
+[Loco]
+TSE=DCC.128
+Addr=513
+Name=T 2.3
+Image=7024
+//--	Lok Info
+PartNum=P:
+State=Wunsch
+Company=ÖBB
+Info=01|Traktion Test 2.3
+//------	Geschwindigkeiten
+SpeedFwd=160
+SpeedRev=50
+SpeedRng=30
+System-AZ=0
+System-BZ=0
+Decoder-AZ=0
+Decoder-BZ=0
+//--	Tacho
+[Tacho]
+Design=206
+[/Tacho]
+//------	Lok Funktionen
+//  F00:	Licht
+[Fx]
+Num=0
+Mode=Switch
+Image=741
+[/Fx]
+//  F01:	
+[Fx]
+Num=1
+Mode=Switch
+Image=701
+[/Fx]
+//  F02:
+[Fx]
+Num=2
+Mode=Switch
+Image=702
+[/Fx]
+//  F03:
+[Fx]
+Num=3
+Mode=Switch
+Image=703
+[/Fx]
+//  F04:
+[Fx]
+Num=4
+Mode=Switch
+Image=704
+[/Fx]
+//  F05:
+[Fx]
+Num=5
+Mode=Switch
+Image=705
+[/Fx]
+//  F06:
+[Fx]
+Num=6
+Mode=Switch
+Image=706
+[/Fx]
+//  F07:
+[Fx]
+Num=7
+Mode=Switch
+Image=707
+[/Fx]
+//  F08:
+[Fx]
+Num=8
+Mode=Switch
+Image=708
+[/Fx]
+//  F09:	Mute
+[Fx]
+Num=9
+Mode=Switch
+Image=770
+[/Fx]
+//  F10:
+[Fx]
+Num=10
+Mode=Switch
+Image=710
+[/Fx]
+//  F11:
+[Fx]
+Num=11
+Mode=Switch
+Image=711
+[/Fx]
+//  F12:
+[Fx]
+Num=12
+Mode=Switch
+Image=712
+[/Fx]
+//  F13:
+[Fx]
+Num=13
+Mode=Switch
+Image=713
+[/Fx]
+//  F14:
+[Fx]
+Num=14
+Mode=Switch
+Image=714
+[/Fx]
+//  F15
+[Fx]
+Num=15
+Mode=Switch
+Image=715
+[/Fx]
+//  F16
+[Fx]
+Num=16
+Mode=Switch
+Image=716
+[/Fx]
+//  F17
+[Fx]
+Num=17
+Mode=Switch
+Image=717
+[/Fx]
+//  F18
+[Fx]
+Num=18
+Mode=Switch
+Image=718
+[/Fx]
+//  F19
+[Fx]
+Num=19
+Mode=Switch
+Image=719
+[/Fx]
+//  F20
+[Fx]
+Num=20
+Mode=Switch
+Image=720
+[/Fx]
+//  F21
+[Fx]
+Num=21
+Mode=Switch
+Image=721
+[/Fx]
+//  F22
+[Fx]
+Num=22
+Mode=Switch
+Image=722
+[/Fx]
+//  F23
+[Fx]
+Num=23
+Mode=Switch
+Image=723
+[/Fx]
+//  F24
+[Fx]
+Num=24
+Mode=Switch
+Image=724
+[/Fx]
+//  F25
+[Fx]
+Num=25
+Mode=Switch
+Image=725
+[/Fx]
+//  F26
+[Fx]
+Num=26
+Mode=Switch
+Image=726
+[/Fx]
+//  F27
+[Fx]
+Num=27
+Mode=Switch
+Image=727
+[/Fx]
+//  F28
+[Fx]
+Num=28
+Mode=Switch
+Image=728
+[/Fx]
+//  F29
+[Fx]
+Num=29
+Mode=Switch
+Image=729
+[/Fx]
+//  F30
+[Fx]
+Num=30
+Mode=Switch
+Image=730
+[/Fx]
+//  F31
+[Fx]
+Num=31
+Mode=Switch
+Image=731
+[/Fx]
+[/Loco]
+//************************************	44: Traktion Test 3.1
+[Loco]
+TSE=DCC.128
+Addr=531
+Name=T 3.1
+Image=8028
+//--	Lok Info
+PartNum=P:
+State=Wunsch
+Company=ÖBB
+Info=01|Traktion Test 3.1
+//------	Geschwindigkeiten
+SpeedFwd=160
+SpeedRev=50
+SpeedRng=30
+System-AZ=0
+System-BZ=0
+Decoder-AZ=0
+Decoder-BZ=0
+//--	Tacho
+[Tacho]
+Design=206
+[/Tacho]
+//------	Lok Funktionen
+//  F00:	Licht
+[Fx]
+Num=0
+Mode=Switch
+Image=741
+[/Fx]
+//  F01:	
+[Fx]
+Num=1
+Mode=Switch
+Image=701
+[/Fx]
+//  F02:
+[Fx]
+Num=2
+Mode=Switch
+Image=702
+[/Fx]
+//  F03:
+[Fx]
+Num=3
+Mode=Switch
+Image=703
+[/Fx]
+//  F04:
+[Fx]
+Num=4
+Mode=Switch
+Image=704
+[/Fx]
+//  F05:
+[Fx]
+Num=5
+Mode=Switch
+Image=705
+[/Fx]
+//  F06:
+[Fx]
+Num=6
+Mode=Switch
+Image=706
+[/Fx]
+//  F07:
+[Fx]
+Num=7
+Mode=Switch
+Image=707
+[/Fx]
+//  F08:
+[Fx]
+Num=8
+Mode=Switch
+Image=708
+[/Fx]
+//  F09:	Mute
+[Fx]
+Num=9
+Mode=Switch
+Image=770
+[/Fx]
+//  F10:
+[Fx]
+Num=10
+Mode=Switch
+Image=710
+[/Fx]
+//  F11:
+[Fx]
+Num=11
+Mode=Switch
+Image=711
+[/Fx]
+//  F12:
+[Fx]
+Num=12
+Mode=Switch
+Image=712
+[/Fx]
+//  F13:
+[Fx]
+Num=13
+Mode=Switch
+Image=713
+[/Fx]
+//  F14:
+[Fx]
+Num=14
+Mode=Switch
+Image=714
+[/Fx]
+//  F15
+[Fx]
+Num=15
+Mode=Switch
+Image=715
+[/Fx]
+//  F16
+[Fx]
+Num=16
+Mode=Switch
+Image=716
+[/Fx]
+//  F17
+[Fx]
+Num=17
+Mode=Switch
+Image=717
+[/Fx]
+//  F18
+[Fx]
+Num=18
+Mode=Switch
+Image=718
+[/Fx]
+//  F19
+[Fx]
+Num=19
+Mode=Switch
+Image=719
+[/Fx]
+//  F20
+[Fx]
+Num=20
+Mode=Switch
+Image=720
+[/Fx]
+//  F21
+[Fx]
+Num=21
+Mode=Switch
+Image=721
+[/Fx]
+//  F22
+[Fx]
+Num=22
+Mode=Switch
+Image=722
+[/Fx]
+//  F23
+[Fx]
+Num=23
+Mode=Switch
+Image=723
+[/Fx]
+//  F24
+[Fx]
+Num=24
+Mode=Switch
+Image=724
+[/Fx]
+//  F25
+[Fx]
+Num=25
+Mode=Switch
+Image=725
+[/Fx]
+//  F26
+[Fx]
+Num=26
+Mode=Switch
+Image=726
+[/Fx]
+//  F27
+[Fx]
+Num=27
+Mode=Switch
+Image=727
+[/Fx]
+//  F28
+[Fx]
+Num=28
+Mode=Switch
+Image=728
+[/Fx]
+//  F29
+[Fx]
+Num=29
+Mode=Switch
+Image=729
+[/Fx]
+//  F30
+[Fx]
+Num=30
+Mode=Switch
+Image=730
+[/Fx]
+//  F31
+[Fx]
+Num=31
+Mode=Switch
+Image=731
+[/Fx]
+[/Loco]
+//************************************	44: Traktion Test 3.2
+[Loco]
+TSE=DCC.128
+Addr=531
+Name=T 3.2
+Image=8028
+//--	Lok Info
+PartNum=P:
+State=Wunsch
+Company=ÖBB
+Info=01|Traktion Test 3.2
+//------	Geschwindigkeiten
+SpeedFwd=160
+SpeedRev=50
+SpeedRng=30
+System-AZ=0
+System-BZ=0
+Decoder-AZ=0
+Decoder-BZ=0
+//--	Tacho
+[Tacho]
+Design=206
+[/Tacho]
+//------	Lok Funktionen
+//  F00:	Licht
+[Fx]
+Num=0
+Mode=Switch
+Image=741
+[/Fx]
+//  F01:	
+[Fx]
+Num=1
+Mode=Switch
+Image=701
+[/Fx]
+//  F02:
+[Fx]
+Num=2
+Mode=Switch
+Image=702
+[/Fx]
+//  F03:
+[Fx]
+Num=3
+Mode=Switch
+Image=703
+[/Fx]
+//  F04:
+[Fx]
+Num=4
+Mode=Switch
+Image=704
+[/Fx]
+//  F05:
+[Fx]
+Num=5
+Mode=Switch
+Image=705
+[/Fx]
+//  F06:
+[Fx]
+Num=6
+Mode=Switch
+Image=706
+[/Fx]
+//  F07:
+[Fx]
+Num=7
+Mode=Switch
+Image=707
+[/Fx]
+//  F08:
+[Fx]
+Num=8
+Mode=Switch
+Image=708
+[/Fx]
+//  F09:	Mute
+[Fx]
+Num=9
+Mode=Switch
+Image=770
+[/Fx]
+//  F10:
+[Fx]
+Num=10
+Mode=Switch
+Image=710
+[/Fx]
+//  F11:
+[Fx]
+Num=11
+Mode=Switch
+Image=711
+[/Fx]
+//  F12:
+[Fx]
+Num=12
+Mode=Switch
+Image=712
+[/Fx]
+//  F13:
+[Fx]
+Num=13
+Mode=Switch
+Image=713
+[/Fx]
+//  F14:
+[Fx]
+Num=14
+Mode=Switch
+Image=714
+[/Fx]
+//  F15
+[Fx]
+Num=15
+Mode=Switch
+Image=715
+[/Fx]
+//  F16
+[Fx]
+Num=16
+Mode=Switch
+Image=716
+[/Fx]
+//  F17
+[Fx]
+Num=17
+Mode=Switch
+Image=717
+[/Fx]
+//  F18
+[Fx]
+Num=18
+Mode=Switch
+Image=718
+[/Fx]
+//  F19
+[Fx]
+Num=19
+Mode=Switch
+Image=719
+[/Fx]
+//  F20
+[Fx]
+Num=20
+Mode=Switch
+Image=720
+[/Fx]
+//  F21
+[Fx]
+Num=21
+Mode=Switch
+Image=721
+[/Fx]
+//  F22
+[Fx]
+Num=22
+Mode=Switch
+Image=722
+[/Fx]
+//  F23
+[Fx]
+Num=23
+Mode=Switch
+Image=723
+[/Fx]
+//  F24
+[Fx]
+Num=24
+Mode=Switch
+Image=724
+[/Fx]
+//  F25
+[Fx]
+Num=25
+Mode=Switch
+Image=725
+[/Fx]
+//  F26
+[Fx]
+Num=26
+Mode=Switch
+Image=726
+[/Fx]
+//  F27
+[Fx]
+Num=27
+Mode=Switch
+Image=727
+[/Fx]
+//  F28
+[Fx]
+Num=28
+Mode=Switch
+Image=728
+[/Fx]
+//  F29
+[Fx]
+Num=29
+Mode=Switch
+Image=729
+[/Fx]
+//  F30
+[Fx]
+Num=30
+Mode=Switch
+Image=730
+[/Fx]
+//  F31
+[Fx]
+Num=31
+Mode=Switch
+Image=731
+[/Fx]
+[/Loco]
+//************************************	44: Traktion Test 3.3
+[Loco]
+TSE=DCC.128
+Addr=533
+Name=T 3.3
+Image=8028
+//--	Lok Info
+PartNum=P:
+State=Wunsch
+Company=ÖBB
+Info=01|Traktion Test 3.3
+//------	Geschwindigkeiten
+SpeedFwd=160
+SpeedRev=50
+SpeedRng=30
+System-AZ=0
+System-BZ=0
+Decoder-AZ=0
+Decoder-BZ=0
+//--	Tacho
+[Tacho]
+Design=206
+[/Tacho]
+//------	Lok Funktionen
+//  F00:	Licht
+[Fx]
+Num=0
+Mode=Switch
+Image=741
+[/Fx]
+//  F01:	
+[Fx]
+Num=1
+Mode=Switch
+Image=701
+[/Fx]
+//  F02:
+[Fx]
+Num=2
+Mode=Switch
+Image=702
+[/Fx]
+//  F03:
+[Fx]
+Num=3
+Mode=Switch
+Image=703
+[/Fx]
+//  F04:
+[Fx]
+Num=4
+Mode=Switch
+Image=704
+[/Fx]
+//  F05:
+[Fx]
+Num=5
+Mode=Switch
+Image=705
+[/Fx]
+//  F06:
+[Fx]
+Num=6
+Mode=Switch
+Image=706
+[/Fx]
+//  F07:
+[Fx]
+Num=7
+Mode=Switch
+Image=707
+[/Fx]
+//  F08:
+[Fx]
+Num=8
+Mode=Switch
+Image=708
+[/Fx]
+//  F09:	Mute
+[Fx]
+Num=9
+Mode=Switch
+Image=770
+[/Fx]
+//  F10:
+[Fx]
+Num=10
+Mode=Switch
+Image=710
+[/Fx]
+//  F11:
+[Fx]
+Num=11
+Mode=Switch
+Image=711
+[/Fx]
+//  F12:
+[Fx]
+Num=12
+Mode=Switch
+Image=712
+[/Fx]
+//  F13:
+[Fx]
+Num=13
+Mode=Switch
+Image=713
+[/Fx]
+//  F14:
+[Fx]
+Num=14
+Mode=Switch
+Image=714
+[/Fx]
+//  F15
+[Fx]
+Num=15
+Mode=Switch
+Image=715
+[/Fx]
+//  F16
+[Fx]
+Num=16
+Mode=Switch
+Image=716
+[/Fx]
+//  F17
+[Fx]
+Num=17
+Mode=Switch
+Image=717
+[/Fx]
+//  F18
+[Fx]
+Num=18
+Mode=Switch
+Image=718
+[/Fx]
+//  F19
+[Fx]
+Num=19
+Mode=Switch
+Image=719
+[/Fx]
+//  F20
+[Fx]
+Num=20
+Mode=Switch
+Image=720
+[/Fx]
+//  F21
+[Fx]
+Num=21
+Mode=Switch
+Image=721
+[/Fx]
+//  F22
+[Fx]
+Num=22
+Mode=Switch
+Image=722
+[/Fx]
+//  F23
+[Fx]
+Num=23
+Mode=Switch
+Image=723
+[/Fx]
+//  F24
+[Fx]
+Num=24
+Mode=Switch
+Image=724
+[/Fx]
+//  F25
+[Fx]
+Num=25
+Mode=Switch
+Image=725
+[/Fx]
+//  F26
+[Fx]
+Num=26
+Mode=Switch
+Image=726
+[/Fx]
+//  F27
+[Fx]
+Num=27
+Mode=Switch
+Image=727
+[/Fx]
+//  F28
+[Fx]
+Num=28
+Mode=Switch
+Image=728
+[/Fx]
+//  F29
+[Fx]
+Num=29
+Mode=Switch
+Image=729
+[/Fx]
+//  F30
+[Fx]
+Num=30
+Mode=Switch
+Image=730
+[/Fx]
+//  F31
+[Fx]
+Num=31
+Mode=Switch
+Image=731
+[/Fx]
+[/Loco]
+//************************************	44: Traktion Test 3.4
+[Loco]
+TSE=DCC.128
+Addr=534
+Name=T 3.4
+Image=8028
+//--	Lok Info
+PartNum=P:
+State=Wunsch
+Company=ÖBB
+Info=01|Traktion Test 3.4
+//------	Geschwindigkeiten
+SpeedFwd=160
+SpeedRev=50
+SpeedRng=30
+System-AZ=0
+System-BZ=0
+Decoder-AZ=0
+Decoder-BZ=0
+//--	Tacho
+[Tacho]
+Design=206
+[/Tacho]
+//------	Lok Funktionen
+//  F00:	Licht
+[Fx]
+Num=0
+Mode=Switch
+Image=741
+[/Fx]
+//  F01:	
+[Fx]
+Num=1
+Mode=Switch
+Image=701
+[/Fx]
+//  F02:
+[Fx]
+Num=2
+Mode=Switch
+Image=702
+[/Fx]
+//  F03:
+[Fx]
+Num=3
+Mode=Switch
+Image=703
+[/Fx]
+//  F04:
+[Fx]
+Num=4
+Mode=Switch
+Image=704
+[/Fx]
+//  F05:
+[Fx]
+Num=5
+Mode=Switch
+Image=705
+[/Fx]
+//  F06:
+[Fx]
+Num=6
+Mode=Switch
+Image=706
+[/Fx]
+//  F07:
+[Fx]
+Num=7
+Mode=Switch
+Image=707
+[/Fx]
+//  F08:
+[Fx]
+Num=8
+Mode=Switch
+Image=708
+[/Fx]
+//  F09:	Mute
+[Fx]
+Num=9
+Mode=Switch
+Image=770
+[/Fx]
+//  F10:
+[Fx]
+Num=10
+Mode=Switch
+Image=710
+[/Fx]
+//  F11:
+[Fx]
+Num=11
+Mode=Switch
+Image=711
+[/Fx]
+//  F12:
+[Fx]
+Num=12
+Mode=Switch
+Image=712
+[/Fx]
+//  F13:
+[Fx]
+Num=13
+Mode=Switch
+Image=713
+[/Fx]
+//  F14:
+[Fx]
+Num=14
+Mode=Switch
+Image=714
+[/Fx]
+//  F15
+[Fx]
+Num=15
+Mode=Switch
+Image=715
+[/Fx]
+//  F16
+[Fx]
+Num=16
+Mode=Switch
+Image=716
+[/Fx]
+//  F17
+[Fx]
+Num=17
+Mode=Switch
+Image=717
+[/Fx]
+//  F18
+[Fx]
+Num=18
+Mode=Switch
+Image=718
+[/Fx]
+//  F19
+[Fx]
+Num=19
+Mode=Switch
+Image=719
+[/Fx]
+//  F20
+[Fx]
+Num=20
+Mode=Switch
+Image=720
+[/Fx]
+//  F21
+[Fx]
+Num=21
+Mode=Switch
+Image=721
+[/Fx]
+//  F22
+[Fx]
+Num=22
+Mode=Switch
+Image=722
+[/Fx]
+//  F23
+[Fx]
+Num=23
+Mode=Switch
+Image=723
+[/Fx]
+//  F24
+[Fx]
+Num=24
+Mode=Switch
+Image=724
+[/Fx]
+//  F25
+[Fx]
+Num=25
+Mode=Switch
+Image=725
+[/Fx]
+//  F26
+[Fx]
+Num=26
+Mode=Switch
+Image=726
+[/Fx]
+//  F27
+[Fx]
+Num=27
+Mode=Switch
+Image=727
+[/Fx]
+//  F28
+[Fx]
+Num=28
+Mode=Switch
+Image=728
+[/Fx]
+//  F29
+[Fx]
+Num=29
+Mode=Switch
+Image=729
+[/Fx]
+//  F30
+[Fx]
+Num=30
+Mode=Switch
+Image=730
+[/Fx]
+//  F31
+[Fx]
+Num=31
+Mode=Switch
+Image=731
+[/Fx]
+[/Loco]

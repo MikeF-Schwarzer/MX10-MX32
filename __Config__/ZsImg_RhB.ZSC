@@ -1,0 +1,189 @@
+//
+//	Fahrzeug Bilder
+//
+[FileInfo]
+Content=Image.Loco
+Version=01.01.0001
+Date=2010.05.29
+Name=RhB CAD
+[/FileInfo]
+//******************************************************
+//
+//	Sonstige Fahrzeuge
+//
+//----------------------------------	RhB 11
+[Image]
+Id=9000.1
+Name=RhB 11
+File=9000.01 SL DE RhB-011.Bmp
+[/Image]
+[Image]
+Id=9000.2
+Name=RhB 11
+File=9000.02 SL DE RhB-011.Bmp
+[/Image]
+//----------------------------------	RhB 25
+[Image]
+Id=9001.1
+Name=RhB 25
+File=9001.01 RhB-025.Bmp
+[/Image]
+[Image]
+Id=9001.2
+Name=RhB 25
+File=9001.02 RhB-025.Bmp
+[/Image]
+//----------------------------------	RhB Triebwagen 34
+[Image]
+Id=9002.1
+Name=RhB Triebwagen 34
+File=9002.01 EL CH RhB-Triebwagen34.Bmp
+[/Image]
+[Image]
+Id=9002.2
+Name=RhB Triebwagen 34
+File=9002.02 EL CH RhB-Triebwagen34.Bmp
+[/Image]
+//----------------------------------	RhB 92
+[Image]
+Id=9003.1
+Name=RhB 92
+File=9003.01 DI CH RhB-092.Bmp
+[/Image]
+[Image]
+Id=9003.2
+Name=RhB 92
+File=9003.02 DI CH RhB-092.Bmp
+[/Image]
+//----------------------------------	RhB 353
+[Image]
+Id=9004.1
+Name=RhB 353
+File=9004.01 EL CH RhB-353.Bmp
+[/Image]
+[Image]
+Id=9004.2
+Name=RhB 353
+File=9004.02 EL CH RhB-353.Bmp
+[/Image]
+//----------------------------------	RhB 413
+[Image]
+Id=9005.1
+Name=RhB 413
+File=9005.01 EL CH RhB-413.Bmp
+[/Image]
+[Image]
+Id=9005.2
+Name=RhB 413
+File=9005.02 EL CH RhB-413.Bmp
+[/Image]
+//----------------------------------	RhB 609
+[Image]
+Id=9006.1
+Name=RhB 609
+File=9006.01 EL CH RhB-609.Bmp
+[/Image]
+[Image]
+Id=9006.2
+Name=RhB 609
+File=9006.02 EL CH RhB-609.Bmp
+[/Image]
+//----------------------------------	RhB 627
+[Image]
+Id=9007.1
+Name=RhB 627
+File=9007.01 EL CH RhB-627.Bmp
+[/Image]
+[Image]
+Id=9007.2
+Name=RhB 627
+File=9007.02 EL CH RhB-627.Bmp
+[/Image]
+//----------------------------------	RhB 801
+[Image]
+Id=9008.1
+Name=RhB 801
+File=9008.01 EL CH RhB-801.Bmp
+[/Image]
+[Image]
+Id=9008.2
+Name=RhB 801
+File=9008.02 EL CH RhB-801.Bmp
+[/Image]
+//----------------------------------	RhB Albula
+[Image]
+Id=9009.1
+Name=RhB Albula
+File=9009.01 EL CH RhB-Albula.Bmp
+[/Image]
+[Image]
+Id=9009.2
+Name=RhB Albula
+File=9009.02 EL CH RhB-Albula.Bmp
+[/Image]
+//----------------------------------	RhB Bernina Express
+[Image]
+Id=9010.1
+Name=RhB Bernina Express
+File=9010.01 EL CH RhB-BerninaExpress.Bmp
+[/Image]
+[Image]
+Id=9010 .2
+Name=RhB Bernina Express
+File=9010.02 EL CH RhB-BerninaExpress.Bmp
+[/Image]
+//----------------------------------	HSB 6001
+[Image]
+Id=9100.1
+Name=HSB 6001
+File=9100.01 SL DE Nürnberg 2010 HSB 6001.bmp
+[/Image]
+[Image]
+Id=9100 .2
+Name=HSB 6001
+File=9100.02 SL DE Nürnberg 2010 HSB 6001.bmp
+[/Image]
+//----------------------------------	VT98
+[Image]
+Id=9101.1
+Name=VT98, Nürnberg 2010
+File=9101.01 Nürnberg 2010 Roter Brummer 98.bmp
+[/Image]
+[Image]
+Id=9101.2
+Name=VT98, Nürnberg 2010
+File=9101.02 Nürnberg 2010 Roter Brummer 98.bmp
+[/Image]
+//----------------------------------	Seetal Krokodil
+[Image]
+Id=9102.1
+Name=Seetal Krokodil
+File=9102.01 Nürnberg 2010 Krokodil.bmp
+[/Image]
+[Image]
+Id=9102.2
+Name=Seetal Krokodil
+File=9102.02 Nürnberg 2010 Krokodil.bmp
+[/Image]
+//----------------------------------	VT63
+[Image]
+Id=9103.1
+Name=VT 63
+File=9103.01 VT63.Bmp
+[/Image]
+[Image]
+Id=9103.2
+Name=VT 63
+File=9103.02 VT63.Bmp
+[/Image]
+//----------------------------------	Amtrack 400
+[Image]
+Id=9104.1
+Name=Amtrack 400
+File=9104.01 Amtrack.Bmp
+[/Image]
+[Image]
+Id=9104.2
+Name=Amtrack 400
+File=9104.02 Amtrack.Bmp
+[/Image]

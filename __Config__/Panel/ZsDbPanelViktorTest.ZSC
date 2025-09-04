@@ -1,0 +1,74 @@
+//
+//             Stellpult
+//
+[FileInfo]
+Content=ZsDb.Panel
+[/FileInfo]
+//************	Viktor Test
+[Accessory]
+TSE=DCC
+Addr=254
+Mode=P
+[/Accessory]
+//
+[Accessory]
+TSE=DCC
+Addr=255
+Mode=P
+[/Accessory]
+//
+[Panel]
+Sort=1
+Name=Viktor Test
+SizeX=10
+SizeY=10
+// 0/0 = /, MX9=63.1
+[Field]
+Sort=1
+X=0
+Y=0
+Type=200
+FeedBackA=63
+FeedBackP=1
+[/Field]
+// 0/1 = -, MX9=63.1
+[Field]
+Sort=2
+X=1
+Y=0
+Type=200
+FeedBackA=63
+FeedBackP=1
+[/Field]
+// 0/2 = WR, MX9=63.1
+[Field]
+Sort=3
+X=2
+Y=0
+Type=200
+Acc=DCC.254.1
+FeedBack=63.1
+[/Field]
+// 0/3 = -, MX9=63.1
+[Field]
+Sort=4
+X=3
+Y=0
+Type=200
+FeedBackA=63
+FeedBackP=1
+[/Field]
+[/Panel]
+// 0/4 = WR, MX9=63.1
+[Field]
+Sort=4
+X=4
+Y=0
+Type=200
+TSE=DCC
+Addr=254
+Port=1
+LED=gr
+FeedBackA=63
+FeedBackP=1
+[/Field]

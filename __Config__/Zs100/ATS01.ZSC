@@ -1,0 +1,36 @@
+//
+//		Auto Task Sequencer
+//
+[FileInfo]
+Content=ZsDb.ATS
+Version=01.11.0002
+Date=2013.12.18
+Id=0
+Code=001
+Name=Test
+[/FileInfo]
+//	Step Parameter
+//	S|W|Cmd|NId|Port|Value
+//	Wert 1 'S':		Schrittnummer
+//	Wert 2 'W':		'Wait'
+//	Wert 3 'Cmd':	Command
+//	Wert 4 'NId':	Network Id für ausführendes Gerät
+//	Wert 5: 'Port':	Ausgang des ausführenden Gerätes
+//	Wert 6: 'Wert':	Wert auf welchen der Ausgang zu stellen ist
+//----------------------------------------------------------------------------
+[Task]
+Num=1
+Name=Test 1
+//	Signal Hp00
+Step=0|0|WAIT|0x5164|0|0
+//	'AUS'
+Step=0|0|PORT|0x5164|0xF01F|0
+//	rt1, rt2, VGe1, VGe2
+Step=1|500|PORT|0x5164|C003|255
+Step=2|0|EXIT|0|0|000
+//	Signal 'AUS'
+Step=3|0|PORT|0x5164|0xF01F|0
+//	Signal Hp00: (rt1, rt2, VGe1, VGe2)
+Step=4|500|PORT|0x5164|C003|255
+Step=5|0|EXIT|0|0|000
+[/Task]

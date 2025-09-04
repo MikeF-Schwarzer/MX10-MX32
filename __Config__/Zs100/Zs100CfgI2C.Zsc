@@ -1,0 +1,49 @@
+//
+//	System Update
+//
+[FileInfo]
+Content=Cfg.I2C
+Version=01.11.0002
+Date=2013.12.21
+Name=Zs100 I2C Config
+[/FileInfo]
+//
+[I2C]
+Num=60
+Name=Servo 1
+Chip=PCA9685
+Mode=Servo
+Clock=60
+Min=150
+Max=300
+[/I2C]
+[I2C]
+Num=61
+Name=LED
+Chip=PCA9685
+Mode=Led
+Clock=1000
+Min=0
+Max=4095
+[/I2C]
+//
+[I2C]
+Num=100
+Name=Signal 1
+Chip=PCA9955
+Mode=LED
+IRef=200
+ModeReg=0|0xA1
+ModeReg=1|0
+[/I2C]
+//
+[I2C]
+Num=101
+Name=LED
+Chip=PCA9955
+Mode=LED
+//	Mode 0/1
+IRef=50
+ModeReg=0|0xA1
+ModeReg=1|0
+[/I2C]

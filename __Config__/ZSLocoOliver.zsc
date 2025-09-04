@@ -1,0 +1,3438 @@
+// ************************
+//    MX32 LOK Datenbank
+// ************************
+[FileInfo]
+Content=ZsDb.Loco
+Date=2011.04.21
+Name=Oliver
+[/FileInfo]
+// *************** Centenial ***************
+[Loco]
+ZORC.ID=6001
+TSE=DCC.128
+Addr=6910
+Name=Centenial
+Image=6001
+PartNum=B62106
+State=Betrieb
+ZORC.FUMO=14/28 FU
+Date=2011.03.01
+ZORC.Date=1298998680
+ZORC.Hersteller=Bachmann
+Country=US
+Engine=Diesel
+Company=Union Pacific
+Autor=n.n.
+SpeedFwd=110
+SpeedRev=110
+SpeedRng=29
+System-AZ=1
+System-BZ=1
+SystemABK=1
+[Decoder]
+Decoder=MX645
+Manufactor=
+[/Decoder]
+[Tacho]
+ZORC.Tachofile=0219Z100mpH.bmp
+Design=219
+TachoAcc=5
+TachoDec=8
+[/Tacho]
+// *** FX0 ***
+[Fx]
+Num=0
+Mode=Switch
+Image=741
+ZORC.FX00File=0741.05 Licht.bmp
+ZORC.FX00Name=Licht
+ZORC.FX00combo=2
+ZORC.FX00mode=0
+[/Fx]
+// *** FX1 ***
+[Fx]
+Num=1
+Mode=Switch
+Image=745
+ZORC.FX01File=0745.05 C-Red.bmp
+ZORC.FX01Name=Class-Red
+ZORC.FX01combo=6
+ZORC.FX01mode=0
+[/Fx]
+// *** FX2 ***
+[Fx]
+Num=2
+Mode=Switch
+Image=755
+ZORC.FX02File=0755.05 LightBell.bmp
+ZORC.FX02Name=DitchlightBell
+ZORC.FX02combo=16
+ZORC.FX02mode=0
+[/Fx]
+// *** FX3 ***
+[Fx]
+Num=3
+Mode=Pulse
+Image=764
+FX03File=0764.05 Kupplung.bmp
+FX03Name=Kupplung
+FX03combo=21
+FX03mode=1
+[/Fx]
+// *** FX4 ***
+[Fx]
+Num=4
+Mode=Switch
+Image=746
+FX04File=0746.05 CabLight.bmp
+FX04Name=CabLight
+FX04combo=7
+FX04mode=0
+[/Fx]
+// *** FX5 ***
+[Fx]
+Num=5
+Mode=Switch
+Image=749
+FX05File=0749.05 Emergency.bmp
+FX05Name=Emergency
+FX05combo=10
+FX05mode=0
+[/Fx]
+// *** FX6 ***
+[Fx]
+Num=6
+Mode=Switch
+Image=742
+FX06File=0742.05 Fernlicht.bmp
+FX06Name=Fernlicht
+FX06combo=3
+FX06mode=0
+[/Fx]
+// *** FX7 ***
+[Fx]
+Num=7
+Mode=Pulse
+Image=773
+FX07File=0773.05 Horn1.bmp
+FX07Name=Horn1
+FX07combo=28
+FX07mode=1
+[/Fx]
+// *** FX8 ***
+[Fx]
+Num=8
+Mode=Pulse
+Image=774
+FX08File=0774.05 Horn2.bmp
+FX08Name=Horn2
+FX08combo=29
+FX08mode=1
+[/Fx]
+// *** FX9 ***
+[Fx]
+Num=9
+Mode=Switch
+Image=784
+FX09File=0784.05 EngineStart.bmp
+FX09Name=EngineStart
+FX09combo=39
+FX09mode=0
+[/Fx]
+// *** FX10 ***
+[Fx]
+Num=10
+Mode=Switch
+Image=744
+FX10File=0744.05 C-Green.bmp
+FX10Name=Class-Green
+FX10combo=5
+FX10mode=0
+[/Fx]
+// *** FX11 ***
+[Fx]
+Num=11
+Mode=Switch
+Image=743
+FX11File=0743.05 C-White.bmp
+FX11Name=Class-White
+FX11combo=4
+FX11mode=0
+[/Fx]
+// *** FX12 ***
+[Fx]
+Num=12
+Mode=Switch
+Image=753
+FX12File=0753.05 L-NumberBoard.bmp
+FX12Name=NumberBoard
+FX12combo=14
+FX12mode=0
+[/Fx]
+// *** FX13 ***
+[Fx]
+Num=13
+Mode=Switch
+Image=713
+FX13File=0713.05 Fx13.bmp
+FX13Name=Fx13
+FX13combo=0
+FX13mode=0
+[/Fx]
+// *** FX14 ***
+[Fx]
+Num=14
+Mode=Switch
+Image=714
+FX14File=0714.05 Fx14.bmp
+FX14Name=Fx14
+FX14combo=0
+FX14mode=0
+[/Fx]
+// *** FX15 ***
+[Fx]
+Num=15
+Mode=Switch
+Image=715
+FX15File=0715.05 Fx15.bmp
+FX15Name=Fx15
+FX15combo=0
+FX15mode=0
+[/Fx]
+// *** FX16 ***
+[Fx]
+Num=16
+Mode=Switch
+Image=716
+FX16File=0716.05 Fx16.bmp
+FX16Name=Fx16
+FX16combo=0
+FX16mode=0
+[/Fx]
+// *** FX17 ***
+[Fx]
+Num=17
+Mode=Switch
+Image=717
+FX17File=0717.05 Fx17.bmp
+FX17Name=Fx17
+FX17combo=0
+FX17mode=0
+[/Fx]
+// *** FX18 ***
+[Fx]
+Num=18
+Mode=Switch
+Image=718
+FX18File=0718.05 Fx18.bmp
+FX18Name=Fx18
+FX18combo=0
+FX18mode=0
+[/Fx]
+// *** FX19 ***
+[Fx]
+Num=19
+Mode=Switch
+Image=791
+FX19File=0791.05 MuteOn.bmp
+FX19Name=MuteOn
+FX19combo=45
+FX19mode=0
+[/Fx]
+// *** FX20 ***
+[Fx]
+Num=20
+Mode=Switch
+Image=720
+FX20File=0720.05 Fx20.bmp
+FX20Name=Fx20
+FX20combo=0
+FX20mode=0
+[/Fx]
+// *** FX21 ***
+[Fx]
+Num=21
+Mode=Switch
+Image=721
+FX21File=0721.05 Fx21.bmp
+FX21Name=Fx21
+FX21combo=0
+FX21mode=0
+[/Fx]
+// *** FX22 ***
+[Fx]
+Num=22
+Mode=Switch
+Image=722
+FX22File=0722.05 Fx22.bmp
+FX22Name=Fx22
+FX22combo=0
+FX22mode=0
+[/Fx]
+// *** FX23 ***
+[Fx]
+Num=23
+Mode=Switch
+Image=723
+FX23File=0723.05 Fx23.bmp
+FX23Name=Fx23
+FX23combo=0
+FX23mode=0
+[/Fx]
+// *** FX24 ***
+[Fx]
+Num=24
+Mode=Switch
+Image=724
+FX24File=0724.05 Fx24.bmp
+FX24Name=Fx24
+FX24combo=0
+FX24mode=0
+[/Fx]
+// *** FX25 ***
+[Fx]
+Num=25
+Mode=Switch
+Image=725
+FX25File=0725.05 Fx25.bmp
+FX25Name=Fx25
+FX25combo=0
+FX25mode=0
+[/Fx]
+// *** FX26 ***
+[Fx]
+Num=26
+Mode=Switch
+Image=726
+FX26File=0726.05 Fx26.bmp
+FX26Name=Fx26
+FX26combo=0
+FX26mode=0
+[/Fx]
+// *** FX27 ***
+[Fx]
+Num=27
+Mode=Switch
+Image=727
+FX27File=0727.05 Fx27.bmp
+FX27Name=Fx27
+FX27combo=0
+FX27mode=0
+[/Fx]
+// *** FX28 ***
+[Fx]
+Num=28
+Mode=Switch
+Image=728
+FX28File=0728.05 Fx28.bmp
+FX28Name=Fx28
+FX28combo=0
+FX28mode=0
+[/Fx]
+// *** FX29 ***
+[Fx]
+Num=29
+Mode=
+Image=
+[/Fx]
+// *** FX30 ***
+[Fx]
+Num=30
+Mode=
+Image=
+[/Fx]
+// *** FX31 ***
+[Fx]
+Num=31
+Mode=
+Image=
+[/Fx]
+[/Loco]
+// *********************************************
+// *************** F3A ***************
+[Loco]
+ZORC.ID=6003
+TSE=DCC.128
+Addr=26
+Name=F3A
+Image=6003
+PartNum=
+State=Betrieb
+ZORC.FUMO=14/28 FU
+Date=2011.08.12
+ZORC.Date=1313143020
+ZORC.Hersteller=
+Country=US
+Engine=Diesel
+Company=SF
+Autor=n.n.
+SpeedFwd=100
+SpeedRev=100
+SpeedRng=25
+System-AZ=1
+System-BZ=1
+SystemABK=1
+[Decoder]
+Decoder=
+Manufactor=
+[/Decoder]
+[Tacho]
+ZORC.Tachofile=0221Z100mpH.bmp
+Design=221
+TachoAcc=5
+TachoDec=8
+[/Tacho]
+// *** FX0 ***
+[Fx]
+Num=0
+Mode=Switch
+Image=741
+FX00File=0741.05 Licht.bmp
+FX00Name=Abblendlicht
+FX00combo=2
+FX00mode=0
+[/Fx]
+// *** FX1 ***
+[Fx]
+Num=1
+Mode=Switch
+Image=745
+FX01File=0745.05 C-Red.bmp
+FX01Name=C-Red
+FX01combo=6
+FX01mode=0
+[/Fx]
+// *** FX2 ***
+[Fx]
+Num=2
+Mode=Switch
+Image=755
+FX02File=0755.05 LightBell.bmp
+FX02Name=LightBell
+FX02combo=16
+FX02mode=0
+[/Fx]
+// *** FX3 ***
+[Fx]
+Num=3
+Mode=Switch
+Image=764
+FX03File=0764.05 Kupplung.bmp
+FX03Name=Kupplung
+FX03combo=21
+FX03mode=0
+[/Fx]
+// *** FX4 ***
+[Fx]
+Num=4
+Mode=Switch
+Image=746
+FX04File=0746.05 CabLight.bmp
+FX04Name=CabLight
+FX04combo=7
+FX04mode=0
+[/Fx]
+// *** FX5 ***
+[Fx]
+Num=5
+Mode=Switch
+Image=743
+FX05File=0743.05 C-White.bmp
+FX05Name=C-White
+FX05combo=4
+FX05mode=0
+[/Fx]
+// *** FX6 ***
+[Fx]
+Num=6
+Mode=Switch
+Image=742
+FX06File=0742.05 Fernlicht.bmp
+FX06Name=Fernlicht
+FX06combo=3
+FX06mode=0
+[/Fx]
+// *** FX7 ***
+[Fx]
+Num=7
+Mode=Switch
+Image=773
+FX07File=0773.05 Horn1.bmp
+FX07Name=Horn1
+FX07combo=28
+FX07mode=0
+[/Fx]
+// *** FX8 ***
+[Fx]
+Num=8
+Mode=Switch
+Image=774
+FX08File=0774.05 Horn2.bmp
+FX08Name=Horn2
+FX08combo=29
+FX08mode=0
+[/Fx]
+// *** FX9 ***
+[Fx]
+Num=9
+Mode=Switch
+Image=784
+FX09File=0784.05 EngineStart.bmp
+FX09Name=EngineStart
+FX09combo=39
+FX09mode=0
+[/Fx]
+// *** FX10 ***
+[Fx]
+Num=10
+Mode=Switch
+Image=744
+FX10File=0744.05 C-Green.bmp
+FX10Name=C-Green
+FX10combo=5
+FX10mode=0
+[/Fx]
+// *** FX11 ***
+[Fx]
+Num=11
+Mode=Switch
+Image=753
+FX11File=0753.05 L-NumberBoard.bmp
+FX11Name=L-NumberBoard
+FX11combo=14
+FX11mode=0
+[/Fx]
+// *** FX12 ***
+[Fx]
+Num=12
+Mode=Switch
+Image=712
+FX12File=0712.05 Fx12.bmp
+FX12Name=Fx12
+FX12combo=0
+FX12mode=0
+[/Fx]
+// *** FX13 ***
+[Fx]
+Num=13
+Mode=Switch
+Image=713
+FX13File=0713.05 Fx13.bmp
+FX13Name=Fx13
+FX13combo=0
+FX13mode=0
+[/Fx]
+// *** FX14 ***
+[Fx]
+Num=14
+Mode=Switch
+Image=714
+FX14File=0714.05 Fx14.bmp
+FX14Name=Fx14
+FX14combo=0
+FX14mode=0
+[/Fx]
+// *** FX15 ***
+[Fx]
+Num=15
+Mode=Switch
+Image=715
+FX15File=0715.05 Fx15.bmp
+FX15Name=Fx15
+FX15combo=0
+FX15mode=0
+[/Fx]
+// *** FX16 ***
+[Fx]
+Num=16
+Mode=Switch
+Image=716
+FX16File=0716.05 Fx16.bmp
+FX16Name=Fx16
+FX16combo=0
+FX16mode=0
+[/Fx]
+// *** FX17 ***
+[Fx]
+Num=17
+Mode=Switch
+Image=717
+FX17File=0717.05 Fx17.bmp
+FX17Name=Fx17
+FX17combo=0
+FX17mode=0
+[/Fx]
+// *** FX18 ***
+[Fx]
+Num=18
+Mode=Switch
+Image=718
+FX18File=0718.05 Fx18.bmp
+FX18Name=FX18
+FX18combo=0
+FX18mode=0
+[/Fx]
+// *** FX19 ***
+[Fx]
+Num=19
+Mode=Switch
+Image=791
+FX19File=0791.05 MuteOn.bmp
+FX19Name=MuteOn
+FX19combo=45
+FX19mode=0
+[/Fx]
+// *** FX20 ***
+[Fx]
+Num=20
+Mode=Switch
+Image=720
+FX20File=0720.05 Fx20.bmp
+FX20Name=Fx20
+FX20combo=0
+FX20mode=0
+[/Fx]
+// *** FX21 ***
+[Fx]
+Num=21
+Mode=Switch
+Image=721
+FX21File=0721.05 Fx21.bmp
+FX21Name=Fx21
+FX21combo=0
+FX21mode=0
+[/Fx]
+// *** FX22 ***
+[Fx]
+Num=22
+Mode=Switch
+Image=722
+FX22File=0722.05 Fx22.bmp
+FX22Name=Fx22
+FX22combo=0
+FX22mode=0
+[/Fx]
+// *** FX23 ***
+[Fx]
+Num=23
+Mode=Switch
+Image=723
+FX23File=0723.05 Fx23.bmp
+FX23Name=Fx23
+FX23combo=0
+FX23mode=0
+[/Fx]
+// *** FX24 ***
+[Fx]
+Num=24
+Mode=Switch
+Image=724
+FX24File=0724.05 Fx24.bmp
+FX24Name=Fx24
+FX24combo=0
+FX24mode=0
+[/Fx]
+// *** FX25 ***
+[Fx]
+Num=25
+Mode=Switch
+Image=725
+FX25File=0725.05 Fx25.bmp
+FX25Name=Fx25
+FX25combo=0
+FX25mode=0
+[/Fx]
+// *** FX26 ***
+[Fx]
+Num=26
+Mode=Switch
+Image=726
+FX26File=0726.05 Fx26.bmp
+FX26Name=Fx26
+FX26combo=0
+FX26mode=0
+[/Fx]
+// *** FX27 ***
+[Fx]
+Num=27
+Mode=Switch
+Image=727
+FX27File=0727.05 Fx27.bmp
+FX27Name=Fx27
+FX27combo=0
+FX27mode=0
+[/Fx]
+// *** FX28 ***
+[Fx]
+Num=28
+Mode=Switch
+Image=728
+FX28File=0728.05 Fx28.bmp
+FX28Name=Fx28
+FX28combo=0
+FX28mode=0
+[/Fx]
+// *** FX29 ***
+[Fx]
+Num=29
+Mode=
+Image=
+[/Fx]
+// *** FX30 ***
+[Fx]
+Num=30
+Mode=
+Image=
+[/Fx]
+// *** FX31 ***
+[Fx]
+Num=31
+Mode=
+Image=
+[/Fx]
+[/Loco]
+// *********************************************
+// *************** F3B ***************
+[Loco]
+ZORC.ID=6004
+TSE=DCC.128
+Addr=27
+Name=F3B
+Image=6004
+PartNum=
+State=Betrieb
+ZORC.FUMO=14/28 FU
+Date=2011.08.12
+ZORC.Date=1313143020
+ZORC.Hersteller=
+Country=US
+Engine=Diesel
+Company=
+Autor=n.n.
+SpeedFwd=100
+SpeedRev=100
+SpeedRng=25
+System-AZ=1
+System-BZ=1
+SystemABK=1
+[Decoder]
+Decoder=
+Manufactor=
+[/Decoder]
+[Tacho]
+ZORC.Tachofile=0221Z100mpH.bmp
+Design=221
+TachoAcc=5
+TachoDec=8
+[/Tacho]
+// *** FX0 ***
+[Fx]
+Num=0
+Mode=Switch
+Image=700
+FX00File=0700.05 Fx0.bmp
+FX00Name=Fx0
+FX00combo=0
+FX00mode=0
+[/Fx]
+// *** FX1 ***
+[Fx]
+Num=1
+Mode=Switch
+Image=754
+FX01File=0754.05 Backlight.bmp
+FX01Name=Backlight
+FX01combo=15
+FX01mode=0
+[/Fx]
+// *** FX2 ***
+[Fx]
+Num=2
+Mode=Switch
+Image=702
+FX02File=0702.05 Fx2.bmp
+FX02Name=Fx2
+FX02combo=0
+FX02mode=0
+[/Fx]
+// *** FX3 ***
+[Fx]
+Num=3
+Mode=Switch
+Image=703
+FX03File=0703.05 Fx3.bmp
+FX03Name=Fx3
+FX03combo=0
+FX03mode=0
+[/Fx]
+// *** FX4 ***
+[Fx]
+Num=4
+Mode=Switch
+Image=704
+FX04File=0704.05 Fx4.bmp
+FX04Name=Fx4
+FX04combo=0
+FX04mode=0
+[/Fx]
+// *** FX5 ***
+[Fx]
+Num=5
+Mode=Switch
+Image=705
+FX05File=0705.05 Fx5.bmp
+FX05Name=Fx5
+FX05combo=0
+FX05mode=0
+[/Fx]
+// *** FX6 ***
+[Fx]
+Num=6
+Mode=Switch
+Image=706
+FX06File=0706.05 Fx6.bmp
+FX06Name=Fx6
+FX06combo=0
+FX06mode=0
+[/Fx]
+// *** FX7 ***
+[Fx]
+Num=7
+Mode=Switch
+Image=707
+FX07File=0707.05 Fx7.bmp
+FX07Name=Fx7
+FX07combo=0
+FX07mode=0
+[/Fx]
+// *** FX8 ***
+[Fx]
+Num=8
+Mode=Switch
+Image=708
+FX08File=0708.05 Fx8.bmp
+FX08Name=Fx8
+FX08combo=0
+FX08mode=0
+[/Fx]
+// *** FX9 ***
+[Fx]
+Num=9
+Mode=Switch
+Image=784
+FX09File=0784.05 EngineStart.bmp
+FX09Name=EngineStart
+FX09combo=39
+FX09mode=0
+[/Fx]
+// *** FX10 ***
+[Fx]
+Num=10
+Mode=Switch
+Image=710
+FX10File=0710.05 Fx10.bmp
+FX10Name=Fx10
+FX10combo=0
+FX10mode=0
+[/Fx]
+// *** FX11 ***
+[Fx]
+Num=11
+Mode=Switch
+Image=711
+FX11File=0711.05 Fx11.bmp
+FX11Name=Fx11
+FX11combo=0
+FX11mode=0
+[/Fx]
+// *** FX12 ***
+[Fx]
+Num=12
+Mode=Switch
+Image=712
+FX12File=0712.05 Fx12.bmp
+FX12Name=Fx12
+FX12combo=0
+FX12mode=0
+[/Fx]
+// *** FX13 ***
+[Fx]
+Num=13
+Mode=Switch
+Image=713
+FX13File=0713.05 Fx13.bmp
+FX13Name=Fx13
+FX13combo=0
+FX13mode=0
+[/Fx]
+// *** FX14 ***
+[Fx]
+Num=14
+Mode=Switch
+Image=714
+FX14File=0714.05 Fx14.bmp
+FX14Name=Fx14
+FX14combo=0
+FX14mode=0
+[/Fx]
+// *** FX15 ***
+[Fx]
+Num=15
+Mode=Switch
+Image=715
+FX15File=0715.05 Fx15.bmp
+FX15Name=Fx15
+FX15combo=0
+FX15mode=0
+[/Fx]
+// *** FX16 ***
+[Fx]
+Num=16
+Mode=Switch
+Image=716
+FX16File=0716.05 Fx16.bmp
+FX16Name=Fx16
+FX16combo=0
+FX16mode=0
+[/Fx]
+// *** FX17 ***
+[Fx]
+Num=17
+Mode=Switch
+Image=717
+FX17File=0717.05 Fx17.bmp
+FX17Name=Fx17
+FX17combo=0
+FX17mode=0
+[/Fx]
+// *** FX18 ***
+[Fx]
+Num=18
+Mode=Switch
+Image=718
+FX18File=0718.05 Fx18.bmp
+FX18Name=FX18
+FX18combo=0
+FX18mode=0
+[/Fx]
+// *** FX19 ***
+[Fx]
+Num=19
+Mode=Switch
+Image=791
+FX19File=0791.05 MuteOn.bmp
+FX19Name=MuteOn
+FX19combo=45
+FX19mode=0
+[/Fx]
+// *** FX20 ***
+[Fx]
+Num=20
+Mode=Switch
+Image=720
+FX20File=0720.05 Fx20.bmp
+FX20Name=Fx20
+FX20combo=0
+FX20mode=0
+[/Fx]
+// *** FX21 ***
+[Fx]
+Num=21
+Mode=Switch
+Image=721
+FX21File=0721.05 Fx21.bmp
+FX21Name=Fx21
+FX21combo=0
+FX21mode=0
+[/Fx]
+// *** FX22 ***
+[Fx]
+Num=22
+Mode=Switch
+Image=722
+FX22File=0722.05 Fx22.bmp
+FX22Name=Fx22
+FX22combo=0
+FX22mode=0
+[/Fx]
+// *** FX23 ***
+[Fx]
+Num=23
+Mode=Switch
+Image=723
+FX23File=0723.05 Fx23.bmp
+FX23Name=Fx23
+FX23combo=0
+FX23mode=0
+[/Fx]
+// *** FX24 ***
+[Fx]
+Num=24
+Mode=Switch
+Image=724
+FX24File=0724.05 Fx24.bmp
+FX24Name=Fx24
+FX24combo=0
+FX24mode=0
+[/Fx]
+// *** FX25 ***
+[Fx]
+Num=25
+Mode=Switch
+Image=725
+FX25File=0725.05 Fx25.bmp
+FX25Name=Fx25
+FX25combo=0
+FX25mode=0
+[/Fx]
+// *** FX26 ***
+[Fx]
+Num=26
+Mode=Switch
+Image=726
+FX26File=0726.05 Fx26.bmp
+FX26Name=Fx26
+FX26combo=0
+FX26mode=0
+[/Fx]
+// *** FX27 ***
+[Fx]
+Num=27
+Mode=Switch
+Image=727
+FX27File=0727.05 Fx27.bmp
+FX27Name=Fx27
+FX27combo=0
+FX27mode=0
+[/Fx]
+// *** FX28 ***
+[Fx]
+Num=28
+Mode=Switch
+Image=728
+FX28File=0728.05 Fx28.bmp
+FX28Name=Fx28
+FX28combo=0
+FX28mode=0
+[/Fx]
+// *** FX29 ***
+[Fx]
+Num=29
+Mode=
+Image=
+[/Fx]
+// *** FX30 ***
+[Fx]
+Num=30
+Mode=
+Image=
+[/Fx]
+// *** FX31 ***
+[Fx]
+Num=31
+Mode=
+Image=
+[/Fx]
+[/Loco]
+// *********************************************
+// *************** Veranda X74 ***************
+[Loco]
+ZORC.ID=6009
+TSE=DCC.128
+Addr=74
+Name=Veranda X74
+Image=6009
+PartNum=ATH88669
+State=Betrieb
+ZORC.FUMO=14/28 FU
+Date=2010.08.01
+ZORC.Date=1280681880
+ZORC.Hersteller=Athearn
+Country=US
+Engine=Diesel
+Company=UnionPacific
+Autor=n.n.
+SpeedFwd=79
+SpeedRev=79
+SpeedRng=29
+System-AZ=1
+System-BZ=1
+SystemABK=1
+[Decoder]
+Decoder=MX642 MX64 MX680
+Manufactor=
+[/Decoder]
+[Tacho]
+ZORC.Tachofile=0222Z100mpH.bmp
+Design=222
+TachoAcc=5
+TachoDec=8
+[/Tacho]
+// *** FX0 ***
+[Fx]
+Num=0
+Mode=Switch
+Image=741
+FX00File=0741.05 Licht.bmp
+FX00Name=Licht
+FX00combo=2
+FX00mode=0
+[/Fx]
+// *** FX1 ***
+[Fx]
+Num=1
+Mode=Switch
+Image=745
+FX01File=0745.05 C-Red.bmp
+FX01Name=Class-Red
+FX01combo=6
+FX01mode=0
+[/Fx]
+// *** FX2 ***
+[Fx]
+Num=2
+Mode=Switch
+Image=755
+FX02File=0755.05 LightBell.bmp
+FX02Name=MarslightBell
+FX02combo=16
+FX02mode=0
+[/Fx]
+// *** FX3 ***
+[Fx]
+Num=3
+Mode=Pulse
+Image=764
+FX03File=0764.05 Kupplung.bmp
+FX03Name=Kupplung
+FX03combo=21
+FX03mode=1
+[/Fx]
+// *** FX4 ***
+[Fx]
+Num=4
+Mode=Switch
+Image=746
+FX04File=0746.05 CabLight.bmp
+FX04Name=CabLight
+FX04combo=7
+FX04mode=0
+[/Fx]
+// *** FX5 ***
+[Fx]
+Num=5
+Mode=Switch
+Image=743
+FX05File=0743.05 C-White.bmp
+FX05Name=Class-White
+FX05combo=4
+FX05mode=0
+[/Fx]
+// *** FX6 ***
+[Fx]
+Num=6
+Mode=Switch
+Image=742
+FX06File=0742.05 Fernlicht.bmp
+FX06Name=Fernlicht
+FX06combo=3
+FX06mode=0
+[/Fx]
+// *** FX7 ***
+[Fx]
+Num=7
+Mode=Pulse
+Image=773
+FX07File=0773.05 Horn1.bmp
+FX07Name=Horn1
+FX07combo=28
+FX07mode=1
+[/Fx]
+// *** FX8 ***
+[Fx]
+Num=8
+Mode=Switch
+Image=753
+FX08File=0753.05 L-NumberBoard.bmp
+FX08Name=NumberBoard
+FX08combo=14
+FX08mode=0
+[/Fx]
+// *** FX9 ***
+[Fx]
+Num=9
+Mode=Switch
+Image=784
+FX09File=0784.05 EngineStart.bmp
+FX09Name=EngineStart
+FX09combo=39
+FX09mode=0
+[/Fx]
+// *** FX10 ***
+[Fx]
+Num=10
+Mode=Switch
+Image=744
+FX10File=0744.05 C-Green.bmp
+FX10Name=Class-Green
+FX10combo=5
+FX10mode=0
+[/Fx]
+// *** FX11 ***
+[Fx]
+Num=11
+Mode=Switch
+Image=754
+FX11File=0754.05 Backlight.bmp
+FX11Name=Backlight
+FX11combo=15
+FX11mode=0
+[/Fx]
+// *** FX12 ***
+[Fx]
+Num=12
+Mode=Switch
+Image=712
+FX12File=0712.05 Fx12.bmp
+FX12Name=Fx12
+FX12combo=0
+FX12mode=0
+[/Fx]
+// *** FX13 ***
+[Fx]
+Num=13
+Mode=Switch
+Image=713
+FX13File=0713.05 Fx13.bmp
+FX13Name=Fx13
+FX13combo=0
+FX13mode=0
+[/Fx]
+// *** FX14 ***
+[Fx]
+Num=14
+Mode=Switch
+Image=714
+FX14File=0714.05 Fx14.bmp
+FX14Name=Fx14
+FX14combo=0
+FX14mode=0
+[/Fx]
+// *** FX15 ***
+[Fx]
+Num=15
+Mode=Switch
+Image=715
+FX15File=0715.05 Fx15.bmp
+FX15Name=Fx15
+FX15combo=0
+FX15mode=0
+[/Fx]
+// *** FX16 ***
+[Fx]
+Num=16
+Mode=Switch
+Image=716
+FX16File=0716.05 Fx16.bmp
+FX16Name=Fx16
+FX16combo=0
+FX16mode=0
+[/Fx]
+// *** FX17 ***
+[Fx]
+Num=17
+Mode=Switch
+Image=717
+FX17File=0717.05 Fx17.bmp
+FX17Name=Fx17
+FX17combo=0
+FX17mode=0
+[/Fx]
+// *** FX18 ***
+[Fx]
+Num=18
+Mode=Switch
+Image=898
+FX18File=0898.05 Sun2.bmp
+FX18Name=ToggleSound
+FX18combo=51
+FX18mode=0
+[/Fx]
+// *** FX19 ***
+[Fx]
+Num=19
+Mode=Switch
+Image=791
+FX19File=0791.05 MuteOn.bmp
+FX19Name=MuteOn
+FX19combo=45
+FX19mode=0
+[/Fx]
+// *** FX20 ***
+[Fx]
+Num=20
+Mode=Switch
+Image=720
+FX20File=0720.05 Fx20.bmp
+FX20Name=Fx20
+FX20combo=0
+FX20mode=0
+[/Fx]
+// *** FX21 ***
+[Fx]
+Num=21
+Mode=Switch
+Image=721
+FX21File=0721.05 Fx21.bmp
+FX21Name=Fx21
+FX21combo=0
+FX21mode=0
+[/Fx]
+// *** FX22 ***
+[Fx]
+Num=22
+Mode=Switch
+Image=722
+FX22File=0722.05 Fx22.bmp
+FX22Name=Fx22
+FX22combo=0
+FX22mode=0
+[/Fx]
+// *** FX23 ***
+[Fx]
+Num=23
+Mode=Switch
+Image=723
+FX23File=0723.05 Fx23.bmp
+FX23Name=Fx23
+FX23combo=0
+FX23mode=0
+[/Fx]
+// *** FX24 ***
+[Fx]
+Num=24
+Mode=Switch
+Image=724
+FX24File=0724.05 Fx24.bmp
+FX24Name=Fx24
+FX24combo=0
+FX24mode=0
+[/Fx]
+// *** FX25 ***
+[Fx]
+Num=25
+Mode=Switch
+Image=725
+FX25File=0725.05 Fx25.bmp
+FX25Name=Fx25
+FX25combo=0
+FX25mode=0
+[/Fx]
+// *** FX26 ***
+[Fx]
+Num=26
+Mode=Switch
+Image=726
+FX26File=0726.05 Fx26.bmp
+FX26Name=Fx26
+FX26combo=0
+FX26mode=0
+[/Fx]
+// *** FX27 ***
+[Fx]
+Num=27
+Mode=Switch
+Image=727
+FX27File=0727.05 Fx27.bmp
+FX27Name=Fx27
+FX27combo=0
+FX27mode=0
+[/Fx]
+// *** FX28 ***
+[Fx]
+Num=28
+Mode=Switch
+Image=728
+FX28File=0728.05 Fx28.bmp
+FX28Name=Fx28
+FX28combo=0
+FX28mode=0
+[/Fx]
+// *** FX29 ***
+[Fx]
+Num=29
+Mode=
+Image=
+[/Fx]
+// *** FX30 ***
+[Fx]
+Num=30
+Mode=
+Image=
+[/Fx]
+// *** FX31 ***
+[Fx]
+Num=31
+Mode=
+Image=
+[/Fx]
+[/Loco]
+// *********************************************
+// *************** E8A ***************
+[Loco]
+ZORC.ID=6010
+TSE=DCC.128
+Addr=931
+Name=E8A
+Image=6010
+PartNum=920-48350
+State=Betrieb
+ZORC.FUMO=14/28 FU
+Date=2011.01.01
+ZORC.Date=1293901140
+ZORC.Hersteller=Life-Like Proto 2000
+Country=US
+Engine=Diesel
+Company=Union Pacific
+Autor=n.n.
+SpeedFwd=110
+SpeedRev=110
+SpeedRng=29
+System-AZ=1
+System-BZ=1
+SystemABK=1
+[Decoder]
+Decoder=MX642
+Manufactor=
+[/Decoder]
+[Tacho]
+ZORC.Tachofile=0222Z100mpH.bmp
+Design=222
+TachoAcc=5
+TachoDec=8
+[/Tacho]
+// *** FX0 ***
+[Fx]
+Num=0
+Mode=Switch
+Image=741
+FX00File=0741.05 Licht.bmp
+FX00Name=Licht
+FX00combo=2
+FX00mode=0
+[/Fx]
+// *** FX1 ***
+[Fx]
+Num=1
+Mode=Switch
+Image=745
+FX01File=0745.05 C-Red.bmp
+FX01Name=Class-Red
+FX01combo=6
+FX01mode=0
+[/Fx]
+// *** FX2 ***
+[Fx]
+Num=2
+Mode=Switch
+Image=755
+FX02File=0755.05 LightBell.bmp
+FX02Name=MarslightBell
+FX02combo=16
+FX02mode=0
+[/Fx]
+// *** FX3 ***
+[Fx]
+Num=3
+Mode=Pulse
+Image=764
+FX03File=0764.05 Kupplung.bmp
+FX03Name=Kupplung
+FX03combo=21
+FX03mode=1
+[/Fx]
+// *** FX4 ***
+[Fx]
+Num=4
+Mode=Switch
+Image=746
+FX04File=0746.05 CabLight.bmp
+FX04Name=CabLight
+FX04combo=7
+FX04mode=0
+[/Fx]
+// *** FX5 ***
+[Fx]
+Num=5
+Mode=Switch
+Image=743
+FX05File=0743.05 C-White.bmp
+FX05Name=Class-White
+FX05combo=4
+FX05mode=0
+[/Fx]
+// *** FX6 ***
+[Fx]
+Num=6
+Mode=Switch
+Image=742
+FX06File=0742.05 Fernlicht.bmp
+FX06Name=Fernlicht
+FX06combo=3
+FX06mode=0
+[/Fx]
+// *** FX7 ***
+[Fx]
+Num=7
+Mode=Pulse
+Image=773
+FX07File=0773.05 Horn1.bmp
+FX07Name=Horn1
+FX07combo=28
+FX07mode=1
+[/Fx]
+// *** FX8 ***
+[Fx]
+Num=8
+Mode=Pulse
+Image=774
+FX08File=0774.05 Horn2.bmp
+FX08Name=Horn2
+FX08combo=29
+FX08mode=1
+[/Fx]
+// *** FX9 ***
+[Fx]
+Num=9
+Mode=Switch
+Image=784
+FX09File=0784.05 EngineStart.bmp
+FX09Name=EngineStart
+FX09combo=39
+FX09mode=0
+[/Fx]
+// *** FX10 ***
+[Fx]
+Num=10
+Mode=Switch
+Image=744
+FX10File=0744.05 C-Green.bmp
+FX10Name=Class-Green
+FX10combo=5
+FX10mode=0
+[/Fx]
+// *** FX11 ***
+[Fx]
+Num=11
+Mode=Switch
+Image=753
+FX11File=0753.05 L-NumberBoard.bmp
+FX11Name=NumberBoard
+FX11combo=14
+FX11mode=0
+[/Fx]
+// *** FX12 ***
+[Fx]
+Num=12
+Mode=Switch
+Image=712
+FX12File=0712.05 Fx12.bmp
+FX12Name=Fx12
+FX12combo=0
+FX12mode=0
+[/Fx]
+// *** FX13 ***
+[Fx]
+Num=13
+Mode=Switch
+Image=713
+FX13File=0713.05 Fx13.bmp
+FX13Name=Fx13
+FX13combo=0
+FX13mode=0
+[/Fx]
+// *** FX14 ***
+[Fx]
+Num=14
+Mode=Switch
+Image=714
+FX14File=0714.05 Fx14.bmp
+FX14Name=Fx14
+FX14combo=0
+FX14mode=0
+[/Fx]
+// *** FX15 ***
+[Fx]
+Num=15
+Mode=Switch
+Image=715
+FX15File=0715.05 Fx15.bmp
+FX15Name=Fx15
+FX15combo=0
+FX15mode=0
+[/Fx]
+// *** FX16 ***
+[Fx]
+Num=16
+Mode=Switch
+Image=762
+FX16File=0762.05 Lüfter.bmp
+FX16Name=Lüfter
+FX16combo=19
+FX16mode=0
+[/Fx]
+// *** FX17 ***
+[Fx]
+Num=17
+Mode=Pulse
+Image=773
+FX17File=0773.05 Horn1.bmp
+FX17Name=Horn2xkurz
+FX17combo=28
+FX17mode=1
+[/Fx]
+// *** FX18 ***
+[Fx]
+Num=18
+Mode=Switch
+Image=898
+FX18File=0898.05 Sun2.bmp
+FX18Name=ToggleSound
+FX18combo=51
+FX18mode=0
+[/Fx]
+// *** FX19 ***
+[Fx]
+Num=19
+Mode=Switch
+Image=791
+FX19File=0791.05 MuteOn.bmp
+FX19Name=MuteOn
+FX19combo=45
+FX19mode=0
+[/Fx]
+// *** FX20 ***
+[Fx]
+Num=20
+Mode=Switch
+Image=720
+FX20File=0720.05 Fx20.bmp
+FX20Name=Fx20
+FX20combo=0
+FX20mode=0
+[/Fx]
+// *** FX21 ***
+[Fx]
+Num=21
+Mode=Switch
+Image=721
+FX21File=0721.05 Fx21.bmp
+FX21Name=Fx21
+FX21combo=0
+FX21mode=0
+[/Fx]
+// *** FX22 ***
+[Fx]
+Num=22
+Mode=Switch
+Image=722
+FX22File=0722.05 Fx22.bmp
+FX22Name=Fx22
+FX22combo=0
+FX22mode=0
+[/Fx]
+// *** FX23 ***
+[Fx]
+Num=23
+Mode=Switch
+Image=723
+FX23File=0723.05 Fx23.bmp
+FX23Name=Fx23
+FX23combo=0
+FX23mode=0
+[/Fx]
+// *** FX24 ***
+[Fx]
+Num=24
+Mode=Switch
+Image=724
+FX24File=0724.05 Fx24.bmp
+FX24Name=Fx24
+FX24combo=0
+FX24mode=0
+[/Fx]
+// *** FX25 ***
+[Fx]
+Num=25
+Mode=Switch
+Image=725
+FX25File=0725.05 Fx25.bmp
+FX25Name=Fx25
+FX25combo=0
+FX25mode=0
+[/Fx]
+// *** FX26 ***
+[Fx]
+Num=26
+Mode=Switch
+Image=726
+FX26File=0726.05 Fx26.bmp
+FX26Name=Fx26
+FX26combo=0
+FX26mode=0
+[/Fx]
+// *** FX27 ***
+[Fx]
+Num=27
+Mode=Switch
+Image=727
+FX27File=0727.05 Fx27.bmp
+FX27Name=Fx27
+FX27combo=0
+FX27mode=0
+[/Fx]
+// *** FX28 ***
+[Fx]
+Num=28
+Mode=Switch
+Image=728
+FX28File=0728.05 Fx28.bmp
+FX28Name=Fx28
+FX28combo=0
+FX28mode=0
+[/Fx]
+// *** FX29 ***
+[Fx]
+Num=29
+Mode=
+Image=
+[/Fx]
+// *** FX30 ***
+[Fx]
+Num=30
+Mode=
+Image=
+[/Fx]
+// *** FX31 ***
+[Fx]
+Num=31
+Mode=
+Image=
+[/Fx]
+[/Loco]
+// *********************************************
+// *************** E8B ***************
+[Loco]
+ZORC.ID=6011
+TSE=DCC.128
+Addr=933
+Name=E8B
+Image=6011
+PartNum=920-48350
+State=Betrieb
+ZORC.FUMO=14/28 FU
+Date=2011.01.01
+ZORC.Date=1293901140
+ZORC.Hersteller=Life-Like Proto 2000
+Country=US
+Engine=Diesel
+Company=Union Pacific
+Autor=n.n.
+SpeedFwd=110
+SpeedRev=110
+SpeedRng=29
+System-AZ=1
+System-BZ=1
+SystemABK=1
+[Decoder]
+Decoder=MX640
+Manufactor=
+[/Decoder]
+[Tacho]
+ZORC.Tachofile=0222Z100mpH.bmp
+Design=222
+TachoAcc=5
+TachoDec=8
+[/Tacho]
+// *** FX0 ***
+[Fx]
+Num=0
+Mode=Switch
+Image=741
+FX00File=0741.05 Licht.bmp
+FX00Name=Licht
+FX00combo=2
+FX00mode=0
+[/Fx]
+// *** FX1 ***
+[Fx]
+Num=1
+Mode=Switch
+Image=701
+FX01File=0701.05 Fx1.bmp
+FX01Name=Fx1
+FX01combo=0
+FX01mode=0
+[/Fx]
+// *** FX2 ***
+[Fx]
+Num=2
+Mode=Switch
+Image=702
+FX02File=0702.05 Fx2.bmp
+FX02Name=Fx2
+FX02combo=0
+FX02mode=0
+[/Fx]
+// *** FX3 ***
+[Fx]
+Num=3
+Mode=Switch
+Image=703
+FX03File=0703.05 Fx3.bmp
+FX03Name=Fx3
+FX03combo=0
+FX03mode=0
+[/Fx]
+// *** FX4 ***
+[Fx]
+Num=4
+Mode=Switch
+Image=704
+FX04File=0704.05 Fx4.bmp
+FX04Name=Fx4
+FX04combo=0
+FX04mode=0
+[/Fx]
+// *** FX5 ***
+[Fx]
+Num=5
+Mode=Switch
+Image=705
+FX05File=0705.05 Fx5.bmp
+FX05Name=Fx5
+FX05combo=0
+FX05mode=0
+[/Fx]
+// *** FX6 ***
+[Fx]
+Num=6
+Mode=Switch
+Image=706
+FX06File=0706.05 Fx6.bmp
+FX06Name=Fx6
+FX06combo=0
+FX06mode=0
+[/Fx]
+// *** FX7 ***
+[Fx]
+Num=7
+Mode=Switch
+Image=707
+FX07File=0707.05 Fx7.bmp
+FX07Name=Fx7
+FX07combo=0
+FX07mode=0
+[/Fx]
+// *** FX8 ***
+[Fx]
+Num=8
+Mode=Switch
+Image=708
+FX08File=0708.05 Fx8.bmp
+FX08Name=Fx8
+FX08combo=0
+FX08mode=0
+[/Fx]
+// *** FX9 ***
+[Fx]
+Num=9
+Mode=Switch
+Image=784
+FX09File=0784.05 EngineStart.bmp
+FX09Name=EngineStart
+FX09combo=39
+FX09mode=0
+[/Fx]
+// *** FX10 ***
+[Fx]
+Num=10
+Mode=Switch
+Image=710
+FX10File=0710.05 Fx10.bmp
+FX10Name=Fx10
+FX10combo=0
+FX10mode=0
+[/Fx]
+// *** FX11 ***
+[Fx]
+Num=11
+Mode=Switch
+Image=711
+FX11File=0711.05 Fx11.bmp
+FX11Name=Fx11
+FX11combo=0
+FX11mode=0
+[/Fx]
+// *** FX12 ***
+[Fx]
+Num=12
+Mode=Switch
+Image=712
+FX12File=0712.05 Fx12.bmp
+FX12Name=Fx12
+FX12combo=0
+FX12mode=0
+[/Fx]
+// *** FX13 ***
+[Fx]
+Num=13
+Mode=Switch
+Image=713
+FX13File=0713.05 Fx13.bmp
+FX13Name=Fx13
+FX13combo=0
+FX13mode=0
+[/Fx]
+// *** FX14 ***
+[Fx]
+Num=14
+Mode=Switch
+Image=714
+FX14File=0714.05 Fx14.bmp
+FX14Name=Fx14
+FX14combo=0
+FX14mode=0
+[/Fx]
+// *** FX15 ***
+[Fx]
+Num=15
+Mode=Switch
+Image=715
+FX15File=0715.05 Fx15.bmp
+FX15Name=Fx15
+FX15combo=0
+FX15mode=0
+[/Fx]
+// *** FX16 ***
+[Fx]
+Num=16
+Mode=Switch
+Image=716
+FX16File=0716.05 Fx16.bmp
+FX16Name=Fx16
+FX16combo=0
+FX16mode=0
+[/Fx]
+// *** FX17 ***
+[Fx]
+Num=17
+Mode=Switch
+Image=717
+FX17File=0717.05 Fx17.bmp
+FX17Name=Fx17
+FX17combo=0
+FX17mode=0
+[/Fx]
+// *** FX18 ***
+[Fx]
+Num=18
+Mode=Switch
+Image=898
+FX18File=0898.05 Sun2.bmp
+FX18Name=ToggleSound
+FX18combo=51
+FX18mode=0
+[/Fx]
+// *** FX19 ***
+[Fx]
+Num=19
+Mode=Switch
+Image=791
+FX19File=0791.05 MuteOn.bmp
+FX19Name=MuteOn
+FX19combo=45
+FX19mode=0
+[/Fx]
+// *** FX20 ***
+[Fx]
+Num=20
+Mode=Switch
+Image=720
+FX20File=0720.05 Fx20.bmp
+FX20Name=Fx20
+FX20combo=0
+FX20mode=0
+[/Fx]
+// *** FX21 ***
+[Fx]
+Num=21
+Mode=Switch
+Image=721
+FX21File=0721.05 Fx21.bmp
+FX21Name=Fx21
+FX21combo=0
+FX21mode=0
+[/Fx]
+// *** FX22 ***
+[Fx]
+Num=22
+Mode=Switch
+Image=722
+FX22File=0722.05 Fx22.bmp
+FX22Name=Fx22
+FX22combo=0
+FX22mode=0
+[/Fx]
+// *** FX23 ***
+[Fx]
+Num=23
+Mode=Switch
+Image=723
+FX23File=0723.05 Fx23.bmp
+FX23Name=Fx23
+FX23combo=0
+FX23mode=0
+[/Fx]
+// *** FX24 ***
+[Fx]
+Num=24
+Mode=Switch
+Image=724
+FX24File=0724.05 Fx24.bmp
+FX24Name=Fx24
+FX24combo=0
+FX24mode=0
+[/Fx]
+// *** FX25 ***
+[Fx]
+Num=25
+Mode=Switch
+Image=725
+FX25File=0725.05 Fx25.bmp
+FX25Name=Fx25
+FX25combo=0
+FX25mode=0
+[/Fx]
+// *** FX26 ***
+[Fx]
+Num=26
+Mode=Switch
+Image=726
+FX26File=0726.05 Fx26.bmp
+FX26Name=Fx26
+FX26combo=0
+FX26mode=0
+[/Fx]
+// *** FX27 ***
+[Fx]
+Num=27
+Mode=Switch
+Image=727
+FX27File=0727.05 Fx27.bmp
+FX27Name=Fx27
+FX27combo=0
+FX27mode=0
+[/Fx]
+// *** FX28 ***
+[Fx]
+Num=28
+Mode=Switch
+Image=728
+FX28File=0728.05 Fx28.bmp
+FX28Name=Fx28
+FX28combo=0
+FX28mode=0
+[/Fx]
+// *** FX29 ***
+[Fx]
+Num=29
+Mode=
+Image=
+[/Fx]
+// *** FX30 ***
+[Fx]
+Num=30
+Mode=
+Image=
+[/Fx]
+// *** FX31 ***
+[Fx]
+Num=31
+Mode=
+Image=
+[/Fx]
+[/Loco]
+// *********************************************
+// *************** U50 ***************
+[Loco]
+ZORC.ID=6012
+TSE=DCC.128
+Addr=49
+Name=U50
+Image=6012
+PartNum=ATH88675
+State=Betrieb
+ZORC.FUMO=14/28 FU
+Date=2011.12.31
+ZORC.Date=1325350740
+ZORC.Hersteller=Athearn
+Country=US
+Engine=Diesel
+Company=Union Pacific
+Autor=n.n.
+SpeedFwd=79
+SpeedRev=79
+SpeedRng=29
+System-AZ=1
+System-BZ=1
+SystemABK=1
+[Decoder]
+Decoder=MX645
+Manufactor=
+[/Decoder]
+[Tacho]
+ZORC.Tachofile=0219Z100mpH.bmp
+Design=219
+TachoAcc=5
+TachoDec=8
+[/Tacho]
+// *** FX0 ***
+[Fx]
+Num=0
+Mode=Switch
+Image=741
+FX00File=0741.05 Licht.bmp
+FX00Name=Licht
+FX00combo=2
+FX00mode=0
+[/Fx]
+// *** FX1 ***
+[Fx]
+Num=1
+Mode=Switch
+Image=745
+FX01File=0745.05 C-Red.bmp
+FX01Name=C-Red
+FX01combo=6
+FX01mode=0
+[/Fx]
+// *** FX2 ***
+[Fx]
+Num=2
+Mode=Switch
+Image=755
+FX02File=0755.05 LightBell.bmp
+FX02Name=DithlightBell
+FX02combo=16
+FX02mode=0
+[/Fx]
+// *** FX3 ***
+[Fx]
+Num=3
+Mode=Pulse
+Image=764
+FX03File=0764.05 Kupplung.bmp
+FX03Name=Kupplung
+FX03combo=21
+FX03mode=1
+[/Fx]
+// *** FX4 ***
+[Fx]
+Num=4
+Mode=Switch
+Image=746
+FX04File=0746.05 CabLight.bmp
+FX04Name=CabLight
+FX04combo=7
+FX04mode=0
+[/Fx]
+// *** FX5 ***
+[Fx]
+Num=5
+Mode=Switch
+Image=705
+FX05File=0705.05 Fx5.bmp
+FX05Name=Fx5
+FX05combo=0
+FX05mode=0
+[/Fx]
+// *** FX6 ***
+[Fx]
+Num=6
+Mode=Switch
+Image=706
+FX06File=0706.05 Fx6.bmp
+FX06Name=Fx6
+FX06combo=0
+FX06mode=0
+[/Fx]
+// *** FX7 ***
+[Fx]
+Num=7
+Mode=Switch
+Image=707
+FX07File=0707.05 Fx7.bmp
+FX07Name=Fx7
+FX07combo=0
+FX07mode=0
+[/Fx]
+// *** FX8 ***
+[Fx]
+Num=8
+Mode=Switch
+Image=774
+FX08File=0774.05 Horn2.bmp
+FX08Name=Horn2
+FX08combo=29
+FX08mode=0
+[/Fx]
+// *** FX9 ***
+[Fx]
+Num=9
+Mode=Switch
+Image=784
+FX09File=0784.05 EngineStart.bmp
+FX09Name=EngineStart
+FX09combo=39
+FX09mode=0
+[/Fx]
+// *** FX10 ***
+[Fx]
+Num=10
+Mode=Switch
+Image=710
+FX10File=0710.05 Fx10.bmp
+FX10Name=Fx10
+FX10combo=0
+FX10mode=0
+[/Fx]
+// *** FX11 ***
+[Fx]
+Num=11
+Mode=Switch
+Image=711
+FX11File=0711.05 Fx11.bmp
+FX11Name=Fx11
+FX11combo=0
+FX11mode=0
+[/Fx]
+// *** FX12 ***
+[Fx]
+Num=12
+Mode=Switch
+Image=712
+FX12File=0712.05 Fx12.bmp
+FX12Name=Fx12
+FX12combo=0
+FX12mode=0
+[/Fx]
+// *** FX13 ***
+[Fx]
+Num=13
+Mode=Switch
+Image=713
+FX13File=0713.05 Fx13.bmp
+FX13Name=Fx13
+FX13combo=0
+FX13mode=0
+[/Fx]
+// *** FX14 ***
+[Fx]
+Num=14
+Mode=Switch
+Image=714
+FX14File=0714.05 Fx14.bmp
+FX14Name=Fx14
+FX14combo=0
+FX14mode=0
+[/Fx]
+// *** FX15 ***
+[Fx]
+Num=15
+Mode=Switch
+Image=715
+FX15File=0715.05 Fx15.bmp
+FX15Name=Fx15
+FX15combo=0
+FX15mode=0
+[/Fx]
+// *** FX16 ***
+[Fx]
+Num=16
+Mode=Switch
+Image=716
+FX16File=0716.05 Fx16.bmp
+FX16Name=Fx16
+FX16combo=0
+FX16mode=0
+[/Fx]
+// *** FX17 ***
+[Fx]
+Num=17
+Mode=Switch
+Image=717
+FX17File=0717.05 Fx17.bmp
+FX17Name=Fx17
+FX17combo=0
+FX17mode=0
+[/Fx]
+// *** FX18 ***
+[Fx]
+Num=18
+Mode=Switch
+Image=718
+FX18File=0718.05 Fx18.bmp
+FX18Name=Fx18
+FX18combo=0
+FX18mode=0
+[/Fx]
+// *** FX19 ***
+[Fx]
+Num=19
+Mode=Switch
+Image=791
+FX19File=0791.05 MuteOn.bmp
+FX19Name=MuteOn
+FX19combo=45
+FX19mode=0
+[/Fx]
+// *** FX20 ***
+[Fx]
+Num=20
+Mode=Switch
+Image=720
+FX20File=0720.05 Fx20.bmp
+FX20Name=Fx20
+FX20combo=0
+FX20mode=0
+[/Fx]
+// *** FX21 ***
+[Fx]
+Num=21
+Mode=Switch
+Image=721
+FX21File=0721.05 Fx21.bmp
+FX21Name=Fx21
+FX21combo=0
+FX21mode=0
+[/Fx]
+// *** FX22 ***
+[Fx]
+Num=22
+Mode=Switch
+Image=722
+FX22File=0722.05 Fx22.bmp
+FX22Name=Fx22
+FX22combo=0
+FX22mode=0
+[/Fx]
+// *** FX23 ***
+[Fx]
+Num=23
+Mode=Switch
+Image=723
+FX23File=0723.05 Fx23.bmp
+FX23Name=Fx23
+FX23combo=0
+FX23mode=0
+[/Fx]
+// *** FX24 ***
+[Fx]
+Num=24
+Mode=Switch
+Image=724
+FX24File=0724.05 Fx24.bmp
+FX24Name=Fx24
+FX24combo=0
+FX24mode=0
+[/Fx]
+// *** FX25 ***
+[Fx]
+Num=25
+Mode=Switch
+Image=725
+FX25File=0725.05 Fx25.bmp
+FX25Name=Fx25
+FX25combo=0
+FX25mode=0
+[/Fx]
+// *** FX26 ***
+[Fx]
+Num=26
+Mode=Switch
+Image=726
+FX26File=0726.05 Fx26.bmp
+FX26Name=Fx26
+FX26combo=0
+FX26mode=0
+[/Fx]
+// *** FX27 ***
+[Fx]
+Num=27
+Mode=Switch
+Image=727
+FX27File=0727.05 Fx27.bmp
+FX27Name=Fx27
+FX27combo=0
+FX27mode=0
+[/Fx]
+// *** FX28 ***
+[Fx]
+Num=28
+Mode=Switch
+Image=728
+FX28File=0728.05 Fx28.bmp
+FX28Name=Fx28
+FX28combo=0
+FX28mode=0
+[/Fx]
+// *** FX29 ***
+[Fx]
+Num=29
+Mode=
+Image=
+[/Fx]
+// *** FX30 ***
+[Fx]
+Num=30
+Mode=
+Image=
+[/Fx]
+// *** FX31 ***
+[Fx]
+Num=31
+Mode=
+Image=
+[/Fx]
+[/Loco]
+// *********************************************
+// *************** AC4 ***************
+[Loco]
+ZORC.ID=6013
+TSE=DCC.128
+Addr=6122
+Name=AC4
+Image=6013
+PartNum=BLI2187
+State=Betrieb
+ZORC.FUMO=14/28 FU
+Date=2011.12.31
+ZORC.Date=1325350740
+ZORC.Hersteller=Broadway Limited Paragon2
+Country=US
+Engine=Dampf
+Company=SP
+Autor=n.n.
+SpeedFwd=79
+SpeedRev=79
+SpeedRng=29
+System-AZ=1
+System-BZ=1
+SystemABK=1
+[Decoder]
+Decoder=Quantum
+Manufactor=
+[/Decoder]
+[Tacho]
+ZORC.Tachofile=0221Z100mpH.bmp
+Design=221
+TachoAcc=5
+TachoDec=8
+[/Tacho]
+// *** FX0 ***
+[Fx]
+Num=0
+Mode=Switch
+Image=741
+FX00File=0741.05 Licht.bmp
+FX00Name=Licht
+FX00combo=2
+FX00mode=0
+[/Fx]
+// *** FX1 ***
+[Fx]
+Num=1
+Mode=Switch
+Image=701
+FX01File=0701.05 Fx1.bmp
+FX01Name=Fx1
+FX01combo=0
+FX01mode=0
+[/Fx]
+// *** FX2 ***
+[Fx]
+Num=2
+Mode=Switch
+Image=702
+FX02File=0702.05 Fx2.bmp
+FX02Name=Fx2
+FX02combo=0
+FX02mode=0
+[/Fx]
+// *** FX3 ***
+[Fx]
+Num=3
+Mode=Switch
+Image=703
+FX03File=0703.05 Fx3.bmp
+FX03Name=Fx3
+FX03combo=0
+FX03mode=0
+[/Fx]
+// *** FX4 ***
+[Fx]
+Num=4
+Mode=Switch
+Image=704
+FX04File=0704.05 Fx4.bmp
+FX04Name=Fx4
+FX04combo=0
+FX04mode=0
+[/Fx]
+// *** FX5 ***
+[Fx]
+Num=5
+Mode=Switch
+Image=705
+FX05File=0705.05 Fx5.bmp
+FX05Name=Fx5
+FX05combo=0
+FX05mode=0
+[/Fx]
+// *** FX6 ***
+[Fx]
+Num=6
+Mode=Switch
+Image=706
+FX06File=0706.05 Fx6.bmp
+FX06Name=Fx6
+FX06combo=0
+FX06mode=0
+[/Fx]
+// *** FX7 ***
+[Fx]
+Num=7
+Mode=Switch
+Image=707
+FX07File=0707.05 Fx7.bmp
+FX07Name=Fx7
+FX07combo=0
+FX07mode=0
+[/Fx]
+// *** FX8 ***
+[Fx]
+Num=8
+Mode=Switch
+Image=708
+FX08File=0708.05 Fx8.bmp
+FX08Name=Fx8
+FX08combo=0
+FX08mode=0
+[/Fx]
+// *** FX9 ***
+[Fx]
+Num=9
+Mode=Switch
+Image=709
+FX09File=0709.05 Fx9.bmp
+FX09Name=Fx9
+FX09combo=0
+FX09mode=0
+[/Fx]
+// *** FX10 ***
+[Fx]
+Num=10
+Mode=Switch
+Image=710
+FX10File=0710.05 Fx10.bmp
+FX10Name=Fx10
+FX10combo=0
+FX10mode=0
+[/Fx]
+// *** FX11 ***
+[Fx]
+Num=11
+Mode=Switch
+Image=711
+FX11File=0711.05 Fx11.bmp
+FX11Name=Fx11
+FX11combo=0
+FX11mode=0
+[/Fx]
+// *** FX12 ***
+[Fx]
+Num=12
+Mode=Switch
+Image=712
+FX12File=0712.05 Fx12.bmp
+FX12Name=Fx12
+FX12combo=0
+FX12mode=0
+[/Fx]
+// *** FX13 ***
+[Fx]
+Num=13
+Mode=Switch
+Image=713
+FX13File=0713.05 Fx13.bmp
+FX13Name=Fx13
+FX13combo=0
+FX13mode=0
+[/Fx]
+// *** FX14 ***
+[Fx]
+Num=14
+Mode=Switch
+Image=714
+FX14File=0714.05 Fx14.bmp
+FX14Name=Fx14
+FX14combo=0
+FX14mode=0
+[/Fx]
+// *** FX15 ***
+[Fx]
+Num=15
+Mode=Switch
+Image=715
+FX15File=0715.05 Fx15.bmp
+FX15Name=Fx15
+FX15combo=0
+FX15mode=0
+[/Fx]
+// *** FX16 ***
+[Fx]
+Num=16
+Mode=Switch
+Image=716
+FX16File=0716.05 Fx16.bmp
+FX16Name=Fx16
+FX16combo=0
+FX16mode=0
+[/Fx]
+// *** FX17 ***
+[Fx]
+Num=17
+Mode=Switch
+Image=717
+FX17File=0717.05 Fx17.bmp
+FX17Name=Fx17
+FX17combo=0
+FX17mode=0
+[/Fx]
+// *** FX18 ***
+[Fx]
+Num=18
+Mode=Switch
+Image=718
+FX18File=0718.05 Fx18.bmp
+FX18Name=Fx18
+FX18combo=0
+FX18mode=0
+[/Fx]
+// *** FX19 ***
+[Fx]
+Num=19
+Mode=Switch
+Image=719
+FX19File=0719.05 Fx19.bmp
+FX19Name=Fx19
+FX19combo=0
+FX19mode=0
+[/Fx]
+// *** FX20 ***
+[Fx]
+Num=20
+Mode=Switch
+Image=720
+FX20File=0720.05 Fx20.bmp
+FX20Name=Fx20
+FX20combo=0
+FX20mode=0
+[/Fx]
+// *** FX21 ***
+[Fx]
+Num=21
+Mode=Switch
+Image=721
+FX21File=0721.05 Fx21.bmp
+FX21Name=Fx21
+FX21combo=0
+FX21mode=0
+[/Fx]
+// *** FX22 ***
+[Fx]
+Num=22
+Mode=Switch
+Image=722
+FX22File=0722.05 Fx22.bmp
+FX22Name=Fx22
+FX22combo=0
+FX22mode=0
+[/Fx]
+// *** FX23 ***
+[Fx]
+Num=23
+Mode=Switch
+Image=723
+FX23File=0723.05 Fx23.bmp
+FX23Name=Fx23
+FX23combo=0
+FX23mode=0
+[/Fx]
+// *** FX24 ***
+[Fx]
+Num=24
+Mode=Switch
+Image=724
+FX24File=0724.05 Fx24.bmp
+FX24Name=Fx24
+FX24combo=0
+FX24mode=0
+[/Fx]
+// *** FX25 ***
+[Fx]
+Num=25
+Mode=Switch
+Image=725
+FX25File=0725.05 Fx25.bmp
+FX25Name=Fx25
+FX25combo=0
+FX25mode=0
+[/Fx]
+// *** FX26 ***
+[Fx]
+Num=26
+Mode=Switch
+Image=726
+FX26File=0726.05 Fx26.bmp
+FX26Name=Fx26
+FX26combo=0
+FX26mode=0
+[/Fx]
+// *** FX27 ***
+[Fx]
+Num=27
+Mode=Switch
+Image=727
+FX27File=0727.05 Fx27.bmp
+FX27Name=Fx27
+FX27combo=0
+FX27mode=0
+[/Fx]
+// *** FX28 ***
+[Fx]
+Num=28
+Mode=Switch
+Image=728
+FX28File=0728.05 Fx28.bmp
+FX28Name=Fx28
+FX28combo=0
+FX28mode=0
+[/Fx]
+// *** FX29 ***
+[Fx]
+Num=29
+Mode=
+Image=
+[/Fx]
+// *** FX30 ***
+[Fx]
+Num=30
+Mode=
+Image=
+[/Fx]
+// *** FX31 ***
+[Fx]
+Num=31
+Mode=
+Image=
+[/Fx]
+[/Loco]
+// *********************************************
+// *************** BigBoy ***************
+[Loco]
+ZORC.ID=6026
+TSE=DCC.128
+Addr=4007
+Name=BigBoy
+Image=6026
+PartNum=ATHG97221
+State=Betrieb
+ZORC.FUMO=14/28 FU
+Date=2010.08.01
+ZORC.Date=1280681940
+ZORC.Hersteller=Athearn
+Country=US
+Engine=Dampf
+Company=UnionPacific
+Autor=n.n.
+SpeedFwd=79
+SpeedRev=79
+SpeedRng=29
+System-AZ=1
+System-BZ=1
+SystemABK=1
+[Decoder]
+Decoder=MX640 MX680
+Manufactor=
+[/Decoder]
+[Tacho]
+ZORC.Tachofile=0221Z100mpH.bmp
+Design=221
+TachoAcc=5
+TachoDec=8
+[/Tacho]
+// *** FX0 ***
+[Fx]
+Num=0
+Mode=Switch
+Image=741
+FX00File=0741.05 Licht.bmp
+FX00Name=Licht
+FX00combo=2
+FX00mode=0
+[/Fx]
+// *** FX1 ***
+[Fx]
+Num=1
+Mode=Switch
+Image=745
+FX01File=0745.05 C-Red.bmp
+FX01Name=Class-Red
+FX01combo=6
+FX01mode=0
+[/Fx]
+// *** FX2 ***
+[Fx]
+Num=2
+Mode=Switch
+Image=772
+FX02File=0772.05 Bell.bmp
+FX02Name=Bell
+FX02combo=27
+FX02mode=0
+[/Fx]
+// *** FX3 ***
+[Fx]
+Num=3
+Mode=Pulse
+Image=764
+FX03File=0764.05 Kupplung.bmp
+FX03Name=Kupplung
+FX03combo=21
+FX03mode=1
+[/Fx]
+// *** FX4 ***
+[Fx]
+Num=4
+Mode=Switch
+Image=746
+FX04File=0746.05 CabLight.bmp
+FX04Name=CabLight
+FX04combo=7
+FX04mode=0
+[/Fx]
+// *** FX5 ***
+[Fx]
+Num=5
+Mode=Switch
+Image=760
+FX05File=0760.05 SmokeSteam.bmp
+FX05Name=SmokeSteam
+FX05combo=17
+FX05mode=0
+[/Fx]
+// *** FX6 ***
+[Fx]
+Num=6
+Mode=Switch
+Image=753
+FX06File=0753.05 L-NumberBoard.bmp
+FX06Name=NumberBoard
+FX06combo=14
+FX06mode=0
+[/Fx]
+// *** FX7 ***
+[Fx]
+Num=7
+Mode=Pulse
+Image=775
+FX07File=0775.05 Whistle1.bmp
+FX07Name=Whistle1
+FX07combo=30
+FX07mode=1
+[/Fx]
+// *** FX8 ***
+[Fx]
+Num=8
+Mode=Pulse
+Image=776
+FX08File=0776.05 Whistle2.bmp
+FX08Name=Whistle2
+FX08combo=31
+FX08mode=1
+[/Fx]
+// *** FX9 ***
+[Fx]
+Num=9
+Mode=Switch
+Image=771
+FX09File=0771.05 Speaker.bmp
+FX09Name=Speaker
+FX09combo=26
+FX09mode=0
+[/Fx]
+// *** FX10 ***
+[Fx]
+Num=10
+Mode=Switch
+Image=781
+FX10File=0781.05 Cylinder.bmp
+FX10Name=Entwässern
+FX10combo=36
+FX10mode=0
+[/Fx]
+// *** FX11 ***
+[Fx]
+Num=11
+Mode=Switch
+Image=790
+FX11File=0790.05 Bläser.bmp
+FX11Name=Bläser
+FX11combo=44
+FX11mode=0
+[/Fx]
+// *** FX12 ***
+[Fx]
+Num=12
+Mode=Switch
+Image=782
+FX12File=0782.05 WaterFilling.bmp
+FX12Name=WaterFilling
+FX12combo=37
+FX12mode=0
+[/Fx]
+// *** FX13 ***
+[Fx]
+Num=13
+Mode=Switch
+Image=787
+FX13File=0787.05 AirKompressor.bmp
+FX13Name=AirKompressor
+FX13combo=42
+FX13mode=0
+[/Fx]
+// *** FX14 ***
+[Fx]
+Num=14
+Mode=Switch
+Image=783
+FX14File=0783.05 Injector.bmp
+FX14Name=Injector
+FX14combo=38
+FX14mode=0
+[/Fx]
+// *** FX15 ***
+[Fx]
+Num=15
+Mode=Switch
+Image=715
+FX15File=0715.05 Fx15.bmp
+FX15Name=Fx15
+FX15combo=0
+FX15mode=0
+[/Fx]
+// *** FX16 ***
+[Fx]
+Num=16
+Mode=Switch
+Image=716
+FX16File=0716.05 Fx16.bmp
+FX16Name=Fx16
+FX16combo=0
+FX16mode=0
+[/Fx]
+// *** FX17 ***
+[Fx]
+Num=17
+Mode=Switch
+Image=717
+FX17File=0717.05 Fx17.bmp
+FX17Name=Fx17
+FX17combo=0
+FX17mode=0
+[/Fx]
+// *** FX18 ***
+[Fx]
+Num=18
+Mode=Switch
+Image=718
+FX18File=0718.05 Fx18.bmp
+FX18Name=Fx18
+FX18combo=0
+FX18mode=0
+[/Fx]
+// *** FX19 ***
+[Fx]
+Num=19
+Mode=Switch
+Image=719
+FX19File=0719.05 Fx19.bmp
+FX19Name=Fx19
+FX19combo=0
+FX19mode=0
+[/Fx]
+// *** FX20 ***
+[Fx]
+Num=20
+Mode=Switch
+Image=720
+FX20File=0720.05 Fx20.bmp
+FX20Name=Fx20
+FX20combo=0
+FX20mode=0
+[/Fx]
+// *** FX21 ***
+[Fx]
+Num=21
+Mode=Switch
+Image=721
+FX21File=0721.05 Fx21.bmp
+FX21Name=Fx21
+FX21combo=0
+FX21mode=0
+[/Fx]
+// *** FX22 ***
+[Fx]
+Num=22
+Mode=Switch
+Image=722
+FX22File=0722.05 Fx22.bmp
+FX22Name=Fx22
+FX22combo=0
+FX22mode=0
+[/Fx]
+// *** FX23 ***
+[Fx]
+Num=23
+Mode=Switch
+Image=723
+FX23File=0723.05 Fx23.bmp
+FX23Name=Fx23
+FX23combo=0
+FX23mode=0
+[/Fx]
+// *** FX24 ***
+[Fx]
+Num=24
+Mode=Switch
+Image=724
+FX24File=0724.05 Fx24.bmp
+FX24Name=Fx24
+FX24combo=0
+FX24mode=0
+[/Fx]
+// *** FX25 ***
+[Fx]
+Num=25
+Mode=Switch
+Image=725
+FX25File=0725.05 Fx25.bmp
+FX25Name=Fx25
+FX25combo=0
+FX25mode=0
+[/Fx]
+// *** FX26 ***
+[Fx]
+Num=26
+Mode=Switch
+Image=726
+FX26File=0726.05 Fx26.bmp
+FX26Name=Fx26
+FX26combo=0
+FX26mode=0
+[/Fx]
+// *** FX27 ***
+[Fx]
+Num=27
+Mode=Switch
+Image=727
+FX27File=0727.05 Fx27.bmp
+FX27Name=Fx27
+FX27combo=0
+FX27mode=0
+[/Fx]
+// *** FX28 ***
+[Fx]
+Num=28
+Mode=Switch
+Image=728
+FX28File=0728.05 Fx28.bmp
+FX28Name=Fx28
+FX28combo=0
+FX28mode=0
+[/Fx]
+// *** FX29 ***
+[Fx]
+Num=29
+Mode=
+Image=
+[/Fx]
+// *** FX30 ***
+[Fx]
+Num=30
+Mode=
+Image=
+[/Fx]
+// *** FX31 ***
+[Fx]
+Num=31
+Mode=
+Image=
+[/Fx]
+[/Loco]
+// *********************************************
+// *************** SP133 ***************
+[Loco]
+ZORC.ID=6900
+TSE=DCC.128
+Addr=133
+Name=SP133
+Image=6900
+PartNum=
+State=Betrieb
+ZORC.FUMO=14/28 FU
+Date=2011.08.12
+ZORC.Date=1313143500
+ZORC.Hersteller=
+Country=US
+Engine=XX
+Company=
+Autor=n.n.
+SpeedFwd=
+SpeedRev=
+SpeedRng=
+System-AZ=1
+System-BZ=1
+SystemABK=1
+[Decoder]
+Decoder=
+Manufactor=
+[/Decoder]
+[Tacho]
+ZORC.Tachofile=0120.03 No Tacho.bmp
+Design=120
+TachoAcc=5
+TachoDec=8
+[/Tacho]
+// *** FX0 ***
+[Fx]
+Num=0
+Mode=Switch
+Image=740
+FX00File=0740.05 Beleuchtung.bmp
+FX00Name=Beleuchtung
+FX00combo=1
+FX00mode=0
+[/Fx]
+// *** FX1 ***
+[Fx]
+Num=1
+Mode=Switch
+Image=701
+FX01File=0701.05 Fx1.bmp
+FX01Name=FX1
+FX01combo=0
+FX01mode=0
+[/Fx]
+// *** FX2 ***
+[Fx]
+Num=2
+Mode=Switch
+Image=702
+FX02File=0702.05 Fx2.bmp
+FX02Name=Fx2
+FX02combo=0
+FX02mode=0
+[/Fx]
+// *** FX3 ***
+[Fx]
+Num=3
+Mode=Switch
+Image=703
+FX03File=0703.05 Fx3.bmp
+FX03Name=Fx3
+FX03combo=0
+FX03mode=0
+[/Fx]
+// *** FX4 ***
+[Fx]
+Num=4
+Mode=Switch
+Image=704
+FX04File=0704.05 Fx4.bmp
+FX04Name=Fx4
+FX04combo=0
+FX04mode=0
+[/Fx]
+// *** FX5 ***
+[Fx]
+Num=5
+Mode=Switch
+Image=705
+FX05File=0705.05 Fx5.bmp
+FX05Name=Fx5
+FX05combo=0
+FX05mode=0
+[/Fx]
+// *** FX6 ***
+[Fx]
+Num=6
+Mode=Switch
+Image=803
+FX06File=0803.05 Message2.bmp
+FX06Name=Message2
+FX06combo=49
+FX06mode=0
+[/Fx]
+// *** FX7 ***
+[Fx]
+Num=7
+Mode=Switch
+Image=802
+FX07File=0802.05 Message1.bmp
+FX07Name=Message1
+FX07combo=48
+FX07mode=0
+[/Fx]
+// *** FX8 ***
+[Fx]
+Num=8
+Mode=Switch
+Image=803
+FX08File=0803.05 Message2.bmp
+FX08Name=Message2
+FX08combo=49
+FX08mode=0
+[/Fx]
+// *** FX9 ***
+[Fx]
+Num=9
+Mode=Switch
+Image=771
+FX09File=0771.05 Speaker.bmp
+FX09Name=Speaker
+FX09combo=26
+FX09mode=0
+[/Fx]
+// *** FX10 ***
+[Fx]
+Num=10
+Mode=Switch
+Image=710
+FX10File=0710.05 Fx10.bmp
+FX10Name=Fx10
+FX10combo=0
+FX10mode=0
+[/Fx]
+// *** FX11 ***
+[Fx]
+Num=11
+Mode=Switch
+Image=711
+FX11File=0711.05 Fx11.bmp
+FX11Name=Fx11
+FX11combo=0
+FX11mode=0
+[/Fx]
+// *** FX12 ***
+[Fx]
+Num=12
+Mode=Switch
+Image=712
+FX12File=0712.05 Fx12.bmp
+FX12Name=Fx12
+FX12combo=0
+FX12mode=0
+[/Fx]
+// *** FX13 ***
+[Fx]
+Num=13
+Mode=Switch
+Image=713
+FX13File=0713.05 Fx13.bmp
+FX13Name=Fx13
+FX13combo=0
+FX13mode=0
+[/Fx]
+// *** FX14 ***
+[Fx]
+Num=14
+Mode=Switch
+Image=714
+FX14File=0714.05 Fx14.bmp
+FX14Name=Fx14
+FX14combo=0
+FX14mode=0
+[/Fx]
+// *** FX15 ***
+[Fx]
+Num=15
+Mode=Switch
+Image=715
+FX15File=0715.05 Fx15.bmp
+FX15Name=Fx15
+FX15combo=0
+FX15mode=0
+[/Fx]
+// *** FX16 ***
+[Fx]
+Num=16
+Mode=Switch
+Image=716
+FX16File=0716.05 Fx16.bmp
+FX16Name=Fx16
+FX16combo=0
+FX16mode=0
+[/Fx]
+// *** FX17 ***
+[Fx]
+Num=17
+Mode=Switch
+Image=717
+FX17File=0717.05 Fx17.bmp
+FX17Name=Fx17
+FX17combo=0
+FX17mode=0
+[/Fx]
+// *** FX18 ***
+[Fx]
+Num=18
+Mode=Switch
+Image=718
+FX18File=0718.05 Fx18.bmp
+FX18Name=FX18
+FX18combo=0
+FX18mode=0
+[/Fx]
+// *** FX19 ***
+[Fx]
+Num=19
+Mode=Switch
+Image=719
+FX19File=0719.05 Fx19.bmp
+FX19Name=Fx19
+FX19combo=0
+FX19mode=0
+[/Fx]
+// *** FX20 ***
+[Fx]
+Num=20
+Mode=Switch
+Image=720
+FX20File=0720.05 Fx20.bmp
+FX20Name=Fx20
+FX20combo=0
+FX20mode=0
+[/Fx]
+// *** FX21 ***
+[Fx]
+Num=21
+Mode=Switch
+Image=721
+FX21File=0721.05 Fx21.bmp
+FX21Name=Fx21
+FX21combo=0
+FX21mode=0
+[/Fx]
+// *** FX22 ***
+[Fx]
+Num=22
+Mode=Switch
+Image=722
+FX22File=0722.05 Fx22.bmp
+FX22Name=Fx22
+FX22combo=0
+FX22mode=0
+[/Fx]
+// *** FX23 ***
+[Fx]
+Num=23
+Mode=Switch
+Image=723
+FX23File=0723.05 Fx23.bmp
+FX23Name=Fx23
+FX23combo=0
+FX23mode=0
+[/Fx]
+// *** FX24 ***
+[Fx]
+Num=24
+Mode=Switch
+Image=724
+FX24File=0724.05 Fx24.bmp
+FX24Name=Fx24
+FX24combo=0
+FX24mode=0
+[/Fx]
+// *** FX25 ***
+[Fx]
+Num=25
+Mode=Switch
+Image=725
+FX25File=0725.05 Fx25.bmp
+FX25Name=Fx25
+FX25combo=0
+FX25mode=0
+[/Fx]
+// *** FX26 ***
+[Fx]
+Num=26
+Mode=Switch
+Image=726
+FX26File=0726.05 Fx26.bmp
+FX26Name=Fx26
+FX26combo=0
+FX26mode=0
+[/Fx]
+// *** FX27 ***
+[Fx]
+Num=27
+Mode=Switch
+Image=727
+FX27File=0727.05 Fx27.bmp
+FX27Name=Fx27
+FX27combo=0
+FX27mode=0
+[/Fx]
+// *** FX28 ***
+[Fx]
+Num=28
+Mode=Switch
+Image=728
+FX28File=0728.05 Fx28.bmp
+FX28Name=Fx28
+FX28combo=0
+FX28mode=0
+[/Fx]
+// *** FX29 ***
+[Fx]
+Num=29
+Mode=
+Image=
+[/Fx]
+// *** FX30 ***
+[Fx]
+Num=30
+Mode=
+Image=
+[/Fx]
+// *** FX31 ***
+[Fx]
+Num=31
+Mode=
+Image=
+[/Fx]
+[/Loco]
+// *********************************************

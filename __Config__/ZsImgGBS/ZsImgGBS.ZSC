@@ -1,0 +1,181 @@
+//
+//	Images: GBS
+//
+[FileInfo]
+Content=Image.GBS.1
+Version=01.06.0001
+Date=2011.07.18
+Name=Siemens Stellwerk
+[/FileInfo]
+//----	Leerfeld
+[Image]
+Id=1
+Name=Leerfeld
+Autor=MFS
+Rotate=0
+States=0
+PosMax=0
+File=01|GBS 0000 LeerFeld.Bmp
+[/Image]
+[Image]
+Id=2
+Name=Delete
+Autor=MFS
+Rotate=0
+States=0
+PosMax=0
+File=01|GBS 0001 Delete.Bmp
+[/Image]
+[Image]
+Id=3
+Name=New
+Autor=MFS
+Rotate=0
+States=0
+PosMax=0
+File=01|GBS 0003 New.Bmp
+[/Image]
+//------------------------------------------------------------------------------
+//	Lampe
+[Image]
+Id=5
+Name=Lampe
+Autor=MFS
+Rotate=0
+States=0
+PosMax=2
+File=01|1010.01 Lamp1.Bmp
+File=17:1015.01 Lamp1.Bmp
+[/Image]
+//------------------------------------------------------------------------------
+//	Gerade
+[Image]
+Id=100
+Name=Lampe
+Autor=MFS
+Rotate=0
+States=0
+PosMax=2
+//	Stellung: Gerade, Ausleuchtung: Keine
+File=01|GBS 1300.01 Gerade.Bmp
+File=02|GBS 1300.03 Gerade.Bmp
+File=03|GBS 1300.01 Gerade.Bmp
+File=04|GBS 1300.03 Gerade.Bmp
+//	Stellung: Gerade, Ausleuchtung: Reserviert
+File=05|GBS 1301.01 Gerade.Bmp
+File=06|GBS 1301.03 Gerade.Bmp
+File=07|GBS 1301.01 Gerade.Bmp
+File=08|GBS 1301.03 Gerade.Bmp
+//	Stellung: Gerade, Ausleuchtung: Frei
+File=09|GBS 1302.01 Gerade.Bmp
+File=10|GBS 1302.03 Gerade.Bmp
+File=11|GBS 1302.01 Gerade.Bmp
+File=12|GBS 1302.03 Gerade.Bmp
+//	Stellung: Gerade, Ausleuchtung: Besetzt
+File=13|GBS 1303.01 Gerade.Bmp
+File=14|GBS 1303.03 Gerade.Bmp
+File=15|GBS 1303.01 Gerade.Bmp
+File=16|GBS 1303.03 Gerade.Bmp
+[/Image]
+//------------------------------------------------------------------------------
+//	Weiche-L
+[Image]
+Id=200
+Name=WEI-L
+Autor=MFS
+Rotate=4
+States=4
+PosMax=2
+//	Stellung: Gerade, Ausleuchtung: Keine
+File=01|GBS 1400.01 WeicheL-G.Bmp
+File=02|GBS 1400.03 WeicheL-G.Bmp
+File=03|GBS 1400.05 WeicheL-G.Bmp
+File=04|GBS 1400.07 WeicheL-G.Bmp
+//	Stellung: Gerade, Ausleuchtung: Reserviert
+File=05|GBS 1401.01 WeicheL-G.Bmp
+File=06|GBS 1401.03 WeicheL-G.Bmp
+File=07|GBS 1401.05 WeicheL-G.Bmp
+File=08|GBS 1401.07 WeicheL-G.Bmp
+//	Stellung: Gerade, Ausleuchtung: Frei
+File=09|GBS 1402.01 WeicheL-G.Bmp
+File=10|GBS 1402.03 WeicheL-G.Bmp
+File=11|GBS 1402.05 WeicheL-G.Bmp
+File=12|GBS 1402.07 WeicheL-G.Bmp
+//	Stellung: Gerade, Ausleuchtung: Besetzt
+File=13|GBS 1403.01 WeicheL-G.Bmp
+File=14|GBS 1403.03 WeicheL-G.Bmp
+File=15|GBS 1403.05 WeicheL-G.Bmp
+File=16|GBS 1403.07 WeicheL-G.Bmp
+//-------------------------------------------
+//	Stellung: Abzweig, Ausleuchtung: Keine
+File=17|GBS 1405.01 WeicheL-G.Bmp
+File=18|GBS 1405.03 WeicheL-G.Bmp
+File=19|GBS 1405.05 WeicheL-G.Bmp
+File=20|GBS 1405.07 WeicheL-G.Bmp
+//	Stellung: Abzweig, Ausleuchtung: Reserviert
+File=21|GBS 1406.01 WeicheL-G.Bmp
+File=22|GBS 1406.03 WeicheL-G.Bmp
+File=23|GBS 1406.05 WeicheL-G.Bmp
+File=24|GBS 1406.07 WeicheL-G.Bmp
+//	Stellung: Abzweig, Ausleuchtung: Frei
+File=25|GBS 1407.01 WeicheL-G.Bmp
+File=26|GBS 1407.03 WeicheL-G.Bmp
+File=27|GBS 1407.05 WeicheL-G.Bmp
+File=28|GBS 1407.07 WeicheL-G.Bmp
+//	Stellung: Abzweig, Ausleuchtung: Besetzt
+File=29|GBS 1408.01 WeicheL-G.Bmp
+File=30|GBS 1408.03 WeicheL-G.Bmp
+File=31|GBS 1408.05 WeicheL-G.Bmp
+File=32|GBS 1408.07 WeicheL-G.Bmp
+[/Image]
+//------------------------------------------------------------------------------
+//	Weiche-R
+[Image]
+Id=201
+Name=WEI-R
+Autor=MFS
+Rotate=4
+States=4
+PosMax=2
+//	Stellung: Gerade, Ausleuchtung: Keine
+File=01|GBS 1410.01 WeicheR-G.Bmp
+File=02|GBS 1410.03 WeicheR-G.Bmp
+File=03|GBS 1410.05 WeicheR-G.Bmp
+File=04|GBS 1410.07 WeicheR-G.Bmp
+//	Stellung: Gerade, Ausleuchtung: Reserviert
+File=05|GBS 1411.01 WeicheR-G.Bmp
+File=06|GBS 1411.03 WeicheR-G.Bmp
+File=07|GBS 1411.05 WeicheR-G.Bmp
+File=08|GBS 1411.07 WeicheR-G.Bmp
+//	Stellung: Gerade, Ausleuchtung: Frei
+File=09|GBS 1412.01 WeicheR-G.Bmp
+File=10|GBS 1412.03 WeicheR-G.Bmp
+File=11|GBS 1412.05 WeicheR-G.Bmp
+File=12|GBS 1412.07 WeicheR-G.Bmp
+//	Stellung: Gerade, Ausleuchtung: Besetzt
+File=13|GBS 1413.01 WeicheR-G.Bmp
+File=14|GBS 1413.03 WeicheR-G.Bmp
+File=15|GBS 1413.05 WeicheR-G.Bmp
+File=16|GBS 1413.07 WeicheR-G.Bmp
+//-------------------------------------------
+//	Stellung: Abzweig, Ausleuchtung: Keine
+File=17|GBS 1415.01 WeicheR-G.Bmp
+File=18|GBS 1415.03 WeicheR-G.Bmp
+File=19|GBS 1415.05 WeicheR-G.Bmp
+File=20|GBS 1415.07 WeicheR-G.Bmp
+//	Stellung: Abzweig, Ausleuchtung: Reserviert
+File=21|GBS 1415.01 WeicheR-G.Bmp
+File=22|GBS 1415.03 WeicheR-G.Bmp
+File=23|GBS 1415.05 WeicheR-G.Bmp
+File=24|GBS 1415.07 WeicheR-G.Bmp
+//	Stellung: Abzweig, Ausleuchtung: Frei
+File=25|GBS 1415.01 WeicheR-G.Bmp
+File=26|GBS 1415.03 WeicheR-G.Bmp
+File=27|GBS 1415.05 WeicheR-G.Bmp
+File=28|GBS 1415.07 WeicheR-G.Bmp
+//	Stellung: Abzweig, Ausleuchtung: Besetzt
+File=29|GBS 1415.01 WeicheR-G.Bmp
+File=30|GBS 1415.03 WeicheR-G.Bmp
+File=31|GBS 1415.05 WeicheR-G.Bmp
+File=32|GBS 1415.07 WeicheR-G.Bmp
+[/Image]

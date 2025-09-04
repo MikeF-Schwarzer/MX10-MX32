@@ -1,0 +1,39 @@
+//
+//	CV Listen und Sets
+//
+[FileInfo]
+Content=Config.CV
+Name=ZIMO Demo
+Version=01.11.00002
+Date=2014.06.23
+[/FileInfo]
+//--------------------------	Schnelle Beschleunigung
+[Config]
+Id=1
+Type=2
+Name=Schnelle Beschl.
+CV=3|3
+CV=4|2
+CV=121|0
+CV=122|0
+[/Config]
+//--------------------------	Schnelle Beschleunigung
+[Config]
+Id=2
+Type=2
+Name=Langsame Beschl.
+CV=3|10
+CV=4|8
+CV=121|0
+CV=122|0
+[/Config]
+//--------------------------	Exponentielle Beschleunigung
+[Config]
+Id=3
+Type=2
+Name=Exponentielle Beschl.
+CV=3|10
+CV=4|8
+CV=121|11
+CV=122|11
+[/Config]

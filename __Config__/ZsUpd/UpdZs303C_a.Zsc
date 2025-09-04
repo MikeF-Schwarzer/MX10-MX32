@@ -1,0 +1,29 @@
+//
+//	System Update
+//
+[FileInfo]
+Content=ZsUpd300
+Version=01.11.0002
+Date=2014.02.11
+Name=ZIMO System Update
+Code=300
+[/FileInfo]
+//--------------------------	Modul
+[Step]
+Num=1
+Type=LPC2478
+Name=Zs300C, LPC2478
+File=Zs300_03.Bin
+[/Step]
+[Step]
+Num=2
+Type=Lng
+Name=Sprache: Deutsch
+File=Zs300Lng.De.Zsc
+[/Step]
+[Step]
+Num=3
+Name=Funk Prozessor
+Type=MX32RF_PIC
+File=Zs300RF.hex
+[/Step]

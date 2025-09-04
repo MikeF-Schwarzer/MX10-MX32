@@ -1,0 +1,79 @@
+//
+//	Fahrzeug Bilder: Alex Thielmann
+//
+[FileInfo]
+Content=Image.Loco
+Version=01.01.0001
+Date=2010.05.29
+Name=Alex Thielmann
+[/FileInfo]
+//--------------------------------------LGB-2055
+[Image]
+Id=7510.1
+Type=Loco
+Name=LGB-2055
+Autor=Alex Thielmann
+Country=USA
+File=LGB-2055 sm.Bmp
+[/Image]
+[Image]
+Id=7510.2
+Name=LGB-2055
+File=LGB-2055 lrg.Bmp
+[/Image]
+//--------------------------------------USAT Big Boy blk
+[Image]
+Id=6510.1
+Type=Loco
+Name=USAT Big Boy
+Autor=Alex Thielmann
+Country=USA
+File=USAT Big Boy blk -sm.Bmp
+[/Image]
+[Image]
+Id=6510.2
+Name=USAT Big Boy blk
+File=USAT Big Boy blk -lrg.Bmp
+[/Image]
+//--------------------------------------USAT Bigboy UP
+[Image]
+Id=6511.1
+Type=Loco
+Name=USAT Bigboy UP
+Autor=Alex Thielmann
+Country=USA
+File=USAT Bigboy UP-sm.Bmp
+[/Image]
+[Image]
+Id=6511.2
+Name=USAT Bigboy UP
+File=USAT Bigboy UP-lrg.Bmp
+[/Image]
+//--------------------------------------LGB 2018d DSP&PRR #18 Mogul
+[Image]
+Id=6512.1
+Type=Loco
+Name=LGB 2018d DSP&PRR #18 Mogul
+Autor=Alex Thielmann
+Country=USA
+File=LGB 2018d DSP&PRR #18 Mogul-sm.Bmp
+[/Image]
+[Image]
+Id=6512.2
+Name=LGB 2018d DSP&PRR #18 Mogul
+File=LGB 2018d DSP&PRR #18 Mogul-lrg.Bmp
+[/Image]
+//--------------------------------------LGB 2018d DSP&PRR #18 Mogul
+[Image]
+Id=6513.1
+Type=Loco
+Name=LGB 20882 Unitah 2-6-6-2 #51
+Autor=Alex Thielmann
+Country=USA
+File=LGB 20882 Unitah 2-6-6-2 #51 sm.Bmp
+[/Image]
+[Image]
+Id=6513.2
+Name=LGB 20882 Unitah 2-6-6-2 #51
+File=LGB 20882 Unitah 2-6-6-2 #51 lrg.Bmp
+[/Image]

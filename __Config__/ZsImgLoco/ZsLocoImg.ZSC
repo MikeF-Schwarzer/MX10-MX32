@@ -1,0 +1,1868 @@
+//
+//  Fahrzeug Bilder
+//
+[FileInfo]
+Content=Image.Loco
+Version=02.01.0001
+Date=2011.11.25
+Name=Mike 2
+[/FileInfo]
+//----------------------    Dampflok Klein
+[Image]
+Id=0010
+Name=Dampflok Klein
+Engine=S
+Autor=O.Zoffi
+File=1|0010.01 Dampflok Klein.Bmp
+File=2|0010.02 Dampflok Klein.Bmp
+[/Image]
+//----------------------    Dampflok Gross
+[Image]
+Id=0011
+Name=Dampflok Gross
+Engine=S
+Autor=O.Zoffi
+File=1|0011.01 Dampflok Gross.Bmp
+File=2|0011.02 Dampflok Gross.Bmp
+[/Image]
+//----------------------    Eloksymbol
+[Image]
+Id=0013
+Name=Eloksymbol
+Engine=E
+Autor=O.Zoffi
+File=1|0013.01 Eloksymbol.Bmp
+File=2|0013.02 Eloksymbol.Bmp
+[/Image]
+//----------------------    Adler
+[Image]
+Id=1000
+Name=Adler
+Engine=S
+Country=DE
+Company=DRG
+Epoche=1
+Gauge=N
+Autor=MFS
+PartNum=M:26351
+Info=01|die kommerziell erfolgreich im Pers.
+Info=02|Verkehr und später auch im Güterverkehr
+Info=03|in Deutschland fuhr. Das Eisenbahnfzg.
+Info=04|wurde 1835 von den britischen Eisenbahn-
+Info=05|pionieren George und Robert Stephenson
+Info=06|im englischen Newcastle konstruiert und
+Info=07|gebaut und an die Bayerische Ludwigsbahn
+Info=08|für den Betrieb zwischen Nürnberg und
+Info=09|Fürth geliefert. Die offizielle
+Info=10|Eröffnungsfahrt der Bahn fand am
+Info=11|7.12.1835 statt. Der Adler war eine
+Info=12|Dampflokomotive der Bauart Patentee mit
+Info=13|der Achsfolge 1A1 (Whyte-Notation: 2-2-2)
+Info=14|und war mit einem Schlepptender der Bauart
+Info=15|2 T 2 ausgestattet
+File=1|1000.01 Adler [M26351].Bmp
+File=2|1000.02 Adler [M26351].Bmp
+[/Image]
+//----------------------    Reihe C
+[Image]
+Id=1001
+Name=Reihe C
+Engine=S
+Country=DE
+Company=K.W.St.E.
+Epoche=1
+Gauge=N
+Autor=MFS
+PartNum=M:34113
+File=1|1001.01 ReiheC [M34113].Bmp
+File=2|1001.02 ReiheC [M34113].Bmp
+[/Image]
+//----------------------    Serie K
+[Image]
+Id=1002
+Name=Serie K
+Engine=S
+Country=DE
+Company=K.W.St.E.
+Epoche=1
+Gauge=N
+Autor=MFS
+PartNum=M:37055
+Info=01|K.W.St.E. waren die einzigen für eine deutsche
+Info=02|Eisenbahn gebauten sechsfach gekuppelten
+Info=03|Lokomotiven.
+Info=04|Die von der Maschinenfabrik Esslingen zwischen
+Info=05|1917 und 1924 gebauten 44 Exemplare waren
+Info=06|für die Geislinger Steige und die Badische
+Info=07|Schwarzwaldbahn vorgesehen. Aufgrund guter
+Info=08|Erfahrungen in Österreich und der maximalen
+Info=09|Achslast von nur 16 t auf diesen Strecken
+Info=10|entschied man sich für eine sechsfach
+Info=11|gekuppelte Lok. Die erste und letzte Kuppel-
+Info=12|achse waren seitlich verschiebbar (System
+Info=13|Gölsdorf), die Spurkränze der beiden mittleren
+Info=14|Achsen um 15 mm geschwächt. Die Maschine
+Info=15|verfügten über einen Zweiachsantrieb der
+Info=16|Bauart nach de Glehn, die inneren Hoch-
+Info=17|druckzylinder trieben die 3. Kuppelachse
+Info=18|und die äußeren Niederdruckzylinder die
+Info=19|4. Kuppelachse an
+File=1|1002.01 Serie-K [M37055].Bmp
+File=2|1002.02 Serie-K [M37055].Bmp
+[/Image]
+//----------------------    Badische IV
+[Image]
+Id=1003
+Name=Badische IV
+Engine=S
+Country=DE
+Epoche=1
+Gauge=N
+Autor=MFS
+PartNum=M:39021
+File=1|1003.01 Badische VI [M39021].Bmp
+File=2|1003.02 Badische VI [M39021].Bmp
+[/Image]
+//----------------------    P 8
+[Image]
+Id=1004
+Name=P 8
+Engine=S
+Country=DE
+Company=KPEV
+Epoche=1
+Gauge=N
+Autor=MFS
+PartNum=M:37031
+File=1|1004.01 P8 [M37031].Bmp
+File=2|1004.02 P8 [M37031].Bmp
+[/Image]
+//----------------------    Kittel DT 8
+[Image]
+Id=1008
+Name=Kittel DT 8
+Engine=S
+Country=DE
+Company=DB
+Epoche=3
+Gauge=N
+Autor=MFS
+PartNum=M:37253
+File=1|1008.01 Kittel DT8, DB [M37253].Bmp
+File=2|1008.02 Kittel DT8, DB [M37253].Bmp
+[/Image]
+//----------------------    S 2/6
+[Image]
+Id=1010
+Name=S 2/6
+Engine=S
+Country=DE
+Company=DRG
+Epoche=1
+Gauge=N
+Autor=MFS
+PartNum=B:0661
+Info=01|Bayerischen Staats-Eisenbahnen wurde
+Info=02|1906 als Einzelstück speziell für
+Info=03|Schnellfahrversuche konstruiert und mit
+Info=04|der Betriebsnummer 3201 in Dienst gestellt.
+Info=05|Die Bayerischen Eisenbahnen hatten sich zur
+Info=06|Beschaffung durch die zwei Jahre zuvor
+Info=07|vorgenommenen Schnellfahrversuche der
+Info=08|Preußischen Staatsbahn anregen lassen.
+Info=09|Herstellerwerk war die Lokomotivfabrik Maffei
+Info=10|in München, Chefkonstrukteur Anton Hammel
+Info=11|Bei der Konstruktion der S 2/6 sah man anders
+Info=12|als bei der vorhergehenden S 9 trotz
+Info=13|Entsprechungen hinsichtlich Achsfolge (2'B2')
+Info=14|und Treibraddurchmesser (2.200 mm) und
+Info=15|des in Bayern bis dahin erst einmal angewandten
+Info=16|Heißdampftriebwerkes von unerprobten
+Info=17|Neuerungen bzw. Experimenten ab. Mit der
+Info=18|Verwendung des bewährten Vierzylinder-Verbund-
+Info=19|triebwerk der Bauart von Borries, des
+Info=20|Rauchröhrenüberhitzers nach Schmidt und des
+Info=21|Barrenrahmens repräsentierte die Maschine
+Info=22|gleichwohl den Stand der Technik zum Zeitpunkt
+Info=23|des Baues. Vorbilder bei der Konstruktion des
+Info=24|Fahrzeugs waren die einige Jahre zuvor ebenfalls
+Info=25|von Hammel entworfene Badische II d sowie
+Info=26|hinsichtlich des Triebwerkes die Pfälzische P 4,
+Info=27|das man von dieser abgesehen von den Zylinder-
+Info=28|durchmessern unverändert übernahm.
+Info=29|Die Lokomotive wurde in der recht kurzen Zeit
+Info=30|von rund vier Monaten entworfen und gebaut;
+Info=31|die Bestellung ging bei der Firma Maffei im
+Info=32|Dezember 1905 ein, die Ablieferung erfolgte
+Info=33|bereits am 3. Mai 1906.
+Info=34|Die S 2/6 gilt unter Eisenbahnfreunden als eine
+Info=35|der schönsten Lokomotiven überhaupt. Gründe
+Info=36|für diese Einschätzung sind unter anderem die
+Info=37|ausgewogenen Proportionen und das aufgrund
+Info=37|des Barrenrahmens durchsichtig wirkende
+Info=38|Laufwerk. Diese Rahmenbauart stammte aus
+Info=39|den USA, sie wurde in Deutschland erstmals in
+Info=40|Bayern angewandt
+File=1|1010.01 S 2_6 [B0661].Bmp
+File=2|1010.02 S 2_6 [B0661].Bmp
+[/Image]
+//----------------------    S 2/6
+[Image]
+Id=1011
+Name=S 2/6
+Engine=S
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=L:40265
+File=1|1011.01 S 2_6 [L40265].Bmp
+File=2|1011.02 S 2_6 [L40265].Bmp
+[/Image]
+//----------------------    S 3/6
+[Image]
+Id=1012
+Name=S 3/6
+Engine=S
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:33186
+File=1|1012.01 S3_6 [M33186].Bmp
+File=2|1012.02 S3_6 [M33186].Bmp
+[/Image]
+//----------------------    T 12
+[Image]
+Id=1013
+Name=T 12
+Engine=S
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:36741
+File=1|1013.01 T12 [M36741].Bmp
+File=2|1013.02 T12 [M36741].Bmp
+[/Image]
+//----------------------    Glaskasten
+[Image]
+Id=1022
+Name=Glaskasten
+Engine=S
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:36861
+File=1|1022.01 Glaskasten PtL 22 K.Bay.Sts.B [M36861].Bmp
+File=2|1022.02 Glaskasten PtL 22 K.Bay.Sts.B [M36861].Bmp
+[/Image]
+//----------------------    BR 98.3
+[Image]
+Id=1023
+Name=BR 98.3
+Engine=S
+Country=DE
+Company=DB
+Gauge=N
+Autor=MFS
+PartNum=M:36862
+File=1|1023.01 BR98.3 DB [M36862].Bmp
+File=2|1023.02 BR98.3 DB [M36862].Bmp
+[/Image]
+//----------------------    Dampfspeicher
+[Image]
+Id=1090
+Name=Dampfspeicher
+Engine=S
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:37251
+File=1|1090.01 Dampfspeicher [M37251].Bmp
+File=2|1090.02 Dampfspeicher [M37251].Bmp
+[/Image]
+//----------------------    P 10
+[Image]
+Id=1110
+Name=P 10
+Engine=S
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:37938
+File=1|1110.01 P 10, DRG [M37938].Bmp
+File=2|1110.02 P 10, DRG [M37938].Bmp
+[/Image]
+//----------------------    BR 17
+[Image]
+Id=2007
+Name=BR 17
+Engine=S
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=M:37192
+File=1|2007.01 BR17, DRG [M37192].Bmp
+File=2|2007.02 BR17, DRG [M37192].Bmp
+[/Image]
+//----------------------    BR 24
+[Image]
+Id=2008
+Name=BR 24
+Engine=S
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:36241
+File=1|2008.01 BR24 [M36241].Bmp
+File=2|2008.02 BR24 [M36241].Bmp
+[/Image]
+//----------------------    BR 34
+[Image]
+Id=2009
+Name=BR 34
+Engine=S
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:34972
+File=1|2009.01 BR34, DRG [M34972].Bmp
+File=2|2009.02 BR34, DRG [M34972].Bmp
+[/Image]
+//----------------------    BR 64
+[Image]
+Id=2010
+Name=BR 64
+Engine=S
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:39640
+File=1|2010.01 BR64 [M39640].Bmp
+File=2|2010.02 BR64 [M39640].Bmp
+[/Image]
+//----------------------    BR 78, grün
+[Image]
+Id=2011
+Name=BR 78, grün
+Engine=S
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:33071
+File=1|2011.01 BR78gn [M33071].Bmp
+File=2|2011.02 BR78gn [M33071].Bmp
+[/Image]
+//----------------------    BR 86
+[Image]
+Id=2012
+Name=BR 86
+Engine=S
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:37096
+File=1|2012.01 BR86 [M37096].Bmp
+File=2|2012.02 BR86 [M37096].Bmp
+[/Image]
+//----------------------    Gt 2 x 4/4
+[Image]
+Id=2013
+Name=Gt 2 x 4/4
+Engine=S
+Country=DE
+Company=K.Bay.Sts.B.
+Epoche=1
+Gauge=N
+VMax=50
+Length=17700
+Autor=MFS
+PartNum=M:37961
+Info=01|arbeitenden vierfach gekuppelten Fahrwerken
+Info=02|ausgerüstet. Das vordere, um einen 15 cm
+Info=03|starken Kupplungszapfen beweglich aufgehängte
+Info=04|Fahrwerk der Verbunddampflokomotive, war mit
+Info=05|Niederdruckzylindern bestückt, das hintere,
+Info=06|starr im Lokrahmen gelagerte Fahrwerk war
+Info=07|mit den kleineren Hochdruckzylindern aus-
+Info=08|gerüstet. Konstrukteur dieser schweren Lok
+Info=09|war der damalige Chefkonstrukteur und Direktor
+Info=10|bei J. A. von Maffei, Anton Hammel (1857–1925),
+Info=11|der auch die berühmte S 3/6 entwickelt hatte
+File=1|2013.01 BR96, Foto [M37961].Bmp
+File=2|2013.02 BR96, Foto [M37961].Bmp
+[/Image]
+//----------------------    BR 96, DRG
+[Image]
+Id=2014
+Name=BR 96, DRG
+Engine=S
+Country=DE
+Company=DRG
+Gauge=N
+VMax=50
+Length=17700
+Autor=MFS
+PartNum=M:37962
+File=1|2014.01 BR96, DRG [M37962].Bmp
+File=2|2014.02 BR96, DRG [M37962].Bmp
+[/Image]
+//----------------------    BR 55
+[Image]
+Id=2015
+Name=BR 55
+Engine=S
+Country=DE
+Company=DRG
+Gauge=N
+VMax=50
+Autor=MFS
+PartNum=M:37554
+File=1|2015.01 BR55 [M37554].Bmp
+File=2|2015.02 BR55 [M37554].Bmp
+[/Image]
+//----------------------    BR 01, Kohle, DRG
+[Image]
+Id=2020
+Name=BR 01, Kohle, DRG
+Engine=S
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=M:39011
+File=1|2020.01 BR01, Kohle, DRG [M39011].Bmp
+File=2|2020.02 BR01, Kohle, DRG [M39011].Bmp
+[/Image]
+//----------------------    BR 01, Kohle, DB
+[Image]
+Id=2021
+Name=BR 01, Kohle, DB
+Engine=S
+Country=DE
+Company=DB AG
+Gauge=N
+Autor=MFS
+PartNum=M:39017
+File=1|2021.01 BR01, Kohle, DBAG [M39017].Bmp
+File=2|2021.02 BR01, Kohle, DBAG [M39017].Bmp
+[/Image]
+//----------------------    BR 01.10
+[Image]
+Id=2022
+Name=BR 01.10
+Engine=S
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=M:39104
+File=1|2022.01 BR01.10, Kohle, DRG [M39104].Bmp
+File=2|2022.02 BR01.10, Kohle, DRG [M39104].Bmp
+[/Image]
+//----------------------    BR 01.10, Öl
+[Image]
+Id=2023
+Name=BR 01.10, Öl
+Engine=S
+Country=DE
+Company=DB
+Gauge=N
+Autor=MFS
+PartNum=M:39103
+File=1|2023.01 BR01.10, Öl, DB [M39103].Bmp
+File=2|2023.02 BR01.10, Öl, DB [M39103].Bmp
+[/Image]
+//----------------------    BR 03.10
+[Image]
+Id=2030
+Name=BR 03.10
+Engine=S
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=M:37911
+File=1|2030.01 BR03.10, rot, Stromlinie, DRG [M37911].Bmp
+File=2|2030.02 BR03.10, rot, Stromlinie, DRG [M37911].Bmp
+[/Image]
+//----------------------    BR 03, Olympia
+[Image]
+Id=2031
+Name=BR 03, Olympia
+Engine=S
+Country=DE
+Company=DB
+Epoche=4
+Gauge=N
+Autor=MFS
+PartNum=M:37954
+File=1|2031.01 BR03, Olympia [M37954].Bmp
+File=2|2031.02 BR03, Olympia [M37954].Bmp
+[/Image]
+//----------------------    BR 03.10 Bl. Mauritzius
+[Image]
+Id=2032
+Name=BR 03.10 Bl. Mauritzius
+Engine=S
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=R:69281
+File=1|2032.01 BR03.10 Blaue Mauritzius [R69281].Bmp
+File=2|2032.02 BR03.10 Blaue Mauritzius [R69281].Bmp
+[/Image]
+//----------------------    BR 05
+[Image]
+Id=2040
+Name=BR 05
+Engine=S
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=M:37052
+File=1|2040.01 BR05, rot [M37052].Bmp
+File=2|2040.02 BR05, rot [M37052].Bmp
+[/Image]
+//----------------------    BR 05, Kab Fwd.
+[Image]
+Id=2041
+Name=BR 05, Kab Fwd.
+Engine=S
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=L:131541
+File=1|2041.01 BR05, KabFwd [L131541].Bmp
+File=2|2041.02 BR05, KabFwd [L131541].Bmp
+[/Image]
+//----------------------    BR 06
+[Image]
+Id=2042
+Name=BR 06
+Engine=S
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=B:40208
+File=1|2042.01 BR06 [B40208].Bmp
+File=2|2042.02 BR06 [B40208].Bmp
+[/Image]
+//----------------------    BR 06
+[Image]
+Id=2043
+Name=BR 06
+Engine=S
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=B:40212
+File=1|2043.01 BR06 [B40212].Bmp
+File=2|2043.02 BR06 [B40212].Bmp
+[/Image]
+//----------------------    BR 06
+[Image]
+Id=2044
+Name=BR 06
+Engine=S
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=B:40216
+File=1|2044.01 BR06, DRG [B40216].Bmp
+File=2|2044.02 BR06, DRG [B40216].Bmp
+[/Image]
+//----------------------    BR 10
+[Image]
+Id=2045
+Name=BR 10
+Engine=S
+Country=DE
+Company=DB
+Epoche=3
+Gauge=N
+Autor=MFS
+PartNum=M:37082
+File=1|2045.01 BR10, rot [M37082].Bmp
+File=2|2045.02 BR10, rot [M37082].Bmp
+[/Image]
+//----------------------    BR 10, Design blau
+[Image]
+Id=2046
+Name=BR 10, Design blau
+Engine=S
+Country=DE
+Company=DB
+Epoche=3
+Gauge=N
+Autor=MFS
+PartNum=M:37084
+File=1|2046.01 BR10 Design Blau [M37084].Bmp
+File=2|2046.02 BR10 Design Blau [M37084].Bmp
+[/Image]
+//----------------------    BR 19
+[Image]
+Id=2047
+Name=BR 19
+Engine=S
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=B:40134
+File=1|2047.01 BR19, DRG [B40134].Bmp
+File=2|2047.02 BR19, DRG [B40134].Bmp
+[/Image]
+//----------------------    BR 39
+[Image]
+Id=2048
+Name=BR 39
+Engine=S
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=M:39393
+File=1|2048.01 BR39, DRG [M39393].Bmp
+File=2|2048.02 BR39, DRG [M39393].Bmp
+[/Image]
+//----------------------    BR 61
+[Image]
+Id=2049
+Name=BR 61
+Engine=S
+Country=DE
+Company=DRG
+Epoche=2
+Gauge=N
+Autor=MFS
+PartNum=M:26610
+File=1|2049.01 BR61, DRG [M26610].Bmp
+File=2|2049.02 BR61, DRG [M26610].Bmp
+[/Image]
+//----------------------    BR 18.201, grün
+[Image]
+Id=2050
+Name=BR 18.201, grün
+Engine=S
+Country=DE
+Company=DB
+Autor=MFS
+PartNum=R:63195
+File=1|2050.01 BR 18201 [R63195].Bmp
+File=2|2050.02 BR 18201 [R63195].Bmp
+[/Image]
+//----------------------    Franco-Crosti
+[Image]
+Id=2100
+Name=Franco-Crosti
+Engine=S
+Country=DE
+Company=DB
+Epoche=3
+Gauge=N
+Autor=MFS
+PartNum=M:39161
+File=1|2100.01 BR42.90 [M39161].Bmp
+File=2|2100.02 BR42.90 [M39161].Bmp
+[/Image]
+//----------------------    BR 44
+[Image]
+Id=2102
+Name=BR 44
+Engine=S
+Country=DE
+Company=DB
+Epoche=3
+Gauge=N
+Autor=MFS
+PartNum=M:37889
+File=1|2102.01 BR44 [M37889].Bmp
+File=2|2102.02 BR44 [M37889].Bmp
+[/Image]
+//----------------------    BR 44
+[Image]
+Id=2103
+Name=BR 44
+Engine=S
+Country=DE
+Company=DB
+Epoche=3
+Gauge=N
+Autor=MFS
+PartNum=M:37883
+File=1|2103.01 BR44 [M37883].Bmp
+File=2|2103.02 BR44 [M37883].Bmp
+[/Image]
+//----------------------    BR 44
+[Image]
+Id=2104
+Name=BR 44
+Engine=S
+Country=DE
+Company=DB
+Epoche=3
+Gauge=N
+Autor=MFS
+PartNum=M:34884
+File=1|2104.01 BR 44 [M34884].Bmp
+File=2|2104.02 BR 44 [M34884].Bmp
+[/Image]
+//----------------------    BR 45
+[Image]
+Id=2105
+Name=BR 45
+Engine=S
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:37452
+File=1|2105.01 BR45 [M37452].Bmp
+File=2|2105.02 BR45 [M37452].Bmp
+[/Image]
+//----------------------    BR 50
+[Image]
+Id=2106
+Name=BR 50
+Engine=S
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:37811
+File=1|2106.01 BR50 [M37811].Bmp
+File=2|2106.02 BR50 [M37811].Bmp
+[/Image]
+//----------------------    BR 50
+[Image]
+Id=2107
+Name=BR 50
+Engine=S
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:33840
+File=1|2107.01 BR50 [M33840].Bmp
+File=2|2107.02 BR50 [M33840].Bmp
+[/Image]
+//----------------------    BR 52
+[Image]
+Id=2108
+Name=BR 52
+Engine=S
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:37151
+File=1|2108.01 BR52 [M37151].Bmp
+File=2|2108.02 BR52 [M37151].Bmp
+[/Image]
+//----------------------    BR 53
+[Image]
+Id=2110
+Name=BR 53
+Engine=S
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:37022
+File=1|2110.01 BR53 [M37022].Bmp
+File=2|2110.02 BR53 [M37022].Bmp
+[/Image]
+//----------------------    KöF II
+[Image]
+Id=4001
+Name=KöF II
+Engine=D
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:36826
+File=1|4001.01 KöF II [M36826].Bmp
+File=2|4001.02 KöF II [M36826].Bmp
+[/Image]
+//----------------------    KöF II
+[Image]
+Id=4002
+Name=KöF II
+Engine=D
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:36805
+File=1|4002.01 KöF II [M36805].Bmp
+File=2|4002.02 KöF II [M36805].Bmp
+[/Image]
+//----------------------    V 36
+[Image]
+Id=4003
+Name=V 36
+Engine=D
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:37365
+File=1|4003.01 V36 [M37365].Bmp
+File=2|4003.02 V36 [M37365].Bmp
+[/Image]
+//----------------------    DHG 500
+[Image]
+Id=4005
+Name=DHG 500
+Engine=D
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:26565
+File=1|4005.01 DHG500 [M26565].Bmp
+File=2|4005.02 DHG500 [M26565].Bmp
+[/Image]
+//----------------------    DHG 700
+[Image]
+Id=4007
+Name=DHG 700
+Engine=D
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:36700
+File=1|4007.01 DHG700 [M36700].Bmp
+File=2|4007.02 DHG700 [M36700].Bmp
+[/Image]
+//----------------------    BR 261
+[Image]
+Id=4010
+Name=BR 261
+Engine=D
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:37654
+File=1|4010.01 BR261 [M37654].Bmp
+File=2|4010.02 BR261 [M37654].Bmp
+[/Image]
+//----------------------    BR 290
+[Image]
+Id=4011
+Name=BR 290
+Engine=D
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:37900
+File=1|4011.01 BR290 [M37900].Bmp
+File=2|4011.02 BR290 [M37900].Bmp
+[/Image]
+//----------------------    BR 294
+[Image]
+Id=4012
+Name=BR 294
+Engine=D
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:37904
+File=1|4012.01 BR294 [M37904].Bmp
+File=2|4012.02 BR294 [M37904].Bmp
+[/Image]
+//----------------------    BR 335
+[Image]
+Id=4013
+Name=BR 335
+Engine=D
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:36340
+File=1|4013.01 BR335 [M36340].Bmp
+File=2|4013.02 BR335 [M36340].Bmp
+[/Image]
+//----------------------    V 100
+[Image]
+Id=4014
+Name=V 100
+Engine=D
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:37724
+File=1|4014.01 V100 [M37724].Bmp
+File=2|4014.02 V100 [M37724].Bmp
+[/Image]
+//----------------------    V 200
+[Image]
+Id=4050
+Name=V 200
+Engine=D
+Country=DE
+Company=DB
+Gauge=N
+Autor=MFS
+PartNum=M:39821
+Info=01|wurden 1953/1954 von Krauss-Maffei gebaut.
+Info=02|Die Serienausführung (Baureihe V200.0, ab 1968
+Info=03|BR 220) folgte ab 1956, wobei 20 Maschinen von
+Info=04|MaK und 61 von Krauss-Maffei gebaut wurden.
+Info=05|Optisch unterscheiden sie sich von der Vorserie
+Info=06|durch andere (ovale) Lampen und zusätzliche
+Info=07|Lufteinlassgitter über den Lampen
+File=1|4050.01 V200 [M39821].Bmp
+File=2|4050.02 V200 [M39821].Bmp
+[/Image]
+//----------------------    BR 218
+[Image]
+Id=4051
+Name=BR 218
+Engine=D
+Country=DE
+Company=DB
+Gauge=N
+Autor=MFS
+PartNum=M:33748
+File=1|4051.01 BR218 [M33748].Bmp
+File=2|4051.02 BR218 [M33748].Bmp
+[/Image]
+//----------------------    ML 2200
+[Image]
+Id=4052
+Name=ML 2200
+Engine=D
+Country=DE
+Company=DB
+Gauge=N
+Autor=MFS
+PartNum=M:39302
+File=1|4052.01 ML 2200 [M39302].Bmp
+File=2|4052.02 ML 2200 [M39302].Bmp
+[/Image]
+//----------------------    BR 232
+[Image]
+Id=4053
+Name=BR 232
+Engine=D
+Country=DE
+Company=DB
+Gauge=N
+Autor=MFS
+PartNum=B:0335
+File=1|4053.01 BR232 [B0335].Bmp
+File=2|4053.02 BR232 [B0335].Bmp
+[/Image]
+//----------------------    BR 234
+[Image]
+Id=4054
+Name=BR 234
+Engine=D
+Country=DE
+Company=DB
+Gauge=N
+Autor=MFS
+PartNum=M:36423
+File=1|4054.01 BR234 Ludmilla [M36423].Bmp
+File=2|4054.02 BR234 Ludmilla [M36423].Bmp
+[/Image]
+//----------------------    V 260
+[Image]
+Id=4055
+Name=V 260
+Engine=D
+Country=DE
+Company=DB
+Gauge=N
+Autor=MFS
+PartNum=M:37746
+File=1|4055.01 V260 [M37746].Bmp
+File=2|4055.02 V260 [M37746].Bmp
+[/Image]
+//----------------------    V 270
+[Image]
+Id=4056
+Name=V 270
+Engine=D
+Country=DE
+Company=DB
+Gauge=N
+Autor=MFS
+PartNum=M:39820
+File=1|4056.01 V270 [M39820].Bmp
+File=2|4056.02 V270 [M39820].Bmp
+[/Image]
+//----------------------    BR 320
+[Image]
+Id=4057
+Name=BR 320
+Engine=D
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=B:41307
+File=1|4057.01 BR320 [B41307].Bmp
+File=2|4057.02 BR320 [B41307].Bmp
+[/Image]
+//----------------------    Herkules, EBV
+[Image]
+Id=4100
+Name=Herkules, EBV
+Engine=D
+Country=DE
+Company=EBV
+Gauge=N
+Autor=MFS
+PartNum=M:36791
+File=1|4100.01 EBV Herkules, ER20 [M36791].Bmp
+File=2|4100.02 EBV Herkules, ER20 [M36791].Bmp
+[/Image]
+//----------------------    G 1204, Tegernsee
+[Image]
+Id=4124
+Name=G 1204, Tegernsee
+Engine=D
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:33645
+File=1|4124.01 G 1204, Tegernsee, [M33645].Bmp
+File=2|4124.02 G 1204, Tegernsee, [M33645].Bmp
+[/Image]
+//----------------------    Hector Rh 2070
+[Image]
+Id=4500
+Name=Hector Rh 2070
+Engine=D
+Country=AT
+Company=ÖBB
+Gauge=N
+Autor=MFS
+PartNum=M:37659
+File=1|4500.01 2070 Hector [M37659].Bmp
+File=2|4500.02 2070 Hector [M37659].Bmp
+[/Image]
+//----------------------    Schienenomnibus
+[Image]
+Id=5000
+Name=Schienenomnibus
+Engine=D
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=M:34232
+File=1|5000.01 Schienenomnibus [M34232].Bmp
+File=2|5000.02 Schienenomnibus [M34232].Bmp
+[/Image]
+//----------------------    VT 27 / VS 27
+[Image]
+Id=5001
+Name=VT 27 / VS 27
+Engine=D
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=M:39982
+File=1|5001.01 VT27VS27 [M39982].Bmp
+File=2|5001.02 VT27VS27 [M39982].Bmp
+[/Image]
+//----------------------    VT 98
+[Image]
+Id=5002
+Name=VT 98
+Engine=D
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=M:39981
+File=1|5002.01 VT98 [M39981].Bmp
+File=2|5002.02 VT98 [M39981].Bmp
+[/Image]
+//----------------------    SVT 04
+[Image]
+Id=5010
+Name=SVT 04
+Engine=D
+Country=DE
+Company=DB
+Epoche=3
+Gauge=N
+Autor=MFS
+PartNum=M:37774
+File=1|5010.01 SVT 04 [M37774].Bmp
+File=2|5010.02 SVT 04 [M37774].Bmp
+[/Image]
+//----------------------    VT 08.5
+[Image]
+Id=5011
+Name=VT 08.5
+Engine=D
+Country=DE
+Company=DB
+Gauge=N
+Autor=MFS
+PartNum=M:39081
+File=1|5011.01 VT 08.5 [M39081].Bmp
+File=2|5011.02 VT 08.5 [M39081].Bmp
+[/Image]
+//----------------------    VT 11.5
+[Image]
+Id=5012
+Name=VT 11.5
+Engine=D
+Country=DE
+Company=DB
+Gauge=N
+Autor=MFS
+PartNum=M:37605
+File=1|5012.01 VT11.5 [M37605].Bmp
+File=2|5012.02 VT11.5 [M37605].Bmp
+[/Image]
+//----------------------    BR 648.2
+[Image]
+Id=5050
+Name=BR 648.2
+Engine=D
+Country=DE
+Company=DB
+Gauge=N
+Autor=MFS
+PartNum=M:37735
+File=1|5050.01 BR648.2 [M37735].Bmp
+File=2|5050.02 BR648.2 [M37735].Bmp
+[/Image]
+//----------------------    Blauer Blitz
+[Image]
+Id=5500
+Name=Blauer Blitz
+Engine=D
+Country=AT
+Company=ÖBB
+Gauge=N
+VMax=115
+Length=21853
+Autor=MFS
+Info=01|SGP in Wien 12 Exemplare der Type 504
+Info=02|gebaut.
+Info=03|Vier weitere Einheiten aus einem geplatzte
+Info=04|Exportauftrag für Jugoslawien wurden später
+Info=05|von den ÖBB übernommen und als 5145
+Info=06|bezeichnet. Die 5045 wurden bis 1970 tech
+Info=07|an die 5145 angeglichen, unter andere
+Info=08|entfiel der markante Dachaufbau für de
+Info=09|Motorkühler. Weitere Umbauten betrafen di
+Info=10|Fenster: Die Front, ursprünglich mit vier eckige
+Info=11|Fenstern, wurde auf drei oder vier gummi
+Info=12|gefasste Fenster umgebaut (bis zum Schluss ga
+Info=13|es beide Varianten) und anstelle der seitliche
+Info=14|Senkfenster wurden Übersetzfenster eingebaut
+File=1|5500.01 Blauer Blitz.Bmp
+File=2|5500.02 Blauer Blitz.Bmp
+[/Image]
+//----------------------    Xo 2
+[Image]
+Id=5600
+Name=Xo 2
+Engine=D
+Country=SE
+Company=SJ
+Gauge=N
+Autor=MFS
+PartNum=M:34262
+File=1|5600.01 Xo2 [M34262].Bmp
+File=2|5600.02 Xo2 [M34262].Bmp
+[/Image]
+//----------------------    EMD F7
+[Image]
+Id=5800
+Name=EMD F7
+Engine=D
+Country=US
+Gauge=N
+Autor=MFS
+PartNum=M:33622
+File=1|5800.01 EMD F 7 [M33622].Bmp
+File=2|5800.02 EMD F 7 [M33622].Bmp
+[/Image]
+//----------------------    EP 3/6
+[Image]
+Id=6000
+Name=EP 3/6
+Engine=E
+Country=DE
+Company=DRG
+Epoche=2
+Gauge=N
+Autor=MFS
+PartNum=M:37060
+File=1|6000.01 EP36 [M37060].Bmp
+File=2|6000.02 EP36 [M37060].Bmp
+[/Image]
+//----------------------    E 60
+[Image]
+Id=6001
+Name=E 60
+Engine=E
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=M:37562
+File=1|6001.01 E60 [M37562].Bmp
+File=2|6001.02 E60 [M37562].Bmp
+[/Image]
+//----------------------    E 69
+[Image]
+Id=6002
+Name=E 69
+Engine=E
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+File=1|6002.01 E69 M33661.Bmp
+File=2|6002.02 E69 M33661.Bmp
+[/Image]
+//----------------------    E 75
+[Image]
+Id=6003
+Name=E 75
+Engine=E
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=M:37562
+File=1|6003.01 E75 [M37750].Bmp
+File=2|6003.02 E75 [M37750].Bmp
+[/Image]
+//----------------------    E 18
+[Image]
+Id=6005
+Name=E 18
+Engine=E
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=M:37750
+File=1|6005.01 E18 [M39681].Bmp
+File=2|6005.02 E18 [M39681].Bmp
+[/Image]
+//----------------------    BR 118
+[Image]
+Id=6006
+Name=BR 118
+Engine=E
+Country=DE
+Company=DRG
+Epoche=2
+Gauge=N
+Autor=MFS
+PartNum=R:68632
+File=1|6006.01 BR118 [R68632].Bmp
+File=2|6006.02 BR118 [R68632].Bmp
+[/Image]
+//----------------------    E 10, Reihngold
+[Image]
+Id=6010
+Name=E 10, Reihngold
+Engine=E
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:39121
+File=1|6010.01 E10Reihngold [M39121].Bmp
+File=2|6010.02 E10Reihngold [M39121].Bmp
+[/Image]
+//----------------------    E 41
+[Image]
+Id=6011
+Name=E 41
+Engine=E
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:30345
+File=1|6011.01 E41 [M30345].Bmp
+File=2|6011.02 E41 [M30345].Bmp
+[/Image]
+//----------------------    E 44
+[Image]
+Id=6012
+Name=E 44
+Engine=E
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:39441
+File=1|6012.01 E44 [M39441].Bmp
+File=2|6012.02 E44 [M39441].Bmp
+[/Image]
+//----------------------    E 91.9
+[Image]
+Id=6013
+Name=E 91.9
+Engine=E
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=M:37196
+File=1|6013.01 E91.9 [M37196].Bmp
+File=2|6013.02 E91.9 [M37196].Bmp
+[/Image]
+//----------------------    E 95
+[Image]
+Id=6014
+Name=E 95
+Engine=E
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=B:43022
+File=1|6014.01 E95 DRG [B43022].Bmp
+File=2|6014.02 E95 DRG [B43022].Bmp
+[/Image]
+//----------------------    E 52
+[Image]
+Id=6015
+Name=E 52
+Engine=E
+Country=DE
+Company=DRG
+Gauge=N
+Autor=MFS
+PartNum=M:34475
+File=1|6015.01 E52 [M34475].Bmp
+File=2|6015.02 E52 [M34475].Bmp
+[/Image]
+//----------------------    BR 184
+[Image]
+Id=6016
+Name=BR 184
+Engine=E
+Country=DE
+Company=DB
+Gauge=N
+Autor=MFS
+PartNum=M:37312
+File=1|6016.01 BR 184 [M37312].Bmp
+File=2|6016.02 BR 184 [M37312].Bmp
+[/Image]
+//----------------------    12x
+[Image]
+Id=6050
+Name=12x
+Engine=E
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:3738
+File=1|6050.01 12x [M3738].Bmp
+File=2|6050.02 12x [M3738].Bmp
+[/Image]
+//----------------------    BR 101
+[Image]
+Id=6051
+Name=BR 101
+Engine=E
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:37374
+File=1|6051.01 BR 101 [M37374].Bmp
+File=2|6051.02 BR 101 [M37374].Bmp
+[/Image]
+//----------------------    BR 120
+[Image]
+Id=6052
+Name=BR 120
+Engine=E
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:37537
+File=1|6052.01 BR 120 [M37537].Bmp
+File=2|6052.02 BR 120 [M37537].Bmp
+[/Image]
+//----------------------    E 141
+[Image]
+Id=6053
+Name=E 141
+Engine=E
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:39413
+File=1|6053.01 E 141 [M39413].Bmp
+File=2|6053.02 E 141 [M39413].Bmp
+[/Image]
+//----------------------    BR 151, grün
+[Image]
+Id=6054
+Name=BR 151, grün
+Engine=E
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:37431
+File=1|6054.01 BR 151, gr [M37431].Bmp
+File=2|6054.02 BR 151, gr [M37431].Bmp
+[/Image]
+//----------------------    BR 250
+[Image]
+Id=6055
+Name=BR 250
+Engine=E
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=R:68622
+File=1|6055.01 BR 250 [R68622].Bmp
+File=2|6055.02 BR 250 [R68622].Bmp
+[/Image]
+//----------------------    BR 185
+[Image]
+Id=6056
+Name=BR 185
+Engine=E
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:36600
+File=1|6056.01 BR 185 [M36600].Bmp
+File=2|6056.02 BR 185 [M36600].Bmp
+[/Image]
+//----------------------    BR 150
+[Image]
+Id=6057
+Name=BR 150 DBAG
+Engine=E
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:37851
+File=1|6057.01 BR 150 [M37851].Bmp
+File=2|6057.02 BR 150 [M37851].Bmp
+[/Image]
+//----------------------    E 103.1
+[Image]
+Id=6060
+Name=E 103.1
+Engine=E
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:39120
+File=1|6060.01 E103.1 [M39120].Bmp
+File=2|6060.02 E103.1 [M39120].Bmp
+[/Image]
+//----------------------    BR 103
+[Image]
+Id=6061
+Name=BR 103
+Engine=E
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=R:68371
+File=1|6061.01 BR103 [R68371].Bmp
+File=2|6061.02 BR103 [R68371].Bmp
+[/Image]
+//----------------------    E 185, TX
+[Image]
+Id=6100
+Name=E 185, TX
+Engine=E
+Country=DE
+Epoche=5
+Gauge=N
+Autor=MFS
+PartNum=M:36833
+File=1|6100.01 E185TX [M36833].Bmp
+File=2|6100.02 E185TX [M36833].Bmp
+[/Image]
+//----------------------    Rh 1020
+[Image]
+Id=6301
+Name=Rh 1020
+Engine=E
+Country=AT
+Company=ÖBB
+Gauge=N
+Autor=MFS
+PartNum=P:37419
+File=1|6301.01 Rh1020 [M37226].Bmp
+File=2|6301.02 Rh1020 [M37226].Bmp
+[/Image]
+//----------------------    Rh 1012
+[Image]
+Id=6310
+Name=Rh 1012
+Engine=E
+Country=AT
+Company=ÖBB
+Gauge=N
+Autor=MFS
+PartNum=M:37308
+File=1|6310.01 Rh1012 [M37308].Bmp
+File=2|6310.02 Rh1012 [M37308].Bmp
+[/Image]
+//----------------------    Taurus, ÖBB
+[Image]
+Id=6311
+Name=Taurus, ÖBB
+Engine=E
+Country=AT
+Company=ÖBB
+Gauge=N
+Autor=MFS
+PartNum=M:39831
+File=1|6311.01 Rh1116 Taurus [M39831].Bmp
+File=2|6311.02 Rh1116 Taurus [M39831].Bmp
+[/Image]
+//----------------------    Taurus, ÖBB
+[Image]
+Id=6313
+Name=Taurus, Fahne
+Engine=E
+Country=AT
+Company=ÖBB
+Gauge=N
+Autor=MFS
+PartNum=R:78459
+File=1|6313.01 Rh1116 Taurus, Fahne [R78459].Bmp
+File=2|6313.02 Rh1116 Taurus, Fahne [R78459].Bmp
+[/Image]
+//----------------------    E 94, MWB
+[Image]
+Id=6350
+Name=E 94, MWB
+Engine=E
+Country=AT
+Gauge=N
+Autor=MFS
+PartNum=M:37226
+File=1|6350.01 E 94, MWB [M37224].Bmp
+File=2|6350.02 E 94, MWB [M37224].Bmp
+[/Image]
+//----------------------    Taurus WLB
+[Image]
+Id=6351
+Name=Taurus WLB
+Engine=E
+Country=AT
+Company=WLB
+Gauge=N
+Autor=MFS
+PartNum=P:37419
+File=1|6351.01 Taurus WLB [P37419].Bmp
+File=2|6351.02 Taurus WLB [P37419].Bmp
+[/Image]
+//----------------------    Krokodil Ce 6/8
+[Image]
+Id=6500
+Name=Krokodil Ce 6/8
+Engine=E
+Country=CH
+Company=SBB
+Gauge=N
+Autor=MFS
+PartNum=M:39561
+File=1|6500.01 Ce 6_8 Krokodil [M39561].Bmp
+File=2|6500.02 Ce 6_8 Krokodil [M39561].Bmp
+[/Image]
+//----------------------    Krokodil
+[Image]
+Id=6501
+Name=Krokodil
+Engine=E
+Country=CH
+Company=SBB
+Gauge=N
+Autor=MFS
+PartNum=M:32000
+File=1|6501.01 Krokodil [M32000].Bmp
+File=2|6501.02 Krokodil [M32000].Bmp
+[/Image]
+//----------------------    Rbe 2/4
+[Image]
+Id=6502
+Name=Rbe 2/4
+Engine=E
+Country=CH
+Company=SBB
+Gauge=N
+Autor=MFS
+PartNum=M:37865
+File=1|6502.01 RBe 2_4 [M37865].Bmp
+File=2|6502.02 RBe 2_4 [M37865].Bmp
+[/Image]
+//----------------------    Re 4/4 II
+[Image]
+Id=6503
+Name=Re 4/4 II
+Engine=E
+Country=CH
+Company=SBB
+Gauge=N
+Autor=MFS
+PartNum=M:37343
+File=1|6503.01  Re4_4II [M37343].Bmp
+File=2|6503.02  Re4_4II [M37343].Bmp
+[/Image]
+//----------------------    Fe 4/4
+[Image]
+Id=6504
+Name=Fe 4/4
+Engine=E
+Country=CH
+Company=SBB
+Gauge=N
+Autor=MFS
+PartNum=R:63899
+File=1|6504.01 Fe 4_4 [R63899].Bmp
+File=2|6504.02 Fe 4_4 [R63899].Bmp
+[/Image]
+//----------------------    Be 4/6
+[Image]
+Id=6505
+Name=Be 4/6
+Engine=E
+Country=CH
+Company=SBB
+Gauge=N
+Autor=MFS
+PartNum=R:68546
+File=1|6505.01 Be 4_6 [R68546].Bmp
+File=2|6505.02 Be 4_6 [R68546].Bmp
+[/Image]
+//----------------------    Ae 4/6
+[Image]
+Id=6506
+Name=Ae 4/6
+Engine=E
+Country=CH
+Company=SBB
+Gauge=N
+Autor=MFS
+PartNum=R:62640
+File=1|6506.01 Ae 4_6 [R62640].Bmp
+File=2|6506.02 Ae 4_6 [R62640].Bmp
+[/Image]
+//----------------------    Ae 8/14
+[Image]
+Id=6507
+Name=Ae 8/14
+Engine=E
+Country=CH
+Company=SBB
+Gauge=N
+Autor=MFS
+PartNum=M:33593
+File=1|6507.01 Ae 8_14 [M33593].Bmp
+File=2|6507.02 Ae 8_14 [M33593].Bmp
+[/Image]
+//----------------------    Ae 6/6
+[Image]
+Id=6510
+Name=Ae 6/6
+Engine=E
+Country=CH
+Company=SBB
+Gauge=N
+Autor=MFS
+PartNum=M:37361
+File=1|6510.01 Ae66 [M37361].Bmp
+File=2|6510.02 Ae66 [M37361].Bmp
+[/Image]
+//----------------------    Ae 477
+[Image]
+Id=6511
+Name=Ae 477
+Engine=E
+Country=CH
+Company=SBB
+Gauge=N
+Autor=MFS
+PartNum=B:43009
+File=1|6511.01 Ae 477, Orient Express [B43009].Bmp
+File=2|6511.02 Ae 477, Orient Express [B43009].Bmp
+[/Image]
+//----------------------    BR 185
+[Image]
+Id=6550
+Name=BR 185
+Engine=E
+Country=CH
+Company=SBB
+Epoche=5
+Gauge=N
+PartNum=M:36601
+File=1|6550.01 BR185, BLS [M36601].Bmp
+File=2|6550.02 BR185, BLS [M36601].Bmp
+[/Image]
+//----------------------    ICE 2
+[Image]
+Id=7002
+Name=ICE 2
+Engine=E
+Country=DE
+Company=DB
+Gauge=N
+Autor=MFS
+PartNum=M:36711
+File=1|7002.01 ICE2 [M36711].Bmp
+File=2|7002.02 ICE2 [M36711].Bmp
+[/Image]
+//----------------------    ET 65
+[Image]
+Id=7010
+Name=ET 65
+Engine=E
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=B:44083
+File=1|7010.01 ET 65 [B44083].Bmp
+File=2|7010.02 ET 65 [B44083].Bmp
+[/Image]
+//----------------------    Rübezahl
+[Image]
+Id=7011
+Name=Rübezahl
+Engine=E
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=B:44133
+File=1|7011.01 elT1011_1021 Rübezahl [B44133].Bmp
+File=2|7011.02 elT1011_1021 Rübezahl [B44133].Bmp
+[/Image]
+//----------------------    Gläsener Zug
+[Image]
+Id=7012
+Name=Gläsener Zug
+Engine=E
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:37580
+File=1|7012.01 GläsernerZug [M37580].Bmp
+File=2|7012.02 GläsernerZug [M37580].Bmp
+[/Image]
+//----------------------    ET 87
+[Image]
+Id=7013
+Name=ET 87
+Engine=E
+Country=DE
+Gauge=N
+Autor=MFS
+PartNum=M:37265
+File=1|7013.01 ET87 [M37265].Bmp
+File=2|7013.02 ET87 [M37265].Bmp
+//----------------------    Alpenexpress
+[Image]
+Id=7301
+Name=Alpenexpress
+Engine=E
+Country=AT
+Company=ÖBB
+Gauge=N
+Autor=MFS
+File=1|7301.01 ÖBB 4010.Bmp
+File=2|7301.02 ÖBB 4010.Bmp
+[/Image]
+//----------------------    TGV POS
+[Image]
+Id=7401
+Name=TGV POS
+Engine=E
+Country=FR
+Gauge=N
+Autor=MFS
+PartNum=M:37790
+File=1|7401.01 TGV POS [M37790].Bmp
+File=2|7401.02 TGV POS [M37790].Bmp
+[/Image]
+//----------------------    GGC1, grün
+[Image]
+Id=7601
+Name=GGC1, grün
+Engine=E
+Country=US
+Gauge=N
+Autor=MFS
+PartNum=M:37490
+File=1|7601.01 GG1, gr [M37490].Bmp
+File=2|7601.02 GG1, gr [M37490].Bmp
+[/Image]
+//----------------------    GGC1, rot
+[Image]
+Id=7602
+Name=GGC1, rot
+Engine=E
+Country=US
+Gauge=N
+Autor=MFS
+PartNum=M:37490
+File=1|7602.01 GG1, rt [M37490].Bmp
+File=2|7602.02 GG1, rt [M37490].Bmp
+[/Image]
+//----------------------    E 110.3
+[Image]
+Id=8050
+Name=E 110.3
+Engine=E
+Country=DE
+Company=DB
+Gauge=N
+Autor=MFS
+PartNum=R:68496
+File=1|8050.01 E 110.3 [R68496].Bmp
+File=2|8050.02 E 110.3 [R68496].Bmp
+[/Image]
+//----------------------    Feuerwehr
+[Image]
+Id=9990
+Name=Feuerwehr
+Engine=DE
+Country=DE
+Company=DB
+Gauge=N
+Autor=MFS
+PartNum=M:29751
+File=1|9990.01 Feuerwehr [M29751].Bmp
+File=2|9990.02 Feuerwehr [M29751].Bmp
+[/Image]
+//----------------------    Polizei
+[Image]
+Id=9991
+Name=Polizei
+Engine=DE
+Country=DE
+Company=DB
+Gauge=N
+Autor=MFS
+PartNum=M:36793
+File=1|9991.01 Polizei [M36793].Bmp
+File=2|9991.02 Polizei [M36793].Bmp
+[/Image]
+//----------------------    Turmtriebwagen
+[Image]
+Id=9992
+Name=Turmtriebwagen
+Engine=DE
+Country=DE
+Company=DB
+Gauge=N
+Autor=MFS
+PartNum=M:39970
+File=1|9992.01 BR701 [M39970].Bmp
+File=2|9992.02 BR701 [M39970].Bmp
+[/Image]
+

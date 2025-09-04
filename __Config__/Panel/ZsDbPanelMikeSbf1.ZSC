@@ -1,0 +1,24 @@
+//
+//             Stellpult
+//
+[FileInfo]
+Content=ZsDb.Panel
+[/FileInfo]
+//************	Schattenbahnhof 1
+[Panel]
+Id=1
+Name=Sbf1
+SizeX=10
+SizeY=10
+//
+[Field]
+Id=1
+X=0
+Y=0
+TSE=DCC
+Addr=254
+Port=1
+LED=gr
+Type=200
+[/Field]
+[/Panel]

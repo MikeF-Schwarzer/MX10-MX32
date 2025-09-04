@@ -1,0 +1,234 @@
+// ****************************
+//    MX32 Weichen Datenbank
+// ****************************
+[FileInfo]
+Content=ZsDb.Panel
+ZORC.Version=01.01
+ZORC.Date=24.04.2011
+[/FileInfo]
+// ****************************
+// ****************************
+[Panel]
+Name=OZ
+Sort=1
+// ****************************
+// ****************************
+[Field]
+Sort=1
+ZORC.Image=1410.03 WeicheR-G.bmp
+LED=gr
+Type=201
+ZORC.Subaddr=1
+TSE=DCC
+ZORC.Mode2=Paar
+Pos=1|13.2
+Pos=2|13.3
+[/Field]
+// ****************************
+[Field]
+Sort=2
+ZORC.Image=1400.07 WeicheL-G.bmp
+LED=gr
+Type=200
+ZORC.Subaddr=3
+TSE=DCC
+ZORC.Mode2=Paar
+Pos=1|11.6
+Pos=2|11.7
+[/Field]
+// ****************************
+[Field]
+Sort=3
+ZORC.Image=1002.01 Empty.bmp
+LED=gr
+Type=200
+ZORC.Subaddr=0
+TSE=DCC
+ZORC.Mode2=Paar
+Pos=1|0.0
+Pos=2|0.1
+[/Field]
+// ****************************
+[Field]
+Sort=4
+ZORC.Image=1410.03 WeicheR-G.bmp
+LED=gr
+Type=201
+ZORC.Subaddr=3
+TSE=DCC
+ZORC.Mode2=Paar
+Pos=1|13.6
+Pos=2|13.7
+[/Field]
+// ****************************
+[Field]
+Sort=5
+ZORC.Image=1002.01 Empty.bmp
+LED=gr
+Type=201
+ZORC.Subaddr=0
+TSE=DCC
+ZORC.Mode2=Paar
+Pos=1|0.0
+Pos=2|0.1
+[/Field]
+// ****************************
+[Field]
+Sort=6
+ZORC.Image=1400.07 WeicheL-G.bmp
+LED=gr
+Type=200
+ZORC.Subaddr=0
+TSE=DCC
+ZORC.Mode2=Paar
+Pos=1|11.0
+Pos=2|11.1
+[/Field]
+// ****************************
+[Field]
+Sort=7
+ZORC.Image=1410.03 WeicheR-G.bmp
+LED=gr
+Type=201
+ZORC.Subaddr=0
+TSE=DCC
+ZORC.Mode2=Paar
+Pos=1|13.0
+Pos=2|13.1
+[/Field]
+// ****************************
+[Field]
+Sort=8
+ZORC.Image=1400.07 WeicheL-G.bmp
+LED=gr
+Type=200
+ZORC.Subaddr=2
+TSE=DCC
+ZORC.Mode2=Paar
+Pos=1|11.4
+Pos=2|11.5
+[/Field]
+// ****************************
+[Field]
+Sort=9
+ZORC.Image=1002.01 Empty.bmp
+LED=gr
+Type=200
+ZORC.Subaddr=0
+TSE=DCC
+ZORC.Mode2=Paar
+Pos=1|0.0
+Pos=2|0.1
+[/Field]
+// ****************************
+[Field]
+Sort=10
+ZORC.Image=1410.03 WeicheR-G.bmp
+LED=gr
+Type=201
+ZORC.Subaddr=1
+TSE=DCC
+ZORC.Mode2=Paar
+Pos=1|11.2
+Pos=2|11.3
+[/Field]
+// ****************************
+[Field]
+Sort=11
+ZORC.Image=1002.01 Empty.bmp
+LED=gr
+Type=201
+ZORC.Subaddr=0
+TSE=DCC
+ZORC.Mode2=Paar
+Pos=1|0.0
+Pos=2|0.1
+[/Field]
+// ****************************
+[Field]
+Sort=12
+ZORC.Image=1400.07 WeicheL-G.bmp
+LED=gr
+Type=200
+ZORC.Subaddr=2
+TSE=DCC
+ZORC.Mode2=Paar
+Pos=1|13.4
+Pos=2|13.5
+[/Field]
+// ****************************
+[Field]
+Sort=13
+ZORC.Image=1002.01 Empty.bmp
+LED=gr
+Type=200
+ZORC.Subaddr=0
+TSE=DCC
+ZORC.Mode2=Paar
+Pos=1|0.0
+Pos=2|0.1
+[/Field]
+// ****************************
+[Field]
+Sort=14
+ZORC.Image=1002.01 Empty.bmp
+LED=gr
+Type=200
+ZORC.Subaddr=0
+TSE=DCC
+ZORC.Mode2=Paar
+Pos=1|0.0
+Pos=2|0.1
+[/Field]
+// ****************************
+[Field]
+Sort=15
+ZORC.Image=1002.01 Empty.bmp
+LED=gr
+Type=200
+ZORC.Subaddr=0
+TSE=DCC
+ZORC.Mode2=Paar
+Pos=1|0.0
+Pos=2|0.1
+[/Field]
+// ****************************
+[Field]
+Sort=16
+ZORC.Image=1002.01 Empty.bmp
+LED=gr
+Type=200
+ZORC.Subaddr=Taste [16]
+TSE=DCC
+ZORC.Mode2=Paar
+Pos=1|0.0
+Pos=2|0.1
+[/Field]
+// ****************************
+[Field]
+Sort=17
+ZORC.Image=1002.01 Empty.bmp
+LED=gr
+Type=200
+ZORC.Subaddr=0
+TSE=DCC
+ZORC.Mode2=Paar
+Pos=1|0.0
+Pos=2|0.1
+[/Field]
+// ****************************
+[Field]
+Sort=18
+ZORC.Image=1002.01 Empty.bmp
+LED=gr
+Type=200
+ZORC.Subaddr=0
+TSE=DCC
+ZORC.Mode2=Paar
+Pos=1|0.0
+Pos=2|0.1
+[/Field]
+// ****************************
+[/Panel]
+// ****************************
+// ****************************

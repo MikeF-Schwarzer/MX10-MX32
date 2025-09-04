@@ -1,0 +1,40 @@
+//
+//	System Update
+//
+[FileInfo]
+Content=UpdZs300
+Version=10.02.0002
+Date=2014.04.22
+Name=ZIMO System Update
+Code=300
+[/FileInfo]
+//--------------------------	Step
+[Step]
+Num=1
+Type=ZS303D_LPC1788
+Name=Firmware Hauptprozessor
+File=Zs303D.Bin
+[/Step]
+[Step]
+Num=2
+Type=Language
+Name=Sprache, Deutsch
+File=ZS300LNG.DE.Zsc
+[/Step]
+[Step]
+Num=3
+Type=Font
+Name=Schrift, Calibri
+File=01|Font00_Calibri06.09px.Zsc
+File=02|Font01_Calibri06Bold.09px.Zsc
+File=03|Font02_Calibri06Italic.09px.Zsc
+File=04|Font03_Calibri06BldIt.09px.Zsc
+File=05|Font04_Calibri08.10px.Zsc
+File=06|Font05_Calibri08Italic.10px.Zsc
+[/Step]
+[Step]
+Num=4
+Name=Update Done
+Type=DONE
+File=
+[/Step]

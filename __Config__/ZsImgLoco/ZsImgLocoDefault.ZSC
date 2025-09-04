@@ -1,0 +1,37 @@
+//
+//	Fahrzeug Bilder
+//
+[FileInfo]
+Content=Image.Loco
+Version=02.01.0001
+Date=2011.11.25
+Name=Default
+[/FileInfo]
+//----------------------------------	Dampflok Klein
+[Image]
+Id=10000
+Name=Dampflok Klein
+Autor=Zoffi Oliver
+Engine=D
+Info=01|Ersatzbild für eine kleine Dampflok
+File=1|10000.01 Dampflok Klein.Bmp
+File=2|10000.02 Dampflok Klein.Bmp
+[/Image]
+//----------------------------------	Dampflok Gross
+[Image]
+Id=10001
+Name=Dampflok Gross
+Autor=Zoffi Oliver
+Engine=D
+Info=01|Ersatzbild für eine grosse Dampflok
+File=1|10001.01 Dampflok Gross.Bmp
+File=2|10001.02 Dampflok Gross.Bmp
+[/Image]
+//					Ersatzbild
+//----------------------------------	Elektrolok
+[Image]
+Id=10003
+Name=Eloksymbol
+File=1|10003.01 Eloksymbol.Bmp
+File=2|10003.02 Eloksymbol.Bmp
+[/Image]

@@ -1,0 +1,31 @@
+//
+//	System Update
+//
+[FileInfo]
+Content=ZsUpd
+Version=01.11.0002
+Date=2013.02.29
+Name=ZIMO System Update
+Code=100
+[/FileInfo]
+//--------------------------	Modul
+[Step]
+Num=1
+Name=Zs100, LPC1788
+File=Zs100B.Bin
+[/Step]
+[Step]
+Num=2
+Name=Zs100, XC2
+File=Zs100XLS.XCFV
+[/Step]
+[Step]
+Num=3
+Name=Sprache: Deutsch
+File=Zs300Lng.De.Zsc
+[/Step]
+[Step]
+Num=4
+Name=Zs300, LPC2478
+File=Zs300.Bin
+[/Step]

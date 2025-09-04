@@ -1,0 +1,2824 @@
+//
+//	Fahrzeug Bilder
+//
+[FileInfo]
+Content=Image.Loco
+Version=02.01.0001
+Date=2011.11.25
+Name=Mike All
+[/FileInfo]
+//----------------------	Adler
+[Image]
+Id=6000
+Name=Adler
+Autor=MFS
+Engine=S
+Country=DE
+Epoche=1
+Gauge=N
+PartNum=M:26350
+Info=01|Adler
+File=1|6000.01 Adler M26351.Bmp
+File=2|6000.02 Adler M26351.Bmp
+[/Image]
+//----------------------	Serie-C
+[Image]
+Id=6001
+Name=Serie-C
+Autor=MFS
+Engine=S
+Country=DE
+Epoche=1
+Gauge=N
+PartNum=M:37113
+Info=01|Serie-C
+File=1|6001.01 Reihe-C, M26556-Ls.Bmp
+File=2|6001.02 Reihe-C, M26556-Ls.Bmp
+[/Image]
+//----------------------	Serie-K
+[Image]
+Id=6002
+Name=Serie-K
+Autor=MFS
+Engine=S
+Country=DE
+Company=K.W.St.E.
+Gauge=N
+PartNum=M:34059
+Info=01|Reihe K
+Info=02|der Königlich Württembergischen
+Info=03|Staatseisenbahnen (K.W.St.E.).
+Info=04|Die Dampfloks der Gattung K der K.W.St.E.
+Info=05|waren die einzigen für eine deutsche
+Info=06|Eisenbahngebauten sechsfach gekuppelten
+Info=07|Lokomotiven. Die von der Maschinenfabrik
+Info=08|Esslingen zwischen1917 und 1924 gebauten
+Info=09|44 Exemplare waren für die Geislinger Steige
+Info=10|und die Badische Schwarzwaldbahn vorgesehen.
+Info=11|Aufgrund guter Erfahrungen in Österreich und
+Info=12|der maximalen Achslast von nur 16 t auf diesen
+Info=13|Strecken entschied man sich für eine sechsfach
+Info=14|gekuppelte Lok. Die erste und letzte Kuppel-
+Info=15|achse waren seitlich verschiebbar (System
+Info=16|Gölsdorf), die Spurkränze der beiden mittleren
+Info=17|Achsen um 15 mm geschwächt. Die Loks erwiesen
+Info=18|sich als gelungene Konstruktion, die sehr
+Info=19|zuverlässig und leistungsstark war. Im Betrieb
+Info=20|auf gebirgigen Strecken waren sie sehr sparsam,
+Info=21|während sie in der Ebene nicht wirtschaftlich
+Info=22|arbeiteten. Die Deutsche Reichsbahn, die alle
+Info=23|Lokomotiven als Baureihe 59 übernommen hatte,
+Info=24|erhöhte die zulässigen Achslasten auf den
+Info=25|wichtigen Hauptstrecken, so dass die Leistung
+Info=26|der Gattung K schließlich auch mit fünffach
+Info=27|gekuppelten Maschinen erbracht werden konnte.
+Info=28|Ein Weiterbau der Baureihe unterblieb daher.
+File=1|6002.01 Serie-K, M37055.Bmp
+File=2|6002.02 Serie-K, M37055.Bmp
+[/Image]
+//----------------------	P8
+[Image]
+Id=6002
+Name=P 8
+Autor=MFS
+Engine=S
+Country=DE
+Gauge=N
+Info=01|P 8
+File=1|6003.01 P8 M37031.Bmp
+File=2|6003.02 P8 M37031.Bmp
+[/Image]
+//----------------------------------	Badische VI
+[Image]
+Id=6004
+Name=Badische VI
+Autor=MFS
+Engine=S
+Country=DE
+Gauge=N
+PartNum=M:39021
+Info=01|Dampflokomotive Serie IV h
+Info=02|der Großherzoglichen Badischen
+Info=03|Staatseisenbahnen,
+Info=04|Bauart 2´C1´h4v. Gebaut ab 1918.
+Info=05|Einsatz: Hochwertiger Reiseverkehr
+Info=06|Die komplizierte Schöne. Die Großherzogliche
+Info=07|Badische Staatsbahn bestellte 1915 bei Maffei
+Info=08|in München 20 Lokomotiven mit der Achsfolge
+Info=09|2'C1' (Pacific) um die Rheintalbahn effektiver
+Info=10|betreiben zu können. Die als IV h bezeichnete
+Info=11|Lokomotive sollte hauptsächlich zwischen
+Info=12|Mannheim und Basel zum Einsatz kommen und daher
+Info=13|wurde die Konstruktion kompromisslos als
+Info=14|Flachlandschnellzuglokomotive ausgelegt.
+Length=267
+File=1|6004.01 Badische VI M39021.Bmp
+File=2|6004.02 Badische VI M39021.Bmp
+[/Image]
+//--------------------------------------Glaskasten
+[Image]
+Id=6005
+Name=Glaskasten
+Autor=MFS
+Engine=S
+Country=DE
+Company=K.Bay.St.B.
+Gauge=N
+PartNum=M:36861
+Info=01|"Glaskasten", PtL 2/2
+Info=02|der Königlich Bayerischen Staatsbahn.
+Info=03|Die legendären Nebenbahnlokomotiven PtL 2/2
+Info=04|waren unter dem Namen "Glaskasten" weitaus
+Info=05|besser bekannt als unter ihrer genauen
+Info=06|bahntechnischen Bezeichnung. Diesen
+Info=07|Spitznamenverdankt sie der besonderen
+Info=08|Bauweise des Führerhauses um den Kessel
+Info=09|herum. Die Maschinen waren durch die
+Info=10|halbselbsttätige Schüttfeuerung für den
+Info=11|Ein-Mann-Betrieb geeignet. Dies
+Info=12|prädestinierte sie für den leichten
+Info=13|Nebenbahn-Dienst.
+Info=32|Mit Digital-Decoder. 2 Achsen angetrieben.
+Info=33|1 Haftreifen. Innenkessel aus Metall.
+Info=34|Zahlreiche angesetzte Handläufe und
+Info=35|Griffstangen.Filigrane Nachbildung der
+Info=36|Kesselarmaturenund der Zierlinien.
+Info=37|Spitzensignal konventionellin
+Info=37|Betrieb, digital schaltbar.
+Length=80
+File=1|6005.01 Glaskasten M36861.Bmp
+File=2|6005.02 Glaskasten M36861.Bmp
+[/Image]
+//--------------------------------------S3/6
+[Image]
+Id=6006
+Name=S3/6
+Autor=MFS
+Engine=S
+Country=DE
+Company=K.Bay.St.B.
+Gauge=N
+PartNum=M:36861
+Info=01|S 3/6
+File=1|6006.01 S3_6 M33186.Bmp
+File=2|6006.02 S3_6 M33186.Bmp
+[/Image]
+//--------------------------------------T 12
+[Image]
+Id=6007
+Name=T 12
+Autor=MFS
+Engine=S
+Country=DE
+Company=K.Bay.St.B.
+Gauge=N
+PartNum=M:36861
+Info=01|T 12
+File=1|6007.01 T12 M36741.Bmp
+File=2|6007.02 T12 M36741.Bmp
+[/Image]
+//----------------------------------	Kittel
+[Image]
+Id=6009
+Name=Kittel, DT8
+Autor=MFS
+Engine=S
+Country=DE
+Gauge=N
+PartNum=M:37253
+Info=01|Dampftriebwagen Bauart Kittel DT8 der
+Info=02|Deutschen Bundesbahn (DB). Gebaut ab
+Info=03|1915, ursprünglich für
+Info=04|die Großherzoglich Bad. Staatseisenb.
+Info=05|Der Kittel–ein langlebiger Dampftriebw.
+Info=06|Bereits Ende des 19. Jahrhunderts
+Info=07|begann die Beschaffung einer ersten
+Info=08|Serie von sieben Dampftriebwagen
+Info=09|die vornehmlich Nebenbahnstrecken
+Info=10|im südwestdeutschen Raum befuhren.
+Info=11|Eugen Kittel, Obermaschinenmeister
+Info=12|der Königlich Württembergischen
+Info=13|Staatseisenbahnen (K.W.St.E.), entwarf
+Info=14|einen leistungsfähigeren Kessel, was
+Info=15|1905 zur Bestellung weiterer 10
+Info=16|Dampftriebwagen in Württemberg führte,
+Info=17|die erste Serie wurde dementsprechend
+Info=18|umgebaut. Zu Zeiten der Deutschen
+Info=19|Reichsbahn wurden die verbliebenen
+Info=20|Dampftriebwagen unter den Nr. 9 bis 14
+Info=21|Stuttgart eingereiht. Für die Großherz.
+Info=22|Bad. Staatsb. wurde 1914/15 eine
+Info=23|weitere Serie von Dampftriebwagen
+Info=24|der Gattung 121a geliefert, die später
+Info=25|bei der DRG unter den Betriebsnummern
+Info=26|CidT 1 bis 8 eingereiht wurden. Aus
+Info=27|dieser badischen Serie kamen nach 1945
+Info=28|noch 2 Dampftriebwagen zur Deutschen
+Info=29|Bundesbahn, die in der für Triebwagen
+Info=30|üblichen Farbgebung in Purpurrot
+Info=31|lackiert wurden. 1951 bzw. 1953
+Info=32|wurden die beiden Dampftriebwagen
+Info=33|aus der Länderbahnzeit bei der
+Info=34|Deutschen Bundesbahn ausgemustert.
+File=1|6009.01 M37253 Kittel DT8, DB.Bmp
+File=2|6009.02 M37253 Kittel DT8, DB.Bmp
+[/Image]
+//----------------------------------	BR 01
+[Image]
+Id=6010
+Name=BR 98
+Autor=MFS
+Engine=S
+Country=DE
+Company=DRG
+Gauge=R
+PartNum=
+Length=0
+File=1|6010.01 Br98 DRG.Bmp
+File=2|6010.02 Br98 DRG.Bmp
+[/Image]
+//----------------------------------	BR 01
+[Image]
+Id=6020
+Name=BR 01
+Autor=MFS
+Engine=S
+Country=DE
+Company=DRG
+Gauge=R
+PartNum=M:39011
+Info=01|Zunächst wurden zu Vergleichszwecken zehn
+Info=02|Maschinen dieser Baureihe mit
+Info=03|Zweizylindertriebwerk sowie zehn Maschinen
+Info=04|der Schwester-Baureihe 02 mit Vierzylinder-
+Info=05|verbundtriebwerk gebaut und ausgiebigen
+Info=06|Mess- und Erprobungsfahrten unterzogen.
+Info=07|Die sehr kontrovers und leidenschaftlich
+Info=08|diskutierte Entscheidung fiel schließlich
+Info=09|zugunsten des in der Wartung einfacheren
+Info=10|Zweizylindertriebwerks, das allerdings
+Info=11|hinsichtlich der Brennstoffverwertung
+Info=12|und der Leistungsfähigkeit etwas hinter
+Info=13|dem Vierzylinderverbundtriebwerk zurückstand
+Info=14|Die erste Lokomotive der BR 01, die dem
+Info=15|Betriebsdienst übergeben wurde, war nicht die
+Info=16|01 001, sondern die 01 008, welche noch
+Info=17|erhalten im Eisenbahnmuseum Bochum-Dahlhausen
+Info=18|steht.
+Length=275
+File=1|6020.01 BR01 M39011.Bmp
+File=2|6020.02 BR01 M39011.Bmp
+[/Image]
+//----------------------------------	BR 03
+[Image]
+Id=6021
+Name=BR03 Stromlinie, Rot
+Autor=MFS
+Engine=S
+PartNum=M:37911
+Country=DE
+Gauge=R
+Company=DRG
+Info=01|Die Fahrzeuge der Baureihe 03 wurden
+Info=02|zwischen 1930 und 1938 als Schnellzug-
+Info=03|lokomotive für Strecken gebaut, die nur
+Info=04|für Achslasten bis 18 t geeignet waren.
+Info=05|Von dieser konstruktiv an die Baureihe 01
+Info=06|angelehnten Maschine wurden 298 Exemplare
+Info=07|von den Firmen Borsig, Krupp, Henschel, und
+Info=08|Schwartzkopff gebaut. Das geringere Gewicht
+Info=09|wurde durch leichtere Barrenrahmen, kleinere
+Info=10|Kessel und kleinere Zylinder erreicht. Ab der
+Info=11|Betriebsnummer 03 123 befanden sich die Pumpen
+Info=12|in der Fahrzeugmitte und ab der Betriebsnummer
+Info=13|03 163 hatten die Loks größere vordere
+Info=14|Laufräder.
+File=1|6021.01 Br03rot M37911.Bmp
+File=2|6021.02 Br03rot M37911.Bmp
+[/Image]
+//----------------------------------	BR 03.10, Olympia
+[Image]
+Id=6022
+Name=BR 03.01, Olympia
+Autor=MFS
+Engine=S
+PartNum=M:37911
+Country=DE
+Gauge=R
+Company=DRG
+PartNum=M:37954
+Info=01|Die Lokomotiven der Baureihe 03.10 waren
+Info=02|Einheits-Schnellzuglokomotiven der Deutschen
+Info=03|Reichsbahn die von 1939 bis 1941 gebaut wurden.
+Info=04|Die Baureihe 03.10 war eine Weiterentwicklung
+Info=05|der Baureihe 03, vergleichbar mit den
+Info=06|Lokomotiven der Baureihe 01.10, welche aus der
+Info=07|Baureihe 01 hervorgingen. Geplant war die
+Info=08|Herstellung von 140 Einheiten. Wegen des
+Info=09|Beginns des Zweiten Weltkriegs und der
+Info=10|Umstellung der Produktion auf "kriegswichtige"
+Info=11|Güter wurden jedoch nur 60 Lokomotiven
+Info=12|fertiggestellt. Diese Lokomotivbaureihe wurde
+Info=13|mit einem Einheitstender der Bauart 2'2'T34
+Info=14|gekuppelt, der im Auslieferungszustand
+Info=15|stromlinienverkleidet wurde. Die durch die
+Info=16|Firmen Borsig, Krupp und Krauss-Maffei
+Info=17|hergestellten Fahrzeuge waren stromlinienförmig
+Info=18|verkleidet mit geschlossener oder stromlinien-
+Info=19|förmig verkleidet mit geschlossener oder
+Info=20|ausgesparter Triebwerksschürze.
+File=1|6022.01 BR03 M37954.Bmp
+File=2|6022.02 BR03 M37954.Bmp
+[/Image]
+//----------------------------------	BR 03.10, Blaue Mauritzius
+[Image]
+Id=6023
+Name=BR 03.01 Blaue Mauritzius
+Autor=MFS
+Engine=S
+PartNum=M:37911
+Country=DE
+Gauge=R
+Company=DB
+PartNum=R:69281
+Info=01|In den Jahren 1949 und 1950 wurden die 26
+Info=02|bei der DB verbliebenen Lokomotiven der
+Info=03|Baureihe 03.10 bei Henschel in Kassel
+Info=04|aufgearbeitet. Bedingt durch den schlechten
+Info=05|Zustand der Verkleidungen wurden diese bei
+Info=06| allen Loks komplett entfernt. Durch den
+Info=07|noch erkennbaren Dampfdom, die abgeschnittene
+Info=08|Rauchkammertür, die flache Erhebung des Heiß-
+Info=09|dampfreglers, die Luftbehälter, die nicht
+Info=10|vorhandene Frontschürze, sowie die Form von
+Info=11|Führerhaus und Tender unterschieden sich die
+Info=12|Fahrzeuge äußerlich von denen der Baureihe 03.
+Info=13|Die Lokomotiven wurden nach ihrer Aufarbeitung
+Info=14|in Dortmund, Ludwigshafen und Offenburg
+Info=15|beheimatet. Die drei im Bw Dortmund Bbf
+Info=16|beheimateten 03 1014, 03 1022 und 03 1043
+Info=17|erhielten als Besonderheit im Juni 1950 eine
+Info=18|stahlblaue Lackierung des Führerhauses, des
+Info=19|Kessels und der Zylinderblöcke während Rauch-
+Info=20|kammer und Schornsteine schwarz lackiert
+Info=21|blieben. 1952 wurde bei den meisten Lokomotiven
+Info=22|der Speisewasservorwärmer in Kaminnähe zurück-
+Info=23|gesetzt und eine runde Rauchkammertür
+Info=24|eingebaut. Bei der Hauptuntersuchung im Jahr
+Info=25|1954 verloren 03 1014, 03 1022 und 03 1043
+Info=26|wieder ihre stahlblaue Farbgebung. Da sich auch
+Info=27|am Kessel massive Alterserscheinungen zeigten,
+Info=28|bekam die Firma Krupp den Auftrag diesen durch
+Info=29|geschweißte Kessel mit Verbrennungskammer zu
+Info=30|ersetzen. Zudem erhielten die Lokomotiven
+Info=31|Neubautender mit Abdeckung und Nachschub-
+Info=32|einrichtung. Beides wurden dann im Ausbesser-
+Info=33|ungswerk Braunschweig zwischen 1957 und 1961
+Info=34|eingebaut. Im Herbst 1958 wurden alle 26
+Info=35|Maschinen zum Bw Hagen-Eckesey umbeheimatet,
+Info=36|nachdem zuvor einige Lokomotiven auch in
+Info=37|Hamburg-Altona und Paderborn beheimatet waren.
+Info=38|Zwischen November 1965 und September 1966
+Info=39|wurden alle Lokomotiven der BR 03.10
+Info=40|z-gestellt, ausgemustert und verschrottet.
+File=1|6023.01 BR03.10 R69281.Bmp
+File=2|6023.02 BR03.10 R69281.Bmp
+[/Image]
+//----------------------------------	BR 05
+[Image]
+Id=6024
+Name=BR05, Stromlinie, Rot
+Autor=MFS
+Engine=S
+PartNum=M:37052
+Country=DE
+Gauge=R
+Company=DRG
+Info=01|Schnellzuglokomotive Baureihe 05
+Info=02|der Deutschen Reichsbahn-Gesellschaft (DRG).
+Info=03|Ausführung mit voller Stromlinien-Verkleidung
+Info=04|Die Weltrekord-Dampflok. Mit dem Schnellverkehr
+Info=05|der Dieseltriebzüge deckt die DRG nur ein
+Info=06|kleines, exklusives Marktsegment im Fernverkehr
+Info=07|ab. Das Rückgrat bilden weiterhin lokbespannte
+Info=08|Züge. Sie bieten weitaus mehr Kapazität, mehr
+Info=09|Platz, Komfort und Service, zum Beispiel mit
+Info=10|Speise- und Schlafwagen. Doch auch für die
+Info=11|Züge ist mehr Tempo gefordert. Die Lokindustrie
+Info=12|entwickelt Vorschläge für eine Dampflok, die
+Info=13|175 km/h schnell sein soll. Die DRG entscheidet
+Info=14|sich für eine Dreizylinder-Maschine der
+Info=15|Achsfolge 2'C2' mit Kohlebefeuerung. Ihre
+Info=16|Ausmaße sind gewaltig: Die Treibräder haben
+Info=17|2,30 m Durchmesser, die Kesselrohre sind 7 m
+Info=18|lang, die Leistung erreicht 2360 PSi.
+Info=19|Zwischen Hamburg und Berlin holt die 05 002
+Info=20|bei einer Versuchsfahrt am 11. Mai 1936 mit
+Info=21|200,4 km/h den bis heute gültigen
+Info=22|Geschwindigkeits-Weltrekord für Dampf-
+Info=23|lokomotiven. Dass dieser Wert nie übertroffen
+Info=24|wird, belegt die Grenzen dieser Technik. Die
+Info=25|gewaltigen schwingenden Massen von Zylindern,
+Info=26|Treib- und Kuppelstangen lassen höhere
+Info=27|Geschwindigkeiten nicht mehr zu. Um den
+Info=28|riesigen Kessel unter Dampf zu halten, leistet
+Info=29|der Heizer Schwerstarbeit. Mit ihren roten
+Info=30|Stromlinienverkleidungen wirken die beiden
+Info=31|1935 gebauten Maschinen futuristisch. Als
+Info=32|Statussymbol der DRG werden sie im Schnellzug-
+Info=33|verkehr eingesetzt und tragen zeitweise die
+Info=34|olympischen Ringe.
+File=1|6024.01 Br05rot M37052.Bmp
+File=2|6024.02 Br05rot M37052.Bmp
+[/Image]
+//----------------------------------	BR 05
+[Image]
+Id=6025
+Name=BR05, Kab Fwd.
+Autor=MFS
+Engine=S
+PartNum=L:131541
+Country=DE
+Gauge=R
+Company=DRG
+Info=01|Schnellzuglokomotive Baureihe 05
+Info=02|der Deutschen Reichsbahn-Gesellschaft (DRG).
+Info=03|Führerstand vorne.
+File=1|6025.01 Br05 KabFwd LI131541.Bmp
+File=2|6025.02 Br05 KabFwd LI131541.Bmp
+[/Image]
+//----------------------------------	BR06
+[Image]
+Id=6026
+Name=BR 06
+Autor=MFS
+Engine=S
+PartNum=B:40208
+Country=DE
+Gauge=R
+Company=DRG
+Info=01|Für Stromlinienlokomotiven der Deutschen
+Info=02|Reichsbahn war ab Ende 1940 ein
+Info=03|anthrazitgrauer Anstrich vorgeschrieben.
+Info=04|Dies betraf zwar hauptsächlich die Neu-
+Info=05|lieferungen der Baureihen 01.10 und 03.10,
+Info=06|aber auch vorhandene Lokomotiven mussten laut
+Info=07|dieser Vorschrift bei Neulackierungen den
+Info=07|grauen Anstrich erhalten.
+File=1|6026.01 BR06 DRG Foto B40208.Bmp
+File=2|6026.02 BR06 DRG Foto B40208.Bmp
+[/Image]
+//----------------------------------	BR 10 rot
+[Image]
+Id=6027
+Name=BR10, Rot
+Autor=MFS
+Engine=S
+PartNum=M:37082
+Country=DE
+Gauge=R
+Company=DB
+Info=01|Design-Ausführung Krauss-Maffei für die
+Info=02|Baureihe 10 der Deutschen Bundesbahn (DB).
+Info=03|Das neue Paradepferd der Deutschen Bundesbahn
+Info=04|sollte nicht nur durch die Technik, sondern
+Info=05|auch durch ein adäquates Erscheinungsbild
+Info=06|glänzen. Die farbliche Gestaltung der
+Info=07|prestigereichen Baureihe 10 weitete sich daher
+Info=08|zu einem vielbeachteten Punkt aus. Zur
+Info=09|Entscheidung in der Sitzung des Fabrik-
+Info=10|ausschusses am 4. August 1955 reichten die
+Info=11|beteiligten Lokomotivfabriken ihre Entwürfe
+Info=12|und Farbstudien ein. Neben der Farbauswahl
+Info=13|ging es dabei besonders um die Ausführung
+Info=14|der Zierlinien und der Windleitbleche.
+Info=15|Die Studie TLO 5801 von Krauss-Maffei zeigt
+Info=16|eine sehr dynamisch und innovativ wirkende
+Info=17|Lokomotive in roter Farbgebung. Die extrem
+Info=18|großen tropfenförmigen Windleitbleche mit
+Info=19|schräger Vorderlinie betonen das Vorwärts-
+Info=20|streben der Maschine. In der folgenden Sitzung
+Info=21|am 14. Dezember 1955 konnte sich der Ausschuss
+Info=22|allerdings doch nicht für diesen Entwurf
+Info=23|entscheiden.
+File=1|6027.01 BR10rot M37082.Bmp
+File=2|6027.02 BR10rot M37082.Bmp
+[/Image]
+//----------------------------------	BR 10 blau
+[Image]
+Id=6028
+Name=BR10, Designstudie blau
+Autor=MFS
+Engine=S
+PartNum=M:37082
+Country=DE
+Gauge=R
+Company=DB
+Info=01|Design-Ausführung Krauss-Maffei für die
+Info=02|Baureihe 10 der Deutschen Bundesbahn (DB).
+File=1|6028.01 BR10 Design Blau M37084.Bmp
+File=2|6028.02 BR10 Design Blau M37084.Bmp
+[/Image]
+//----------------------------------	BR 17
+[Image]
+Id=6029
+Name=BR17
+Autor=MFS
+Engine=S
+PartNum=M:37192
+Country=DE
+Gauge=R
+Company=DRG
+Info=01|Baureihe 17
+File=1|6029.01 BR17, DRG M37192.Bmp
+File=2|6029.02 BR17, DRG M37192.Bmp
+[/Image]
+//----------------------------------	BR 18
+[Image]
+Id=6030
+Name=BR18
+Autor=MFS
+Engine=S
+PartNum=M:37116
+Country=DE
+Company=DRG
+Info=01|Baureihe 18
+File=1|6030.01 BR18.1 M37116.Bmp
+File=2|6030.02 BR18.1 M37116.Bmp
+[/Image]
+//----------------------------------	BR 19
+[Image]
+Id=6035
+Name=BR19
+Autor=MFS
+Engine=S
+PartNum=B:40133
+Country=DE
+Gauge=R
+Company=DRG
+Info=01|Baureihe 19
+File=1|6035.01 BR 19 B40133.Bmp
+File=2|6035.02 BR 19 B40133.Bmp
+[/Image]
+//----------------------------------	BR 24
+[Image]
+Id=6038
+Name=BR24, Drg
+Autor=MFS
+Engine=S
+PartNum=M:36241
+Country=DE
+Gauge=R
+Company=DRG
+Info=01|Baureihe 24
+File=1|6038.01 BR 24 M36241.Bmp
+File=2|6038.02 BR 24 M36241.Bmp
+[/Image]
+//----------------------------------	BR 34
+[Image]
+Id=6040
+Name=BR34, Drg
+Autor=MFS
+Engine=S
+PartNum=M:34972
+Country=DE
+Gauge=R
+Company=DRG
+Info=01|Baureihe 34 der ehemaligen
+Info=02|Deutschen Reichsbahn (DRG).
+Info=03|Früher bayerischen Reihe B VI.
+File=1|6040.01 BR34 DRG M34972.Bmp
+File=2|6040.02 BR34 DRG M34972.Bmp
+[/Image]
+//----------------------------------	BR 42.90
+[Image]
+Id=6041
+Name=BR42.90
+Autor=MFS
+Engine=S
+PartNum=M:39161
+Country=DE
+Gauge=R
+Company=DRG
+Info=01|Baureihe 42.90
+File=1|6041.01 BR42.90 M39161.Bmp
+File=2|6041.02 BR42.90 M39161.Bmp
+[/Image]
+//----------------------------------	BR 44
+[Image]
+Id=6042
+Name=BR 44, Witte
+Autor=MFS
+Engine=S
+PartNum=M:37889
+Country=DE
+Gauge=R
+Company=DB
+File=1|6042.01 BR 44 M37889.Bmp
+File=2|6042.02 BR 44 M37889.Bmp
+[/Image]
+//----------------------------------	BR 44
+[Image]
+Id=6043
+Name=BR 44
+Autor=MFS
+Engine=S
+PartNum=M:37889
+Country=DE
+Gauge=R
+Company=DB
+File=1|6043.01 BR44 M34884.Bmp
+File=2|6043.02 BR44 M34884.Bmp
+[/Image]
+//----------------------------------	BR 44, Öl
+[Image]
+Id=6044
+Name=BR 44, Öl
+Autor=MFS
+Engine=S
+PartNum=M:
+Country=DE
+Gauge=R
+Company=DB
+File=1|6044.01 BR 44 Öl M37883.Bmp
+File=2|6044.02 BR 44 Öl M37883.Bmp
+[/Image]
+//----------------------------------	BR 45
+[Image]
+Id=6045
+Name=BR 45
+Autor=MFS
+Engine=S
+PartNum=M:37889
+Country=DE
+Gauge=R
+Company=DB
+File=1|6045.01 BR 45 M37452.Bmp
+File=2|6045.02 BR 45 M37452.Bmp
+[/Image]
+//----------------------------------	BR 50 Kab.
+[Image]
+Id=6046
+Name=BR 50, Kab. Tender
+Autor=MFS
+Engine=S
+PartNum=M:33840
+Country=DE
+Company=DB
+File=1|6046.01 BR050Kab M33840.Bmp
+File=2|6046.02 BR050Kab M33840.Bmp
+[/Image]
+//----------------------------------	BR 53
+[Image]
+Id=6048
+Name=BR 53, Kond. Tend.
+Autor=MFS
+Engine=S
+PartNum=M:37022
+Country=DE
+Gauge=R
+Company=DRG
+Info=01|Schwere Güterzuglokomotive nach
+Info=02|einem Entwurf von Borsig 1943.
+Info=03|Vorgesehen als Baureihe 53.0
+Info=04|der Deutschen Reichsbahn (DRG).
+Info=05|Langstreckenausführung mir großem
+Info=06|Kondenstender. Fotografieranstrich.
+Info=31|Mit Digital-Decoder, geregeltem Hochleistungs-
+Info=32|antrieb, Lüfterantrieb im Tender und Geräusch-
+Info=33|generator mit vielen Funktionen.
+Info=34|4 Achsen angetrieben. 4 Haftreifen.
+Info=35|2 Rauchsätze 7226 nachrüstbar.
+Info=36|Spitzensignal, Rauchsatzkontakt und
+Info=37|Lüfterräder konventionell in Betrieb.
+Info=38|Diese Funktionen, geschwindigkeitsabhängiges
+Info=39|Dampflok-Fahrgeräusch sowie Anfahr- und
+Info=40|Bremsverzögerung mit Control Unit 6021
+Info=41|digital schaltbar. Weitere Betriebsgeräusche
+Info=42|mit Mobile Station 60652 und mit
+Info=43|Central Station 60212 digital schaltbar.
+Info=44|Lok und Tender mit NEM-Kupplungsaufnahme.
+Info=45|Abstand zwischen Lok und Tender verstellbar.
+Length=355
+File=1|6048.01 BR53 M37022.Bmp
+File=2|6048.02 BR53 M37022.Bmp
+[/Image]
+//----------------------------------	BR 57
+[Image]
+Id=6049
+Name=BR57
+Autor=MFS
+Engine=S
+PartNum=R:62231
+Country=DE
+Gauge=R
+Company=DRG
+File=1|6049.01 BR 57 R62231.Bmp
+File=2|6049.02 BR 57 R62231.Bmp
+[/Image]
+//----------------------------------	BR 61
+[Image]
+Id=6050
+Name=BR61, Henschel
+Autor=MFS
+Engine=S
+PartNum=M:26610
+Country=DE
+Company=DRG
+File=1|6050.01 BR 61 M26610.Bmp
+File=2|6050.02 BR 61 M26610.Bmp
+[/Image]
+//----------------------------------	BR 64
+[Image]
+Id=6051
+Name=BR 64
+Autor=MFS
+Engine=S
+PartNum=M:39640
+Country=DE
+Gauge=R
+Company=DB
+File=1|6051.01 BR64 M39640.Bmp
+File=2|6051.02 BR64 M39640.Bmp
+[/Image]
+//----------------------------------	BR 65.10
+[Image]
+Id=6052
+Name=BR 65.10
+Autor=MFS
+Engine=S
+PartNum=B:40080
+Country=DE
+Gauge=R
+Company=DRG
+File=1|6052.01 BR65.10 B40080.Bmp
+File=2|6052.02 BR65.10 B40080.Bmp
+[/Image]
+//----------------------------------	BR 78
+[Image]
+Id=6053
+Name=BR78, grün
+Autor=MFS
+Engine=S
+PartNum=M:33071
+Country=DE
+Gauge=R
+Company=DRG
+File=1|6053.01 BR78gn M33071.Bmp
+File=2|6053.02 BR78gn M33071.Bmp
+[/Image]
+//----------------------------------	BR 86
+[Image]
+Id=6054
+Name=BR 86
+Autor=MFS
+Engine=S
+PartNum=M:37096
+Country=DE
+Gauge=R
+Company=DB
+Info=01|Schwere Tenderlokomotive Baureihe 85 der DB
+Info=02|Epoche III. Ausführung mit Witte-Windleitbl.
+Info=03|und der Kennzeichnung mit dem klassisch
+Info=04|umrahmten DB-Logo zur letzten Einsatzzeit
+Info=05|der BR 85.
+Info=06|Steilstrecken-Spezialistin - Ursprünglich
+Info=07|wurden die 10 in Dienst gestellten schweren
+Info=08|Dreizylinder-Tenderlokomotiven der BR 85
+Info=09|für die zuvor mit aufwändiger und
+Info=10|zeitraubender Zahnradtechnik betriebene
+Info=11|Höllentalbahn im Schwarzwald gebaut. Die
+Info=12|bulligen 85-er waren in der Lage, die
+Info=13|schwierige Strecke ausschließlich im
+Info=14|wirtschaftlicheren Reibungsbetrieb zu
+Info=15|bewältigen. Dort bewährten sie sich
+Info=16|vorzüglich bis zur Umstellung auf
+Info=17|Elektrotraktion. Anschließend übernahmen
+Info=18|einige der athletischen Maschinen bis zu
+Info=19|ihrem Betriebsende noch Dienste auf
+Info=20|anderen deutschen Steilrampen wie etwa
+Info=21|Erkrath-Hochdahl
+File=1|6054.01 BR86 M37096.Bmp
+File=2|6054.02 BR86 M37096.Bmp
+[/Image]
+//----------------------------------	BR 96
+[Image]
+Id=6055
+Name=BR 96
+Autor=MFS
+Engine=S
+PartNum=M:37962
+Country=DE
+Gauge=R
+Company=DRG
+File=1|6055.01 BR96 Drg M37962.Bmp
+File=2|6055.01 BR96 Drg M37962.Bmp
+[/Image]
+//----------------------------------	BR 96, Foto
+//[Image]
+//Id=6056.1
+//Name=BR 96, Foto
+//Autor=MFS
+//PartNum=M:37961
+//Country=DE
+//Engine=S
+//Company=DRG
+//File=6056.01 BR96, M37961.Bmp
+//[/Image]
+//[Image]
+//Id=6056.2
+//Name=BR 96, Foto
+//File=6056.02 BR96, M37961.Bmp
+//[/Image]
+//----------------------------------	BR 01, Öl
+[Image]
+Id=6057
+Name=BR 01.01 Öl
+Autor=MFS
+PartNum=M:39103
+Country=DE
+Engine=S
+Company=DRG
+File=1|6057.01 BR 01.10 Öl, M39103.Bmp
+File=2|6057.02 BR 01.10 Öl, M39103.Bmp
+[/Image]
+//----------------------------------	BR 18.201, grün
+[Image]
+Id=6059
+Name=BR 18.201, gr
+Autor=MFS
+PartNum=R:63195
+Country=DE
+Engine=S
+Company=DRG
+Info=01|Baureihe 18.201
+Info=02|Die Motive für den Umbau waren zum einen,
+Info=03|dass die bereits seit Jahren abgestellte
+Info=04|61 002 als Einzelstück kaum im Plandienst zu
+Info=05|gebrauchen war, zum anderen, dass die VES-M
+Info=06|Halle dringend Schnellfahrlokomotiven für
+Info=07|eine Geschwindigkeit von mindestens 160 km/h
+Info=08|benötigte, um Probefahrten mit Reisezugwagen
+Info=09|der Waggonbauindustrie durchzuführen. Für den
+Info=10|Umbau wurden der Neubaukessel 39 E der BR 22
+Info=11|der misslungenen Hochdrucklokomotive H 45 024
+Info=12|(Außenzylinder, als Bisselgestell ausgeführter
+Info=13|Schleppradsatz und hinteres Rahmen-teil) sowie
+Info=14|der Tender der 44 468 verwendet. Der Innenzyl.
+Info=15|der Dreizylinderlokomotive wurde nicht von der
+Info=16|ebenfalls dreizylindrigen 61 002 übernommen,
+Info=17|sondern neu konstruiert. Weitere technische
+Info=18|Verbesserungen waren eine Riggenbach-Gegendruck
+Info=19|bremse und ein Giesl-Flachejektor. Die Lok
+Info=20|wurde im Frontbereich und über den Kesselauf-
+Info=21|bauten strömungsgünstig verkleidet. Ihre Nr.
+Info=22|erhielt die neue Lokomotive in 2. Besetzung zur
+Info=23|Erinnerung an die erste deutsche Lok mit der
+Info=24|Achsfolge 2'C1' („Pacific“), die Gattung IV f
+Info=25|Großherzoglichen Badischen Staatsbahn (BR 18.2)
+Info=26|Der Umbau wurde wesentlich von Max Baumberg,
+Info=27|dem Leiter der VES-M in Halle, beeinflusst.
+Info=28|Nach dessen Vorgaben wurde z.B. die Verkleidung
+Info=29|an die SNCF 232 U angelehnt. Um die erwarteten
+Info=30|Geschwindigkeiten erreichen zu können, wurde
+Info=31|18 201 mit 2300 mm durchmessenden Treibrädern
+Info=32|ausgestattet, die Radreifen aus hochwertigem
+Info=33|Spezialstahl besaßen. Schon hier wurde ein
+Info=34|Rekord aufgestellt, da dies die größten Treib-
+Info=35|räder waren, die weltweit jemals an einer
+Info=36|Maschine dieser Achsfolge Verwendung fanden.
+Info=37|Am 31.05.1961 verließ die 18 201 als Rekolok
+Info=38|des Raw Meiningen erstmals den dortigen Anheiz-
+Info=39|schuppen. Zum damaligen Zeitpunkt besaß die Lok
+Info=40|zwar schon einen mittelgrünen Anstrich für die
+Info=41|Aufbauten, jedoch noch keine ws Zierstreifen.
+Info=42|Diese wurden erst später angebracht. Ihr
+Info=43|künftiger Standort war das Bw Halle-P. 1964
+Info=44|wurde die Maschine erstmals auf der Strecke
+Info=45|Frankfurt und Fangschl. erprobt, wobei 160 km/h
+Info=46|gemessen wurden. Im November erreichte die
+Info=47|Maschine auf dem Eisenbahnversuchsring Velim in
+Info=48|der Tschechoslowakei ein Geschwindigkeiten von
+Info=49|176 km/h. Am 29.06.1967 erhielt 18 201 in
+Info=50|Meiningen eine Ölhauptfeuerung und wurde danach
+Info=51|beim Bw Halle-G stationiert. Als EDV-gerechte
+Info=52|Nummer bekam die Lok 02 0201-0. Am 11.10 1972
+Info=53|wurden bei einer Testfahrt mit Gleismesswagen
+Info=55|zwischen Gräfenhainichen und Pratau wurden
+Info=56|182,5 km/h erreicht. Für das Abbremsen der
+Info=57|Maschine fand ein spezieller Regelkatalog
+Info=58|Beachtung. Damit war die Lok zur schnellsten
+Info=59|betriebsbereiten Dampflokomotive der Welt
+Info=60|geworden. Wenn sie nicht im Versuchsbetrieb
+Info=61|benötigt wurde, war die 18 201 bis weit in die
+Info=62|1970er Jahre hinein auch im Plandienst vor
+Info=63|Schnellzügen im Einsatz.
+File=1|6059.01 BR 18201, R63195.Bmp
+File=2|6059.01 BR 18201, R63195.Bmp
+[/Image]
+//----------------------------------	BR 18.201, rot
+[Image]
+Id=6060
+Name=BR 18.201, rt
+Autor=MFS
+PartNum=R:63195
+Country=DE
+Engine=S
+Company=DB AG
+Info=01|Baureihe 18.201, rot
+Info=02|Seit 1980 wurde die Lokomotive hauptsächlich
+Info=03|vor Traditions- und Sonderzügen eingesetzt,
+Info=04|oft mit einem zweiten Tender, um längere
+Info=05|Strecken ohne das Nachfüllen von Wasser
+Info=06|zurücklegen zu können. Mit der Bahnreform
+Info=07|am 1. Januar 1994 ging das Eigentum der
+Info=08|Deutschen Reichsbahn in den Besitz der
+Info=09|neugegründeten Deutschen Bahn AG über. Bereits
+Info=10|1995 mußte das Unternehmen die beiden Loks
+Info=11|18 201 und 03 1010 nach schweren Entgleis-
+Info=12|ungsschäden in das Dampflokwerk Meiningen
+Info=13|schicken. Dabei wurde die Reparatur der großen
+Info=14|Kuppelräder von 18.201 zu einem komplizierten
+Info=15|Unterfangen, da es keine Radsatzdrehmaschine
+Info=16|für 2300 mm-Räder mehr gab.[7] Anschließend
+Info=17|blieb die weiterhin in Halle (Saale)
+Info=18|stationierte Lokomotive bis 1997 betriebsfähig
+Info=19|und wurde dann stillgelegt.
+File=1|6060.01 BR 18201.Bmp
+File=2|6060.02 BR 18201.Bmp
+[/Image]
+//----------------------------------	Dampfspeicher
+[Image]
+Id=6090
+Name=Dampfspeicher, grün
+Autor=MFS
+Country=DE
+Engine=S
+Gauge=N
+PartNum=M:37251
+Info=01|Dampfspeicherlokomotive Nr. 3
+Info=02|im Großkraftwerk Mannheim (GKM).
+Info=03|Dampfspeicherlokomotiven, auch als
+Info=04|"feuerlose Lokomotiven" bezeichnet,
+Info=05|wurden bevorzugt bei Werks- und
+Info=06|Industriebahnen eingesetzt, bei
+Info=07|denen der Dampf zum Nachfüllen der
+Info=08|Lok praktisch als Nebenprodukt anfällt.
+Info=09|Der Energievorrat der Lok besteht aus
+Info=10|einer über den Siedepunkt von 100° Celsius
+Info=11|hinaus erhitzten Wassermenge. Bei den
+Info=12|Henschel D-Kupplern betrug der Wasserinhalt
+Info=13|20 m3 und der Dampfdruck 20 Bar. Diese
+Info=14|Maschinen waren günstig in der Anschaffung,
+Info=15|sparsam im Verbrauch und sehr robust im
+Info=16|täglichen Rangiereinsatz. Daher wird
+Info=17|beispielsweise im Grosskraftwerk Mannheim
+Info=18|bis heute diese Traktionsart erfolgreich
+Info=19|eingesetzt.
+File=1|6090.01 Dampfspeicher M37251.Bmp
+File=2|6090.02 Dampfspeicher M37251.Bmp
+[/Image]
+//*************************************************************************
+//					Austria
+//----------------------------------	Rh 93
+[Image]
+Id=6200
+Name=Rh 93
+Autor=MFS
+Country=AT
+Engine=S
+Company=ÖBB
+PartNum=R:68243
+File=1|6200.01 Rh 93 R68243.Bmp
+File=2|6200.02 Rh 93 R68243.Bmp
+[/Image]
+//----------------------------------	Rh 3071
+[Image]
+Id=6201
+Name=Rh 3071
+Autor=MFS
+Country=AT
+Engine=S
+Company=ÖBB
+PartNum=R:69305
+File=1|6201.01 Rh 3071 R69305.Bmp
+File=2|6201.02 Rh 3071 R69305.Bmp
+[/Image]
+//----------------------------------	Rh 50
+[Image]
+Id=6210
+Name=Rh 50
+Autor=MFS
+Country=AT
+Engine=S
+Company=ÖBB
+PartNum=M:37832
+File=1|6210.01 Rh50 M37832.Bmp
+File=2|6210.02 Rh50 M37832.Bmp
+[/Image]
+//----------------------------------	Rh 52
+[Image]
+Id=6211
+Name=Rh 52
+Autor=MFS
+Country=AT
+Engine=S
+Company=ÖBB
+PartNum=R:68281
+File=1|6211.01 Rh 52 R68281.Bmp
+File=2|6211.02 Rh 52 R68281.Bmp
+[/Image]
+//*************************************************************************
+//--------------------------------------US: Big Boy
+[Image]
+Id=6500.1
+Name=US Big Boy
+Autor=MFS
+Country=US
+Engine=S
+Gauge=N
+PartNum=M:37993
+Info=01|Class 4000 – Big Boy, USA.
+Info=02|Speziell für den Einsatz auf den Steilstrecken
+Info=03|der Rocky Mountains benötigten die Union
+Info=04|Pacific Railroad (UP) ab den 1940er-Jahren eine
+Info=05|äußerst leistungsstarke Güterzug-Lokomotive, um
+Info=06|den kosten- und personalintensiven Betrieb von
+Info=07|Vorspann- und Schiebelokomotiven auf ein
+Info=08|Mindestmaß zu reduzieren oder sogar vermeiden
+Info=09|zu können. Die neuen Lokomotiven sollten auch
+Info=10|eine relativ hohe Geschwindigkeit besitzen, um
+Info=11|weite Strecken ohne Lokwechsel zurücklegen zu
+Info=12|können. Otto Jabelmann, ein erfahrener
+Info=13|Konstrukteur der American Locomotive Company
+Info=14|(ALCO), entwarf eine gigantische Gelenk-Dampflok,
+Info=15|die als „Big Boy“ in die Annalen der Eisenbahn-
+Info=16|geschichte einging und dem Spitznamen mehr als
+Info=17|gerecht wurde. 25 Exemplare dieser 40.500 mm
+Info=18|langen, 350,2 t schweren, 4560 KW starken und
+Info=19|112 km/h schnellen 4-Zylinderlokomotiven
+Info=20|dampften zwischen 1941 und 1957 durch die
+Info=21|Weiten der USA. Die Big Boys hatten die
+Info=22|Achsformel (2'D)D2' h4 und der ebenso gewaltig
+Info=23|anmutende Tender führte 24,5 t Kohle und 94,6m³
+Info=24|Wasser mit. Auf den berüchtigten Steigungen am
+Info=25|Wastach oder Sherman Hill (1,14% bzw. 1,55%
+Info=26|maximale Gefälleneigung) zeigte der Big Boy
+Info=27|seine Stärken und die Lok erfüllte alle in sie
+Info=28|gesetzten Erwartungen. 6000 t Güterzüge waren
+Info=29|im Betriebsalltag keine Seltenheit und ein
+Info=30|Versuch in der Ebene zeigte, dass der „Big Boy“
+Info=31|im Stande war einen 25.000 t Zug allein zu
+Info=32|bewegen. Selbst am Sherman Hill konnte die
+Info=33|riesige Lok noch 3600 t allein über den
+Info=34|schwierigen Streckenabschnitt hieven. Bei
+Info=35|Volllast war der Kohleverbrauch naturgemäß
+Info=36|ebenso gigantisch, daher beschickte ein Stoker
+Info=37|automatisch die Kohle vom Tender zur 14m²
+Info=38|großen Rostfläche der Feuerbüchse. Kein Heizer
+Info=39|wäre in der Lage gewesen dies mit reiner Muskel-
+Info=40|kraft zu bewältigen. Mitte der 1950er Jahre
+Info=41|verdrängten allmählich starke Dieselloks die
+Info=42|schon zu „Lebzeiten“ legendären Dampfloks
+Info=43|der Class 4000, somit verwundert es nicht, dass
+Info=44|insgesamt 8 „Big Boys“, leider nicht
+Info=45|betriebsfähig, museal erhalten sind und an die
+Info=46|große Vergangenheit der Dampftraktion in den
+Info=47|USA erinnern.
+File=1|6500.01 BigBoy M37993.Bmp
+File=2|6500.02 BigBoy M37993.Bmp
+[/Image]
+//*************************************************************************
+//----------------------------------	Schienenomnibus
+[Image]
+Id=7000
+Name=Schienenomnibus
+Autor=MFS
+Country=DE
+Engine=D
+Gauge=N
+PartNum=M:34232
+Info=01|Baureihe VT 89.9
+Info=02|der Deutschen Bundesbahn (DB).
+Info=01|Mit DELTA-Elektronik in Sonderausführung.
+Info=02|Miniaturmotor. 2 Achsen angetrieben
+Info=03|1 Haftreifen.
+Length=116
+File=1|7000.01 Schienenomnibus M34232.Bmp
+File=2|7000.02 Schienenomnibus M34232.Bmp
+[/Image]
+//----------------------------------	KöF II
+[Image]
+Id=7001
+Name=KöF II, rot
+Autor=MFS
+Country=DE
+Engine=D
+Gauge=N
+File=1|7001.01 KöF II M36826.Bmp
+File=2|7001.02 KöF II M36826.Bmp
+[/Image]
+//----------------------------------	KöF II
+[Image]
+Id=7002
+Name=KöF II, gr
+Autor=MFS
+Country=DE
+Engine=D
+Gauge=N
+File=1|7002.01 KöF II M36805.Bmp
+File=2|7002.02 KöF II M36805.Bmp
+[/Image]
+//----------------------------------	DHG 500
+[Image]
+Id=7003
+Name=DHG 500, Blau
+Autor=MFS
+Country=DE
+Engine=D
+Gauge=N
+PartNum=M:03078
+File=1|7003.01 DHG500 M03078.Bmp
+File=2|7003.02 DHG500 M03078.Bmp
+[/Image]
+//----------------------------------	BR 236
+[Image]
+Id=7004
+Name=BR 236
+Autor=MFS
+Country=DE
+Engine=D
+Gauge=N
+PartNum=R:62800
+File=1|7004.01 BR 236 R62800.Bmp
+File=2|7004.02 BR 236 R62800.Bmp
+[/Image]
+//----------------------------------	BR 261
+[Image]
+Id=7008.1
+Name=BR 261
+Autor=MFS
+Country=DE
+Engine=D
+Gauge=N
+PartNum=M:37654
+File=1|7008.01 BR261 M37654.Bmp
+File=2|7008.02 BR261 M37654.Bmp
+[/Image]
+//----------------------------------	BR 290
+[Image]
+Id=7010
+Name=BR 290
+Autor=MFS
+Country=DE
+Engine=D
+Gauge=N
+PartNum=M:37900
+File=1|7010.01 BR290 M37900.Bmp
+File=2|7010.02 BR290 M37900.Bmp
+[/Image]
+//----------------------------------	BR 294
+[Image]
+Id=7011
+Name=BR 294
+Autor=MFS
+Country=DE
+Engine=D
+Gauge=N
+PartNum=M:37904
+File=1|7011.01 BR294 M37904.Bmp
+File=2|7011.02 BR294 M37904.Bmp
+[/Image]
+//----------------------------------	V 200
+[Image]
+Id=7022
+Name=V 200
+Autor=MFS
+Engine=D
+Country=DE
+PartNum=M:39820
+File=1|7022.01 V200 39821.Bmp
+File=2|7022.02 V200 39821.Bmp
+[/Image]
+//----------------------------------	V 270
+[Image]
+Id=7023
+Name=V 270
+Autor=MFS
+Engine=D
+Country=DE
+PartNum=M:39820
+File=1|7023.01 V270 M39820.Bmp
+File=2|7023.02 V270 M39820.Bmp
+[/Image]
+//----------------------------------	BR 218
+[Image]
+Id=7024
+Name=BR 218
+Autor=MFS
+Engine=D
+Country=DE
+PartNum=M:39820
+File=1|7024.01 BR218 M33748.Bmp
+File=2|7024.02 BR218 M33748.Bmp
+[/Image]
+//----------------------------------	G1204 Tegernsee
+[Image]
+Id=7050
+Name=G1204 Tegernsee
+Autor=MFS
+Engine=D
+Country=DE
+PartNum=M:33645
+File=1|7050.01 G1204 Tegernsee M33645.Bmp
+File=2|7050.02 G1204 Tegernsee M33645.Bmp
+[/Image]
+//----------------------------------	BR 234 Ludmilla
+[Image]
+Id=7051
+Name=BR 234 Ludmilla
+Autor=MFS
+Engine=D
+Country=DE
+PartNum=M:36423
+File=1|7051.01 BR234 Ludmilla M36423.Bmp
+File=2|7051.02 BR234 Ludmilla M36423.Bmp
+[/Image]
+//----------------------------------	ML 2200
+[Image]
+Id=7052
+Name=ML 2200
+Autor=MFS
+Engine=D
+Country=DE
+PartNum=M:36423
+File=1|7052.01 ML 2200 M39302.Bmp
+File=2|7052.02 ML 2200 M39302.Bmp
+[/Image]
+//----------------------------------	VT27/VS27
+[Image]
+Id=7100
+Name=VT27/VS27
+Autor=MFS
+Engine=D
+Country=DE
+PartNum=M:39982
+File=1|7100.01 VT27VS27 M39982.Bmp
+File=2|7100.02 VT27VS27 M39982.Bmp
+[/Image]
+//----------------------------------	VT98
+[Image]
+Id=7101
+Name=VT98
+Autor=MFS
+Engine=D
+Country=DE
+PartNum=M:39981
+File=1|7101.01 VT98 M39981.Bmp
+File=2|7101.02 VT98 M39981.Bmp
+[/Image]
+//----------------------------------	SVT 04
+[Image]
+Id=7102
+Name=SVT 04
+Autor=MFS
+Country=DE
+File=1|7102.01 SVT 04 M37774.Bmp
+File=2|7102.02 SVT 04 M37774.Bmp
+[/Image]
+//----------------------------------	SVT 08
+[Image]
+Id=7102
+Name=SVT 08.5
+Autor=MFS
+Engine=D
+Country=DE
+File=1|7103.01 VT 08.5 M39081.Bmp
+File=2|7103.02 VT 08.5 M39081.Bmp
+[/Image]
+//----------------------------------	VT 11.5
+[Image]
+Id=7104
+Name=VT 11.5
+Autor=MFS
+Engine=D
+Country=DE
+File=1|7104.01 VT11.5 M37605.Bmp
+File=2|7104.02 VT11.5 M37605.Bmp
+[/Image]
+//----------------------------------	BR 601
+[Image]
+Id=7105
+Name=BR 601
+Autor=MFS
+Engine=D
+Country=DE
+File=1|7105.01 BR601 M88734.Bmp
+File=2|7105.02 BR601 M88734.Bmp
+[/Image]
+//----------------------------------	BR 628
+[Image]
+Id=7110
+Name=BR 628
+Autor=MFS
+Engine=D
+Country=DE
+Info=01|Baureihe 628.2 mit Steuerwagen 928.2
+Info=02|der Deutschen Bahn AG (DB AG).
+Info=03|Mit DELTA-Elektronik. 2 Achsen angetrieben.
+Info=04|4 Haftreifen. Beleuchtete Zieltafeln an den
+Info=05|Stirnseiten. Kurzgekuppelte Spezialverbindung
+Info=06|mit Kulissenführung zwischen Trieb- und
+Info=07|Steuerwagen. Nachbildung der Originalkupplungen
+Info=08|und Bremsschläuche.
+Length=525
+File=1|7110.01 BR 628.2 M33762.Bmp
+File=2|7110.02 BR 628.2 M33762.Bmp
+[/Image]
+//*************************************************************************
+//					Austria
+//----------------------------------	Blauer Blitz
+[Image]
+Id=7200
+Name=Blauer Blitz
+Autor=MFS
+Engine=D
+Country=AT
+File=1|7200.01 Blauer Blitz.Bmp
+File=2|7200.02 Blauer Blitz.Bmp
+[/Image]
+//----------------------------------	ÖBB 2043g
+[Image]
+Id=7211
+Name=ÖBB 2043g
+Autor=MFS
+Engine=D
+Country=AT
+File=1|7211.01 Rh 2043 R62887.Bmp
+File=2|7211.02 Rh 2043 R62887.Bmp
+[/Image]
+//----------------------------------	ÖBB 2043r
+[Image]
+Id=7212
+Name=ÖBB 2043r
+Autor=MFS
+Engine=D
+Country=AT
+File=1|7212.01 Rh 2043 R68886.Bmp
+File=2|7212.02 Rh 2043 R68886.Bmp
+[/Image]
+//----------------------------------	ÖBB2050g
+[Image]
+Id=7213
+Name=ÖBB 2050g
+Autor=MFS
+Engine=D
+Country=AT
+File=1|7213.01 Rh 2050.Bmp
+File=2|7213.02 Rh 2050.Bmp
+[/Image]
+//----------------------------------	Rh 2070, Hector
+[Image]
+Id=7250
+Name=Rh 2070, Hector
+Autor=MFS
+Engine=D
+Country=AT
+File=1|7250.01 2070 Hector M37659.Bmp
+File=2|7250.02 2070 Hector M37659.Bmp
+[/Image]
+//----------------------------------	Rh 2016, Herkules
+[Image]
+Id=7251
+Name=Rh 2016, Herkules
+Autor=MFS
+Engine=D
+Country=AT
+File=1|7251.01 Rh 2016 Herkules R68828.Bmp
+File=2|7251.02 Rh 2016 Herkules R68828.Bmp
+[/Image]
+//*************************************************************************
+//					Andere
+//----------------------------------	Xo2
+[Image]
+Id=7300
+Name=X02, Blau
+Autor=MFS
+Country=SE
+Engine=D
+Company=SJ
+PartNum=M.34262
+File=1|7300.01 Xo2 M34262.Bmp
+File=2|7300.02 Xo2 M34262.Bmp
+[/Image]
+//----------------------------------	KöF II, DSB
+[Image]
+Id=7301
+Name=KöF II, DSB
+Autor=MFS
+Engine=D
+Country=SE
+Engine=D
+Company=DSB
+PartNum=M.36821
+File=1|7301.01 Köf M36821.Bmp
+File=2|7301.02 Köf M36821.Bmp
+[/Image]
+//----------------------------------	ER 20
+[Image]
+Id=7310
+Name=ER 20
+Autor=MFS
+Engine=D
+Company=ES
+PartNum=M.36791
+File=1|7310.01 ER20, Herkules M36791.Bmp
+File=2|7310.02 ER20, Herkules M36791.Bmp
+[/Image]
+//----------------------------------	V 260
+[Image]
+Id=7311
+Name=V 260
+Autor=MFS
+Engine=D
+PartNum=M.37746
+File=1|7311.01 V260 M37746.Bmp
+File=2|7311.02 V260 M37746.Bmp
+[/Image]
+//********************************************
+//	USA
+
+//----------------------------------	US: EMD F7 [A]
+[Image]
+Id=7500
+Name=EMD F7 [A]
+Autor=MFS
+Engine=D
+Country=US
+File=1|7500.01 EMD F 7 M33622.Bmp
+File=2|7500.02 EMD F 7 M33622.Bmp
+[/Image]
+//----------------------------------	US: Alco PA
+[Image]
+Id=7502
+Name=Alco PA [AA]
+Autor=MFS
+Engine=D
+Country=US
+File=1|7502.01 ALCO PA M37612.Bmp
+File=2|7502.02 ALCO PA M37612.Bmp
+[/Image]
+//----------------------------------	US: Alco PA, Daylight
+[Image]
+Id=7508
+Name=Alco PA, Daylight
+Autor=MFS
+Engine=D
+Country=US
+File=1|7508.01 ALCO PA, Daylight M37613.Bmp
+File=2|7508.02 ALCO PA, Daylight M37613.Bmp
+[/Image]
+//******************************************************
+//
+//	Elektro Fahrzeuge
+//
+//----------------------------------	Gläserner Zug
+[Image]
+Id=8000
+Name=Gläserner Zug [ET 91]
+Autor=MFS
+Engine=E
+Country=DE
+Company=DRG
+PartNum=M:37580
+Info=01|Die Fahrzeuge der Baureihe ET 91 der DR
+Info=02|sind elektrische Triebwagen.
+Info=03|Die auch als Gläserner Zug bekannten
+Info=04|Fahrzeuge mit der Achsfolge Bo'2' waren,
+Info=05|ähnlich wie Aussichtswagen, rundum sowie
+Info=06|an den Dachpartien verglast. Dadurch wurde
+Info=07|den Fahrgästen eine besondere Rundumsicht
+Info=08|geboten. Sie wurden nur zu Ausflugs- und
+Info=09|Sonderfahrten eingesetzt, insbesondere
+Info=10|in Süddeutschland und Österreich.
+Info=11|Gebaut wurden die Triebwagen 1935 in zwei
+Info=12|Exemplaren von der Waggonfabrik Fuchs in
+Info=13|Heidelberg (mech. Teil) und AEG (el. Teil).
+Info=14|Der Gläserne Zug befuhr viele Strecken in
+Info=15|Deutschland, Österreich (unter anderem die
+Info=16|Karwendelbahn) und der Schweiz (unter
+Info=17|anderem die Gotthardbahn). Für die Fahrten
+Info=18|in der Schweiz besaßen er einen zweiten
+Info=19|Stromabnehmer mit schmalerer Wippe. Auf
+Info=20|nicht elektrifizierten Strecken wurde er
+Info=21|von Diesellokomotiven geschleppt.
+Info=22|Am 12. Dezember 1995 wurde der verbliebene
+Info=23|Triebwagen bei einem Unfall in Garmisch-
+Info=24|Partenkirchen schwer beschädigt und ist
+Info=25|seitdem nicht mehr fahrtüchtig. Bei dem
+Info=26|Frontalzusammenstoß wurde eine Person getötet
+Info=27|und 51 verletzt. 1997 wurde der Zug vom
+Info=28|Verkehrsmuseum Nürnberg übernommen.
+Info=29|Seit Mai 2005 steht er im Bahnpark Augsburg.
+File=1|8000.01 GläsernerZug M37580.Bmp
+File=2|8000.02 GläsernerZug M37580.Bmp
+[/Image]
+//----------------------------------	ET 65
+[Image]
+Id=8002
+Name=ET 65
+Autor=MFS
+Engine=E
+Country=DE
+VMax=85
+Length=20500
+Info=01|Der Vorortverkehr auf der Strecke
+Info=02|Esslingen-Stuttgart-Ludwigsburg
+Info=03|wurde 1933 mit elektrischen Triebwagen
+Info=04|aufgenommen. Die Grundeinheit aus je einem
+Info=05|Trieb- und Steuerwagen konnte durch
+Info=06|Mittelwagen verlängert werden.
+Info=07|Im Jahr 1933 wurde mit der Elektrifizierung
+Info=08|der Strecke Stuttgart - München auch der
+Info=09|Vorortverkehr auf der Strecke Esslingen -
+Info=10|Stuttgart - Ludwigsburg mit elektrischen
+Info=11|Triebwagen aufgenommen. Dafür beschaffte
+Info=12|die Deutsche Reichsbahn bei der Maschinenf.
+Info=13|Esslingen die Triebwagen elT 1201 bis 1225,
+Info=14|die spätere Baureihe ET 65. Die erste Serie
+Info=15|umfasste 17 Triebwagen und 16 Steuerwagen.
+Info=16|Mit diesen Triebwagen wurde ein getakteter
+Info=17|Nahverkehr, ähnlich dem heutigen
+Info=18|S-Bahn-Verkehr, eingerichtet. Grundeinheit
+Info=19|war je ein Trieb- und Steuerwagen. Durch
+Info=20|Mittelwagen konnte die Einheit verlängert
+Info=21|werden. Als Mittelwagen wurden entsprechend
+Info=22|umgerüstete Doppelwagen der Bauart 1929
+Info=23|verwendet. Bis zu drei komplette Einheiten
+Info=24|konnten bei Bedarf zu einem Zug zusammen-
+Info=25|gekuppelt und von einem Führerstand aus
+Info=26|gesteuert werden. Zwei weitere Serien von
+Info=27|Trieb- und Steuerwagen folgten mit kleinen
+Info=28|Änderungen. Bis auf wenige Kriegsverluste
+Info=29|kamen alle Wagen zur DB, wo sie mit einer
+Info=30|roten Lackierung versehen im Nahverkehr
+Info=31|von Stuttgart eingesetzt wurden. Nach einer
+Info=32|umgehenden Modernisierung in den Jahren
+Info=33|1961/62, bei der die alten Stirnfronten
+Info=34|gegen Einheitsführerstände ausgetauscht
+Info=35|wurden, waren die Triebzüge bis 1978
+Info=36|im Einsatz.
+File=1|8002.01 ET 65 B44083.Bmp
+File=2|8002.02 ET 65 B44083.Bmp
+[/Image]
+//----------------------------------	E 60
+[Image]
+Id=8003
+Name=E 60
+Autor=MFS
+Engine=E
+Country=DE
+File=1|8003.01 E60 M37562.Bmp
+File=2|8003.02 E60 M37562.Bmp
+[/Image]
+//----------------------------------	E 69
+[Image]
+Id=8004
+Name=E 69
+Autor=MFS
+Engine=E
+Country=DE
+Info=01|Als Baureihe E 69 bezeichnete die Deutsche
+Info=02|Reichsbahn (DRG) die fünf weitgehend ähnlichen
+Info=03|Elektrolokomotiven, welche sie bei der
+Info=04|Verstaatlichung der Lokalbahn Aktien-
+Info=05|Gesellschaft (LAG), München, am 1. August
+Info=06|1938 von dieser übernommen hat.
+File=1|8004.01 E69 M33661.Bmp
+File=2|8004.02 E69 M33661.Bmp
+[/Image]
+//----------------------------------	Ep 3/6
+[Image]
+Id=8005
+Name=Ep 3/6
+Autor=MFS
+Engine=E
+Country=DE
+Info=01|Für die Strecke Freilassing - Berchtesgaden
+Info=02|bestellte die KBayStsB 1912 insgesamt acht
+Info=03|Personenzuglokomotiven. Neben den vier EP 3/6
+Info=04|mit elektrischer Ausrüstung von MSW lieferte
+Info=05|Krauss im Jahre 1914 eine Ausführung mit
+Info=06|elektrischer Ausrüstung von SSW, sie wurden
+Info=07|ebenfalls als Gattung EP 3/6 mit den Nummern
+Info=08|20 101-104 eingereiht. Der vordere Strom-
+Info=09|abnehmer war weit zur Fahrzeugmitte hin
+Info=10|versetzt montiert werden, um dem hinter
+Info=11|dem vorderen Führerstand stehenden Dampf-
+Info=12|heizkessel mit dem aus dem Dach ragenden
+Info=13|Schornstein Platz zu schaffen. Auch nach dem
+Info=14|Ausbau des Heizkessels behielten die Maschinen
+Info=15|diese asymmetrische Dachausrüstung. Der große
+Info=16|zwanzigpolige Motor lag in der Mitte der
+Info=17|Maschine und war über schräge Treibstangen
+Info=18|mit der Blindwelle gekuppelt. Das Drehgestell
+Info=19|war mit der letzten Treibachse zu einem Krauss-
+Info=20|Lotter-Gestell verbunden, die Laufachse mit der
+Info=21|ersten Treibachse als Krauss-Helmholtz-Gestell
+Info=22|ausgeführt. Kurz nach Auslieferung der
+Info=23|Maschinen wurde aufgrund des ersten
+Info=24|Weltkrieges der elek. Betrieb auf der Strecke
+Info=25|Freilassing-Berchtesgaden eingestellt. Die
+Info=26|Heizkessel der vier Lokomotiven wurden für
+Info=27|Lazarettzüge ausgebaut. Erst am 23. April 1916
+Info=28|ging die Strecke wieder ans Netz, die EP 3
+Info=29|erhielt jedoch keine neuen Zugheizkessel,
+Info=30|sondern eine Pt 2/3 wurde den Personenzügen
+Info=31|als Heizlok beigestellt. In den zwanziger
+Info=32|Jahren wurden für die elektrische Zugheizung
+Info=33|800V- und 1000V- Anzapfungen am Trafo
+Info=34|installiert. Die Maschinen besaßen gute
+Info=35|Laufeigenschaften. Die vier Maschinen wurden
+Info=36|von der DRG als E 36 01-04 übernommen. Sie
+Info=37|wurden ausschließlich auf der Strecke nach
+Info=38|Berchtesgaden eingesetzt und wurden erst in
+Info=39|den Jahren 1941-1943 ausgemustert. Die E 36 02
+Info=40|wurde bei Henschel zu einem Klima-Schneepflug
+Info=41|umgebaut.
+File=1|8005.01 EP36 M37060.Bmp
+File=2|8005.02 EP36 M37060.Bmp
+[/Image]
+//----------------------------------	Rübezahl
+[Image]
+Id=8006
+Name=Rübezahl
+Autor=MFS
+Engine=E
+Country=DE
+File=1|8006.01 elT1011_1021 Rübezahl B44133.Bmp
+File=2|8006.02 elT1011_1021 Rübezahl B44133.Bmp
+[/Image]
+//----------------------------------	BR 701
+[Image]
+Id=8009
+Name=BR 701
+Autor=MFS
+Engine=D
+Country=DE
+File=1|8009.01 BR 701 39970.Bmp
+File=2|8009.02 BR 701 39970.Bmp
+[/Image]
+//----------------------------------	E 18
+[Image]
+Id=8020
+Name=E 18
+Autor=MFS
+Engine=E
+Country=DE
+File=1|8020.01 E18 M39681.Bmp
+File=2|8020.02 E18 M39681.Bmp
+[/Image]
+//----------------------------------	E 10 Reihngold
+[Image]
+Id=8021
+Name=E 10, Reihngold
+Autor=MFS
+Country=DE
+Engine=E
+File=1|8021.01 E10Reihngold M39121.Bmp
+File=2|8021.02 E10Reihngold M39121.Bmp
+[/Image]
+//----------------------------------	E 10 Reihngold
+[Image]
+Id=8022
+Name=E 10, Reihngold
+Autor=MFS
+Country=DE
+Engine=E
+File=1|8022.01 E10Reihngold M39121.Bmp
+File=2|8022.02 E10Reihngold M39121.Bmp
+[/Image]
+//----------------------------------	E 41
+[Image]
+Id=8023
+Name=E 41
+Autor=MFS
+Engine=E
+Country=DE
+File=1|8023.01 E41 M30345.Bmp
+File=2|8023.02 E41 M30345.Bmp
+[/Image]
+//----------------------------------	E 52
+[Image]
+Id=8024
+Name=E 52
+Autor=MFS
+Country=DE
+File=1|8024.01 E52 M34475.Bmp
+File=2|8024.02 E52 M34475.Bmp
+[/Image]
+//----------------------------------	E 75
+[Image]
+Id=8025
+Name=E 75
+Autor=MFS
+Engine=E
+Country=DE
+File=1|8025.01 E75 M37750.Bmp
+File=2|8025.02 E75 M37750.Bmp
+[/Image]
+//----------------------------------	E 75
+[Image]
+Id=8026
+Name=E 75
+Autor=MFS
+Engine=E
+Country=DE
+File=1|8026.01 E75 M37750.Bmp
+File=2|8026.02 E75 M37750.Bmp
+[/Image]
+//----------------------------------	E 91.1
+[Image]
+Id=8027
+Name=E 91.9
+Autor=MFS
+Engine=E
+Country=DE
+Info=01|Da durch Netzerweiterungen und steigenden
+Info=02|Verkehr weitere Elektrolokomotiven notwendig
+Info=03|wurden, bestellte die DRG im Jahr 1927 zur
+Info=04|Deckung des dringendsten Bedarfs auch 12
+Info=05|Lokomotiven der Baureihe E 91 nach. Für die
+Info=06|Beförderung schwerer Züge auf langen
+Info=07|Gefällestrecken sollten die Lokomotiven eine
+Info=08|elektrische Bremse erhalten. Zudem musste
+Info=09|die Ursprungskonstruktion verändert werden,
+Info=10|um Gewicht einzusparen. Als Baumuster zur
+Info=11|Erprobung der elektrischen Bremse war die
+Info=12|E 95 02 bei Lieferung mit ihr ausgerüstet.
+Info=13|Die Maschinen wurden 1929 von der AEG und
+Info=14|WASSEG |(Arbeitsgemeinschaft aus AEG und SSW)
+Info=15|als E 91 95 - 106 ausgeliefert und für den
+Info=16|Betrieb im schlesischen Netz im Bw Waldenburg-
+Info=17|Dittersbach stationiert. Von der Ursprungs-
+Info=18|ausführung der Baureihe E 91 unterschieden
+Info=19|sie sich nicht nur technisch durch das
+Info=20|geringere Gewicht (Ersparnis vor allem auch
+Info=21|bei den Fahrmotoren) und die elektrische
+Info=22|Bremse, die Lokomotiven waren auch länger
+Info=23|geworden. Leistungsmäßig unterschieden sich
+Info=24|beide Bauarten nicht. Äußerlich waren die
+Info=25|neueren Maschinen leicht an den drei großen
+Info=26|Führerstandsfenstern und den seitlichen
+Info=27|Lüftungsgittern, die alle auf Höhe der
+Info=28|Maschinenraumfenster saßen, zu erkennen.
+Info=29|Zur Unterscheidung von der älteren
+Info=30|Ausführung führte man für sie die
+Info=31|Baureihenbezeichnung E 919 ein.
+File=1|8027.01 E91.9 M37196.Bmp
+File=2|8027.02 E91.9 M37196.Bmp
+[/Image]
+//----------------------------------	E 94
+[Image]
+Id=8028
+Name=E 94
+Autor=MFS
+Country=DE
+File=1|8028.01 E94 M39221.Bmp
+File=2|8028.02 E94 M39221.Bmp
+[/Image]
+//----------------------------------	E 94
+[Image]
+Id=8029
+Name=E 44
+Autor=MFS
+Country=DE
+File=1|8029.01 E44, M39441.Bmp
+File=2|8029.02 E44, M39441.Bmp
+[/Image]
+//----------------------------------	E 95
+[Image]
+Id=8030
+Name=E 95
+Autor=MFS
+Country=DE
+File=1|8030.01 E95 DRG, B43022.Bmp
+File=2|8030.02 E95 DRG, B43022.Bmp
+[/Image]
+//----------------------------------	E 110
+[Image]
+Id=8050
+Name=E 110
+Autor=MFS
+Country=DE
+File=1|8050.01 E 110.3 R68496.Bmp
+File=2|8050.02 E 110.3 R68496.Bmp
+[/Image]
+//----------------------------------	BR 118
+[Image]
+Id=8051
+Name=BR 118
+Autor=MFS
+Country=DE
+File=1|8051.01 BR 118 R68632.Bmp
+File=2|8051.02 BR 118 R68632.Bmp
+[/Image]
+//----------------------------------	E 141
+[Image]
+Id=8052
+Name=E 141
+Autor=MFS
+Country=DE
+File=1|8052.01 E 141, M39413.Bmp
+File=2|8052.02 E 141, M39413.Bmp
+[/Image]
+//----------------------------------	E 150
+[Image]
+Id=8053
+Name=E 150
+Autor=MFS
+Country=DE
+File=1|8053.01 BR 150 R62425.Bmp
+File=2|8053.02 BR 150 R62425.Bmp
+[/Image]
+//----------------------------------	E 151
+[Image]
+Id=8054
+Name=BR 151, gr
+Autor=MFS
+Country=DE
+File=1|8054.01 BR 151, gr, M37431.Bmp
+File=2|8054.02 BR 151, gr, M37431.Bmp
+[/Image]
+//----------------------------------	E 250
+[Image]
+Id=8055
+Name=E 250
+Autor=MFS
+Country=DE
+File=1|8055.01 BR 250 R68622.Bmp
+File=2|8055.02 BR 250 R68622.Bmp
+[/Image]
+//----------------------------------	E 103
+[Image]
+Id=8060
+Name=E 103.1
+Autor=MFS
+Country=DE
+File=1|8060.01 E103.1 M39120.Bmp
+File=2|8060.02 E103.1 M39120.Bmp
+[/Image]
+//----------------------------------	E 103
+[Image]
+Id=8061
+Name=E 103.1
+Autor=MFS
+Country=DE
+File=1|8061.01 BR 103 R68371.Bmp
+File=2|8061.02 BR 103 R68371.Bmp
+[/Image]
+//----------------------------------	12x
+[Image]
+Id=8062
+Name=12x
+Autor=MFS
+Country=DE
+File=1|8062.01 12x M3738.Bmp
+File=2|8062.02 12x M3738.Bmp
+[/Image]
+//----------------------------------	12x, Techno
+[Image]
+Id=8063
+Name=12x, Foto
+Autor=MFS
+Country=DE
+File=1|8063.01 12x Silber, M34381.Bmp
+File=2|8063.02 12x Silber, M34381.Bmp
+[/Image]
+//----------------------------------	E 101
+[Image]
+Id=8064
+Name=BR 101
+Autor=MFS
+Country=DE
+File=1|8064.01 BR 101, M37374.Bmp
+File=2|8064.02 BR 101, M37374.Bmp
+[/Image]
+//----------------------------------	E 120
+[Image]
+Id=8065
+Name=BR 120
+Autor=MFS
+Country=DE
+File=1|8065.01 BR 120, M37537.Bmp
+File=2|8065.02 BR 120, M37537.Bmp
+[/Image]
+//----------------------------------	E 185
+[Image]
+Id=8066
+Name=BR 185
+Autor=MFS
+Country=DE
+File=1|8066.01 BR 185 M36600.Bmp
+File=2|8066.02 BR 185 M36600.Bmp
+[/Image]
+//----------------------------------	ICE
+[Image]
+Id=8102
+Name=ICE 2
+Autor=MFS
+Country=DE
+File=1|8102.01 ICE2 M36711.Bmp
+File=2|8102.02 ICE2 M36711.Bmp
+[/Image]
+//*************************************************************************
+//					Austria
+//----------------------------------	Rh 1245.5
+[Image]
+Id=8300
+Name=Rh 1245.5 gr
+Autor=MFS
+Country=AT
+Engine=E
+Company=ÖBB
+PartNum=R:68647
+File=1|8300.01 Rh1245.5 R68647.Bmp
+File=2|8300.02 Rh1245.5 R68647.Bmp
+[/Image]
+//----------------------------------	Rh 1245.5
+[Image]
+Id=8301
+Name=Rh 1245.5 rt
+Autor=MFS
+Country=AT
+Engine=E
+Company=ÖBB
+PartNum=R:68647
+Info=01|Die BBÖ 1170.2 war eine elektrisch
+Info=02|angetriebene Lokomotivreihe der BBÖ.
+Info=03|Durch die geplante fortschreitende
+Info=04|Elektrifizierung der Westbahn von Salzburg
+Info=05|in Richtung Wien bestand anfangs der
+Info=06|1930er-Jahre Bedarf für Güterzug-Lokomotiven
+Info=07|für eine Hügellandstrecke, die auch für den
+Info=08|leichten Personenzugdienst geeignet war. Wegen
+Info=09|der gegenüber den Reihen 1170 und 1170.1
+Info=10|geänderten Anforderungen, musste der
+Info=11|elektrische Teil vollkommen neu gestaltet
+Info=12|werden, die Bo'Bo'-Bauweise und der
+Info=13|Sècheron-Federantrieb sollten gleich bleiben.
+Info=14|Den elektrischen Teil übernahmen alle in
+Info=15|Österreich vertretenen großen Elektrofirmen
+Info=16|AEG, Brown Boveri, ELIN und Siemens-Schuckert,
+Info=17|die sich in der Firmengemeinschaft ABES
+Info=18|zusammenfanden und fortan reihum jeweils die
+Info=19|Federführung für die neuen österreichischen
+Info=20|Lokomotivreihen übernahmen. Die einzig
+Info=21|verbliebene österreichische Lokfabrik, die
+Info=22|Lokomotivfabrik Floridsdorf, lieferte den
+Info=23|mechanischen Teil, der eine Weiterentwicklung
+Info=24|der Reihe 1170.1 war. Von 1934 bis 1936 wurden
+Info=25|zunächst acht Maschinen geliefert. 1170.209–233
+Info=26|wurden von 1938 bis 1939 geliefert, Teile davon
+Info=27|also schon an die Deutsche Reichsbahn, die die
+Info=28|Fahrzeuge als Reihe E 45.2 bezeichnete und
+Info=29|noch weitere acht bestellte. Somit waren 41
+Info=30|Lokomotiven dieser Reihe vorhanden. Die
+Info=31|erstgelieferten Loks unterschieden sich in
+Info=32|Dachform und -ausrüstung von den späteren.
+Info=33|Auch der Kasten war unterschiedlich gestaltet,
+Info=34|so hatten sie Stirnübergänge zum Wagenzug und
+Info=35|diagonal angeordnete Führerhaustüren. Diese
+Info=36|Unterschiede wurden später beseitigt und die
+Info=37|Maschinen in ihrem äußeren Erscheinungsbild
+Info=38|den anderen Lokomotiven dieser Reihe
+Info=40|angeglichen. Die 1170.219–228 erhielten
+Info=41|keine elektrische Bremse, 229 bis 233
+Info=42|bekamen eine Vielfachsteuerung
+File=1|8301.01 Rh 1245.5 R68886.Bmp
+File=2|8301.02 Rh 1245.5 R68886.Bmp
+[/Image]
+//----------------------------------	Rh 1670
+[Image]
+Id=8302
+Name=Rh 1670
+Autor=MFS
+Country=AT
+Engine=E
+Company=ÖBB
+PartNum=R:62406
+Info=01|Für die elektrifizierte Strecke der Westbahn
+Info=02|westlich von Salzburg wurden Lokomotiven
+Info=03|benötigt, die stärker waren als die Rh 1570.
+Info=04|Man wollte aber nicht vom bewährten Antrieb
+Info=05|dieser Reihe abgehen, allerdings bedingte
+Info=06|die höhere Leistung zusätzliches Gewicht
+Info=07|im elektrischen Teil, das durch Leichtbau
+Info=08|im mechanischen Teil wettgemacht werden sollte.
+Info=09|Als Hauptlieferant fungierte wieder Siemens-
+Info=09|Schuckert (el. Teil); der mechanische Teil
+Info=10|der ersten 24 Lokomotiven wurde von Krauss
+Info=11|in Linz gefertigt. Nach Schließung dieses
+Info=12|Linzer Werkes wurde der mechanische Teil
+Info=13|weiterer fünf von der Lokomotivfabrik
+Info=14|Floridsdorf geliefert. Die insgesamt 29
+Info=15|Maschinen wurden in Innsbruck stationiert.
+Info=16|Der extreme Leichtbau bewirkte aber viele
+Info=17|Schäden sowohl am mechanischen als auch
+Info=17|am elektrischen Teil, sodass die Fahrzeuge
+Info=18|aus dem Verkehr gezogen werden mussten.
+Info=19|Erst eine entsprechende Verstärkung, die
+Info=19|aber eine Überschreitung des geforderten
+Info=20|Gesamtgewichts um 10 t mit sich brachte,
+Info=21|brachte eine Verbesserung. Fünf 1932
+Info=22|nachgelieferte Maschinen Reihe 1670.1 durften
+Info=22|etwas schwerer sein und unterschieden sich
+Info=23|in Details von den 1670ern.
+Info=24|Trotz des Umbaus gab es aber immer noch
+Info=25|Probleme. So  kam es etwa immer wieder zu
+Info=26|Maschinenschäden, wenn die Fahrzeuge geschleppt
+Info=27|wurden. Erst ein Umbau des Antriebs verschaffte
+Info=28|Abhilfe und ermöglichte darüber hinaus auch
+Info=29|einmännige Bedienung, da die davor notwendige
+Info=30|ständige Überwachung der Schmierung des
+Info=31|Antriebs entfallen konnte. Die Deutsche
+Info=32|Reichsbahn bezeichnete die Loks ab 1938
+Info=33|als E 22.1 (1670) und E 22.2 (1670.1).
+Info=34|Drei 1670er und eine 1670.1 gingen im
+Info=34|Zweiten Weltkrieg verloren. Ab 1953 kehrte
+Info=35|die ÖBB zur Ursprungsbezeichnung zurück.
+Info=36|Die Fahrzeuge wurden bis 1983 ausgemustert.
+Info=37|Die 1670.09 und 25 sowie die 1670.104 blieben
+Info=38|erhalten und werden für Nostalgiefahrten
+Info=39|eingesetzt.
+File=1|8302.01 Rh 1670 R62406.Bmp
+File=2|8302.02 Rh 1670 R62406.Bmp
+[/Image]
+//----------------------------------	Rh 1010
+[Image]
+Id=8303
+Name=Rh 1010
+Autor=MFS
+Country=AT
+Engine=E
+Company=ÖBB
+PartNum=R:62660
+Info=01|Die Österreichischen Bundesbahnen planten in
+Info=02|der Nachkriegszeit, nachdem die wichtigsten
+Info=03|Hauptverbindungen wieder mit 120 km/h befahrbar
+Info=04|und elektrifiziert waren, neue E-Lokomotiven
+Info=05|zu beschaffen. Die ÖBB wollten E-Loks, die für
+Info=06|130 km/h zugelassen waren und eine Leistung von
+Info=07|3000 kW aufwiesen. Die Hauptverbindungen wurden
+Info=08|in den fünfziger Jahren mit älteren Reihen
+Info=08|(1570, 1670, 1670.100 und 1018) bedient. Da
+Info=09|diese Reihen den Anforderungen der ÖBB nicht
+Info=10|mehr entsprachen und die Bestellung weiterer
+Info=11|Exemplare dieser Maschinen deshalb nicht mehr
+Info=12|in Frage kam, entschieden sich die ÖBB für die
+Info=13|Beschaffung von Neubauloks. Auf Basis der
+Info=13|Rh 1040 und 1041 entstand die Reihe 1010,
+Info=14|zeitgleich mit der Konstruktion der Reihe 1110.
+Info=15|Die Achslast begrenzte die ÖBB allerdings mit
+Info=16|18 Tonnen, da sie für die Rh 1010 ein
+Info=17|vielseitiges Einsatzgebiet geplant hatten. Die
+Info=18|Auslieferung der ersten Maschinen erfolgte im
+Info=19|Jahre 1955. Zwischen 1955 und 1956 erhielten
+Info=20|die ÖBB 20 Lokomotiven, die anfangs im Schnell-
+Info=21|zugdienst eingesetzt wurden. Alle Lokomotiven
+Info=22|waren mit Sifaausgerüstet. Da die Loks nach
+Info=23|ihrer Abnahme zu den schnellsten E-Lokomotiven
+Info=24|der ÖBB zählten, waren sie in einem sehr
+Info=25|umfangreichen Einsatzgebiet unterwegs. So
+Info=26|beförderten sie beispielsweise Schnellzüge auf
+Info=27|der Westbahn und sie waren auch auf der Südbahn
+Info=28|und der Semmeringbahn unterwegs. Im Jahr 2000
+Info=29|verfügten die ÖBB noch über 18 Lokomotiven. Die
+Info=30|Loks waren zuletzt in Salzburg und Linz
+Info=31|beheimatet. Im Jahre 2003 wurden die letzten
+Info=32|Lokomotiven, genau wie jene der Reihen 1110 und
+Info=33|1110.500 im Rahmen des Modernisierungs-
+Info=34|programmes der ÖBB ausgemustert. Die letzten
+Info=35|Vertreterinnen, 1010.003 und 1010.010, schieden
+Info=36|am 1.12.2003 aus dem Dienst aus.
+File=1|8303.01 Rh 1010 R62660.Bmp
+File=2|8303.02 Rh 1010 R62660.Bmp
+[/Image]
+//----------------------------------	Rh 1020
+[Image]
+Id=8304
+Name=Rh 1020 rt
+Autor=MFS
+Country=AT
+Engine=E
+Company=ÖBB
+PartNum=M:37226
+File=1|8304.01 Rh 1020 M37226.Bmp
+File=2|8304.02 Rh 1020 M37226.Bmp
+[/Image]
+//----------------------------------	Rh 1042
+[Image]
+Id=8305
+Name=Rh 1042 rt
+Autor=MFS
+Country=AT
+Engine=E
+Company=ÖBB
+PartNum=R:68593
+VMax=150
+Info=01|In den 1950er Jahren war die Elektrifizierung
+Info=02|des österreichischen Streckennetzes schon weit
+Info=03|fortgeschritten. Die ÖBB benötigten besonders
+Info=04|für die Südbahn, einschließlich der Rampen-
+Info=05|strecke über den Semmering, neue und leistungs-
+Info=06|fähigere Lokomotiven. Aufgrund von negativen
+Info=07|Erfahrungen mit den sechsachsigen Rh 1010 und
+Info=08|1110 auf kurvenreichen Rampenstrecken wollte
+Info=09|man von nun an nur mehr vierachsige Maschinen
+Info=10|beschaffen. Die neuen Lokomotiven, welche die
+Info=11|Reihenbez. 1042 erhalten würden, sollten eine
+Info=12|Höchstgeschwindigkeit von 130 km/h erreichen.
+Info=13|Die aufzubringende Stundenleistung betrug rund
+Info=14|3500 kW. In den Jahren 1963 bis 1977 wurden
+Info=15|insgesamt 257 Lokomotiven an die ÖBB geliefert,
+Info=16|deren einzelne Serien sich im Detail
+Info=17|voneinander unterschieden. Wegen gestiegener
+Info=18|Anforderungen im Schnellzugbetrieb wurde die
+Info=19|Höchstgeschw. ab der 1042.501 auf 150km/h
+Info=20|erhöht. Die elektrische Ausrüstung wurde von
+Info=21|den Firmen ELIN, BBC und Siemens entwickelt,
+Info=22|der mech. Teil wurde von der Lokomotivfabrik
+Info=23|Floridsdorf gebaut, welche später Simmering-
+Info=24|Graz-Pauker Graz angehörte. Die Reihe 1042
+Info=25|kann als rein österr. Entwicklung gesehen
+Info=26|werden. Laufwerk, Rahmen sowie Dachaufbauten
+Info=27|stellen eine Weiterentwicklung der österr. 1046
+Info=28|dar. Als Antrieb wurde der bei der 1141
+Info=29|bewährte Siemens- Gummiring-Federantrieb etwas
+Info=30|abgeändert. Das von ELIN entwickelte Hoch-
+Info=31|spannungs Stufenschaltwerk mit 34 anwählbaren
+Info=32|Fahrstufen ermöglicht ein besonders weiches
+Info=33|Anfahren der Lokomotive. Die elektrische Bremse
+Info=34|stellte ebenfalls eine österreichische Neu-
+Info=35|konstruktion dar: Sie ist eine kombinierte
+Info=36|Nutz- und Widerstandsbremse, deren Bremskraft
+Info=37|mehr als die halbe Stundenzugkraft der
+Info=38|Lokomotive erreicht
+File=1|8305.01 Rh 1042 R68593.Bmp
+File=2|8305.02 Rh 1042 R68593.Bmp
+[/Image]
+//----------------------------------	Rh 1042
+[Image]
+Id=8306
+Name=Rh 1042 gr
+Autor=MFS
+Country=AT
+Engine=E
+Company=ÖBB
+PartNum=R:68593
+File=1|8306.01 Rh 1042 R68588.Bmp
+File=2|8306.02 Rh 1042 R68588.Bmp
+[/Image]
+//----------------------------------	Rh 1044
+[Image]
+Id=8307
+Name=Rh 1044
+Autor=MFS
+Country=AT
+Engine=E
+Company=ÖBB
+PartNum=R:23458
+Info=01|Der Beschaffung gingen positive Erfahrungen
+Info=02|mit der Thyristor-Lokomotive 1043 voran.
+Info=03|Zunächst wurden die beiden Prototypen 1044.01
+Info=04|und 1044.02 gebaut, von denen erstere eine
+Info=05|Achtbrückenschaltung und letztere eine Vier-
+Info=06|brückenschaltung hatte. Die Serienfahrzeuge
+Info=07|folgten dem Konstruktionsprinzip der 1044.02,
+Info=08|wobei für die Fahrmotoren ein einfacherer
+Info=09|Wicklungsaufbau gewählt wurde. Ab 1976 wurden
+Info=10|die Serienloks (ab Nr. 1044.03) geliefert und
+Info=11|in Dienst gestellt.
+Info=12|Im Jahr 1978 traten Radreifenbrüche auf. In den
+Info=13|Wintern 1979/80 und 1980/81 hatten die
+Info=14|Lokomotiven mit schweren Problemen mit der
+Info=15|Luftansaugung und eindringender Feuchtigkeit zu
+Info=16|kämpfen. Alle diese Mängel erforderten
+Info=17|Änderungen in der Konstruktion, die letztlich
+Info=18|Erfolg zeigten. Bis 1987 wurden insgesamt 126
+Info=19|Lokomotiven (1044.01 bis 1044.126) ausge-
+Info=20|liefert. Von 1989 bis 1995 wurden weitere 91
+Info=21|Lokomotiven geliefert (1044.200 bis 1044.290),
+Info=22|die sich von den früheren Serien durch eine
+Info=23|geänderte Konstruktion der Drehgestelle,
+Info=24|verbesserte Schalldämmung und geänderte
+Info=25|Übersetzung unterschieden.
+Info=26|Ab 2002 wurden laufend Lokomotiven der Serie
+Info=27|1044.2 mit kompatibler Vielfach- und Wendezug-
+Info=28|steuerung ausgestattet und im Zuge dieser
+Info=29|Adaptierung zur Reihe 1144 umgezeichnet. Per
+Info=30|August 2006 befanden sich somit 119 Loks der
+Info=31|Rh 1044.0 und 1044.1 sowie 91 Loks der Rh 1144
+Info=32|im Stand der ÖBB.
+Info=33|Während die 1044.02 als Ersatzteilspender
+Info=34|diente, wurde die Prototypenlok 1044.01 1987 zu
+Info=35|einer Schnellfahrversuchlokomotive umgebaut und
+Info=36|erhielt die Nummer 1044.501, sie erreichte in
+Info=37|Tests eine Geschwindigkeit von 241,25 km/h.
+Info=38|2001 wurde sie ausgemustert und ist nun im
+Info=39|Eisenbahnmuseum Strasshof zu besichtigen.
+Info=40|Die 1044.40 wurde als „moderne Nostalgielok“
+Info=41|(aber weiterhin im Plandienst) weitgehend im
+Info=42|Ursprungszustand in blutorange und mit altem
+Info=43|ÖBB-Logo (Pflatsch) beibehalten, allerdings im
+Info=44|Februar 2010 zur "1144.40" umgebaut und
+Info=45|umgezeichnet. Seit April 2009 wird auch die
+Info=46|erstgelieferte Serie (1044.0 und 1044.1) zur
+Info=47|Rh 1144 umgebaut. Neben dem Einbau der Fern-
+Info=48|steuerung erhalten die umgebauten Lokomotiven
+Info=49|eine GSM-R Funkanlage, PZB 90 und neue LED-
+Info=50|Scheinwerfer. Nach erfolgter Behebung der
+Info=51|Probleme mit der Fernsteuerung (Wendezug-
+Info=52|Steuerung) werden die 1144.0/.1 Leistungen der
+Info=53|Altbau-E-Loks der Reihe 1142 übernehmen. Die
+Info=54|Loks sind in ganz Österreich und in Teilen Süd-
+Info=55|deutschlands anzutreffen, vereinzelt fahren sie
+Info=56|aber auch bis ins norddeutsche Bremerhaven.
+File=1|8307.01 Rh 1044 R23458.Bmp
+File=2|8307.02 Rh 1044 R23458.Bmp
+[/Image]
+//----------------------------------	Rh 1141
+[Image]
+Id=8308
+Name=Rh 1141
+Autor=MFS
+Country=AT
+Engine=E
+Company=ÖBB
+PartNum=R:63837
+File=1|8308.01 Rh 1141 R63837.Bmp
+File=2|8308.02 Rh 1141 R63837.Bmp
+[/Image]
+//----------------------------------	Rh 1144
+[Image]
+Id=8309
+Name=Rh 1144
+Autor=MFS
+Country=AT
+Engine=E
+Company=ÖBB
+PartNum=R:23463
+File=1|8309.01 Rh 1144 R23463.Bmp
+File=2|8309.02 Rh 1144 R23463.Bmp
+[/Image]
+//----------------------------------	Rh 1144
+[Image]
+Id=8311
+Name=Rh 4041.05
+Autor=MFS
+Country=AT
+Engine=E
+Company=ÖBB
+PartNum=R:23463
+File=1|8311.01 ÖBB 4041.05 Tirol-Kufstein Li113150.Bmp
+File=2|8311.02 ÖBB 4041.05 Tirol-Kufstein Li113150.Bmp
+[/Image]
+//----------------------------------	Rh 1012
+[Image]
+Id=8330
+Name=Rh 1012
+Autor=MFS
+Country=AT
+Engine=E
+Company=ÖBB
+PartNum=M:37308
+File=1|8330.01 Rh1012 M37308.Bmp
+File=2|8330.02 Rh1012 M37308.Bmp
+[/Image]
+//----------------------------------	Rh 1014
+[Image]
+Id=8331
+Name=Rh 1014
+Autor=MFS
+Country=AT
+Engine=E
+Company=ÖBB
+PartNum=R:68663
+File=1|8331.01 Rh 1014 R68663.Bmp
+File=2|8331.02 Rh 1014 R68663.Bmp
+[/Image]
+//----------------------------------	Rh 1116, Taurus
+[Image]
+Id=8332
+Name=Rh 1116, Taurus
+Autor=MFS
+Country=AT
+Engine=E
+Company=ÖBB
+PartNum=M:39831
+Info=01|Die Siemens ES64U2 ist eine Elektrolokomotive
+Info=02|der EuroSprinter-Familie des Herstellers
+Info=03|Siemens Transportation Systems. Die Loks
+Info=04|sind bei der ÖBB als Reihen 1016 und 1116
+Info=05|und unter der geschützten Bezeichnung Taurus
+Info=06|geführt. Die Deutsche Bahn AG besitzt 25
+Info=07|Maschinen dieses Typs (geführt als BR 182),
+Info=08|die ungarische MÁV führt sie als Baureihe 1047.
+Info=09|Dazu kommen zahlreiche Loks bei Privatbahnen
+Info=10|in Deutschland, Österreich und Ungarn.
+Info=11|Eine Weiterentwicklung der ES64U2 ist die
+Info=12|Siemens ES64U4 die unter anderem als
+Info=13|ÖBB-Baureihe 1216 im Einsatz ist.
+Info=14|Mitte der 1990er Jahre hatte der Fuhrpark
+Info=15|der ÖBB ein sehr hohes Durchschnittsalter,
+Info=16|mit der ÖBB 1110, ÖBB 1010 oder ÖBB 1040
+Info=17|waren sogar Loks im Einsatz, die technisch
+Info=18|auf dem Stand der 40er und 50er Jahre waren.
+Info=19|Zwar wurden bis 1995 in Form der ÖBB 1044 neue
+Info=20|Triebfahrzeuge beschafft, jedoch war diese
+Info=21|Baureihe mit ihren Reihenschlussmotoren in
+Info=22|ihrer Konzeption bereits überholt. Spätestens
+Info=23|mit der Serienfertigung der DB-Baureihe 120
+Info=24|im Jahre 1987 kam der Durchbruch der
+Info=25|Drehstromtechnik, welche seit dem der aktuelle
+Info=26|Stand der Technik ist.
+Info=27|Die ES 64 U2 wurde ursprünglich als
+Info=28|Universallok für die Österreichischen
+Info=29|Bundesbahnen (ÖBB) entwickelt und wird dort
+Info=30|als Baureihe 1016 (reine 15-kV-Version) und
+Info=31|1116 (2-System- Version mit 15 kV und 25 kV
+Info=32|für internationalen Verkehr nach Ungarn)
+Info=33|geführt. Sie stellt die zweite Generation der
+Info=34|EuroSprinter-Familie dar und basiert auf den
+Info=35|Lokomotiven der Baureihe 152 und der BR 120
+Info=36|der Deutsche Bahn AG. Die Zweisystembauart
+Info=37|für 15 kV- und 25 kV-Bahnstromsysteme ist
+Info=38|traktions- und sicherungstechnisch für
+Info=39|Deutschland, Österreich und Ungarn ausgerüstet
+Info=40|und zugelassen, seit Mai 2002 ist zudem ihr
+Info=41|Einsatz in der Schweiz erlaubt. Durch die
+Info=42|vorhandene Technik ist sie ebenso für die
+Info=43|Wechselstromstrecken in Tschechien und der
+Info=44|Slowakei geeignet. Die Maschinen der Serie
+Info=45|ES 64 U2 sind wendezugfähig ausgeführt und
+Info=46|ab Werk mit zwei Einholm-Stromabnehmern
+Info=47|ausgerüstet. Der Antrieb der Lok erfolgt über
+Info=48|einen speziell für sie entwickelten Hohlwellen-
+Info=49|Antrieb mit Bremswelle - HAB
+File=1|8332.01 Rh1116 Taurus M39831.Bmp
+File=2|8332.02 Rh1116 Taurus M39831.Bmp
+[/Image]
+//----------------------------------	Rh 1116, Taurus
+[Image]
+Id=8333
+Name=Taurus WLB
+Autor=MFS
+Country=AT
+Engine=E
+Company=ÖBB
+PartNum=P:
+File=1|8333.01 Rh1116 Taurus WLB.Bmp
+File=2|8333.02 Rh1116 Taurus WLB.Bmp
+[/Image]
+//----------------------------------	Rh 4010, Transalpin
+[Image]
+Id=8350
+Name=Rh 4010, Transalpin
+Autor=MFS
+Country=AT
+Engine=E
+Company=ÖBB
+PartNum=R:
+File=1|8350.01 ÖBB 4010.Bmp
+File=2|8350.02 ÖBB 4010.Bmp
+[/Image]
+//*************************************************************************
+//					Schweiz
+//----------------------------------	Ep 3/3
+[Image]
+Id=8400
+Name=Ep 3/3
+Autor=MFS
+Country=CH
+Engine=E
+Company=SBB
+PartNum=R:62665
+File=1|8400.01 Ee 3_3 R62665.Bmp
+File=2|8400.02 Ee 3_3 R62665.Bmp
+[/Image]
+//----------------------------------	Fe 4/4
+[Image]
+Id=8401
+Name=Fe 4/4
+Autor=MFS
+Country=CH
+Engine=E
+Company=SBB
+PartNum=R:63899
+Info=01|Für den Regionalverkehr auf den damals
+Info=02|gerade elektrifizierten Strecken wurden in
+Info=03|den 1920ern neue Triebfahrzeuge benötigt,
+Info=04|woraufhin 1927/28 die 24 Triebwagen des Typs
+Info=05|Fe 4/4 (ab 1963 De 4/4; F diente bis dahin in
+Info=06|der Schweiz als Gattungskennzeichen für Gepäck-
+Info=07|wagen bzw. Gepäckabteile und wurde dann durch
+Info=08|den international gültigen Buchstaben D
+Info=09|abgelöst) zur Ablieferung kamen. Ein 25ster
+Info=10|Triebwagen mit diversen Verbesserungen, u.a.
+Info=11|einer Rekuperationsbremse, wurde von der
+Info=12|Industrie zunächst auf eigenes Risiko gebaut
+Info=13|und 1930 von der SBB übernommen
+File=1|8401.01 Fe 4_4 R63899.Bmp
+File=2|8401.02 Fe 4_4 R63899.Bmp
+[/Image]
+//----------------------------------	RBe 2/4
+[Image]
+Id=8402
+Name=RBe 2/4
+Autor=MFS
+Country=CH
+Engine=E
+Company=SBB
+PartNum=R:63899
+Info=01|Der Ce 2/4 701, ab 1951 RCe 2/4 621,
+Info=02|dann RBe 2/4 621 und ab 1959 RBe 2/4 1010,
+Info=03|war ein elektrischer Leichttriebwagen der SBB.
+Info=04|Er wurde von der Fondation „Flèche du Jura“
+Info=05|zum Zweck der Verdichtung des Fahrplanes auf
+Info=06|zwei Strecken im Neuenburger Jura bestellt.
+File=1|8402.01 RBe 2_4 M37865.Bmp
+File=2|8402.02 RBe 2_4 M37865.Bmp
+[/Image]
+//----------------------------------	Re 4 II
+[Image]
+Id=8405
+Name=Re 4 II
+Autor=MFS
+Country=CH
+Engine=E
+Company=SBB
+PartNum=R:63899
+Info=01|Re 4/4 ist die Typenbezeichnung für laufachs-
+Info=02|lose vierachsige (Bo'Bo') Schnellzug- und
+Info=03|Universal-Lokomotiven in der Schweiz. Die
+Info=04|Schweizerischen Bundesbahnen (SBB) beschafften
+Info=05|unterschiedliche Typen, die zur Unterscheidung
+Info=06|mit einem Index mit römischen Zahlen versehen
+Info=07|wurden. Hersteller des mechanischen Teils
+Info=08|praktisch aller Schweizer Loks bis 1997 war die
+Info=09|Schweizerische Lokomotiv- und Maschinenfabrik
+Info=10|(SLM) in Winterthur (mechanischer Teil,
+Info=11|Lokkasten). Der elektrische Teil stammte von
+Info=12|der damaligen Brown, Boveri & Cie (BBC), später
+Info=13|Asea Brown Boveri (ABB), und von den später in
+Info=14|BBC aufgegangenen Maschinenfabrik Oerlikon
+Info=15|(MFO) und Société Anonyme des Ateliers de
+Info=16|Sécheron in Genève (SAAS).
+File=1|8405.01  Re4_4II M37343.Bmp
+File=2|8405.02  Re4_4II M37343.Bmp
+[/Image]
+//----------------------------------	Be 4/4
+[Image]
+Id=8410
+Name=Be 4/4
+Autor=MFS
+Country=CH
+Engine=E
+Company=SBB
+PartNum=R:68546
+File=1|8410.01 Be 4_6 R68546.Bmp
+File=2|8410.02 Be 4_6 R68546.Bmp
+[/Image]
+//----------------------------------	Ae 4/6
+[Image]
+Id=8411
+Name=Ae 4/6
+Autor=MFS
+Country=CH
+Engine=E
+Company=SBB
+PartNum=R:62640
+Info=01|Die Ae 4/6 war eine Schnellzuglokomotive der
+Info=02|SBB, die vor allem am Gotthard eingesetzt war.
+Info=03|Die während des zweiten Weltkrieges gebauten
+Info=04|Lokomotiven waren beim Personal nicht besonders
+Info=05|beliebt. Der laute Antrieb der Lokomotive und
+Info=06|das während der Kriegsjahre verwendete minder-
+Info=07|wertige Material führte zu einer relativ kurzen
+Info=08|Einsatzzeit dieser Lokomotiven. Sie wurden nur
+Info=09|während vier Jahrzehnten, von den 1940er bis zu
+Info=10|Beginn der 1980er-Jahren hauptsächlich vor
+Info=11|Schnellzügen am Gotthard eingesetzt.
+Info=12|Die grosse Leistung der Ae 8/14 konnten nur vor
+Info=13|Güterzügen am Gotthard voll ausgenutzt werden,
+Info=14|so dass für die Schnellzüge nach einer
+Info=15|wirtschaftlicheren Lösung gesucht wurde. Die
+Info=16|SBB gab deshalb bei der Industrie eine
+Info=17|Lokomotive in Auftrag, die nur die halbe
+Info=18|Leistung der Ae 8/14 haben sollte, dafür aber
+Info=19|bei Bedarf in Doppeltraktioneingesetzt werden
+Info=20|sollten. Die Landi-Lokomotive unter den Ae 8/14
+Info=21|diente sozusagen als Prototyp. 1941 wurden
+Info=22|vorerst vier Loks in Auftrag gegeben, die
+Info=23|restlichen drei Baulose zu je vier Loks wurden
+Info=24|später bestellt. 1944 waren alle 12 Lokomotiven
+Info=25|ausgeliefert. Die Ae 4/6 entspricht im
+Info=26|wesentlichen einer Hälfte der zuletzt
+Info=27|gelieferten Ae 8/14 11852 (Landilok), die mit
+Info=28|einem zweiten Führerstand versehen wurde. Durch
+Info=29|Gewichtseinsparungen bei den Fahrmotoren und
+Info=30|der elektrischen Bremse konnte auf die
+Info=31|Laufachse zwischen den Antriebsachsen
+Info=32|verzichtet werden. Die Lokomotiven waren von
+Info=33|Beginn an mit Vielfachsteuerung ausgerüstet, so
+Info=34|dass zwei Lokomotiven zusammen auch vor Güter-
+Info=35|zügen eingesetzt werden konnten. Die Ae 4/6
+Info=36|wurden nach der Ablieferung in den 1940er
+Info=37|Jahren vor den Gotthardschnellzügen eingesetzt.
+Info=38|Dort lösten sie die älteren Be 4/6 und Ae 4/7
+Info=39|ab. Mit einem 375-Tonnen-Zug konnte sie auf
+Info=40|einer 26-‰-Steigung eine Geschwindigkeit von
+Info=41|75km/h erreichen. Ihr Einsatz vor den Schnell-
+Info=42|zügen war aber bereits in den 1960er Jahren zu
+Info=43|Ende, weil sie von den moderneren Ae 6/6
+Info=44|verdrängt wurden. Bis zu Beginn der 1980er
+Info=45|Jahren waren die Lokomotiven noch in leichteren
+Info=46|Diensten und als Vorspann vor Güterzügen
+Info=47|anzutreffen. Ende der 1970er Jahre tat sich
+Info=48|dann noch ein kurzer Lichtblick auf. Die
+Info=49|damalige Schweiz. Südostbahn (SOB) war im
+Info=50|Besitz einer einzigen Re 4/4III als leistungs-
+Info=51|fähiges Triebfahrzeug für ihre 50 %o Rampen.
+Info=52|Für die schweren Pilgerzüge zum Kloster
+Info=53|Einsiedeln suchte sie weitere leistungsfähige
+Info=54|Triebfahrzeuge. 1980 wurden deshalb Versuche
+Info=55|mit der Ae 4/6 auf der SOB durchgeführt.
+Info=56|Das schlechte Adhäsionsverhalten befriedigte
+Info=57|aber nicht, sodass die SOB die Versuche
+Info=58|abbrach. Stattdessen kaufte die SOB dann drei
+Info=59|Re 4/4III von den SBB.
+File=1|8411.01 Ae 4_6 R62640.Bmp
+File=2|8411.02 Ae 4_6 R62640.Bmp
+[/Image]
+//----------------------------------	Ae8/14
+[Image]
+Id=8412
+Name=Ae8/14
+Autor=MFS
+Country=CH
+Info=01|Die Ae 8/14 waren elektrische Lokomotiven
+Info=02|der SBB, die vor allem am Gotthard eingesetzt
+Info=03|wurden. Es wurden nur drei Vorserien-
+Info=04|Lokomotiven gebaut, wovon jede anders
+Info=05|konstruiert war. Die Ae 8/14 gab es in drei
+Info=06|unterschiedlichen Ausführungen mit den
+Info=07|Betriebsnummern 11801, 11851 und 11852.
+Info=08|Alle wurden als Doppellokomotiven mit jeweils
+Info=09|acht Trieb- und sechs Laufachsen pro Lok
+Info=10|gebaut. Das Fahrwerk wurde für 100 km/h
+Info=11|ausgelegt, damit die Lokomotiven auch
+Info=12|im Reisezugverkehr eingesetzt werden konnten.
+Info=13|Zu Beginn waren alle Lokomotiven mit
+Info=14|Adhäsionsvermehrern ausgerüstet - eine
+Info=15|Einrichtung, welche es erlaubte, die
+Info=16|Laufachsen zu entlasten und so das
+Info=17|Reibungsgewicht der Triebachsen zu erhöhen.
+Info=18|Diese Adhäsionsvermehrer wurden in den 1950er
+Info=19|Jahren bei allen Lokomotiven stillgelegt.
+Info=20|Die 1931 gebaute Nr. 11801 besitzt pro Achse
+Info=21|einen Buchli-Antrieb, der zusammen mit dem
+Info=22|Motor fast baugleich zu denjenigen der SBB
+Info=23|Ae 4/7 ist. Die Antriebe einer Lokhälfte
+Info=24|befinden sich in Richtung des Führerstandes
+Info=25|gesehen jeweils auf der rechten Seite.
+Info=26|Die Doppellokomotive hatte ursprünglich
+Info=27|eine Stundenleistung von 5'514 kW und stand
+Info=28|bis 1975 im regulären Einsatz. Sie ist bis
+Info=29|heute als betriebsfähiges historisches
+Info=30|Triebfahrzeug bei den SBB erhalten geblieben.
+Info=31|Zur Schonung der Ausrüstung wurde ihre
+Info=32|Leistung aber auf 5'408 kW reduziert. 1932
+Info=33|wurde die Nr. 11851 gebaut. Die Lokomotive
+Info=34|hatte zwar den gleichen Kasten wie die 11801,
+Info=35|wies aber kleinere Triebräder mit SLM-
+Info=36|Universalantrieben und Doppelmotoren auf.
+Info=37|Die modernere Technik erlaubte eine leicht
+Info=38|höhere Stundenleistung von 6'070 kW zu
+Info=39|installieren. Anlässlich eines Umbaus im
+Info=40|Jahr 1961 erhielt die Lokomotive Führerstände
+Info=41|für sitzende Bedienung ähnlich den Ae 6/6.
+Info=42|Die Lokomotive wurde 1976 ausrangiert. Alle
+Info=43|noch brauchbaren Bestandteile wurden in der
+Info=44|Hauptwerkstätte Bellinzona demontiert und
+Info=45|die Überreste in Biasca abgebrochen.
+File=1|8412.01 Ae8_14 M33593.Bmp
+File=2|8412.02 Ae8_14 M33593.Bmp
+[/Image]
+//----------------------------------	Ae8/14
+[Image]
+Id=8413
+Name=Ae8/14
+Autor=MFS
+Country=CH
+Info=01|Die Ae 8/14 waren elektrische Lokomotiven der
+Info=02|SBB, die vor allem am Gotthard eingesetzt
+Info=03|wurden. Es wurden nur drei Vorserien-
+Info=04|Lokomotiven gebaut, wovon jede anders
+Info=05|konstruiert war. Die Nr. 11852 war eine
+Info=06|Weiterentwicklung der Nr. 11851. Während
+Info=07|das Laufwerk und die Antriebe der 11851
+Info=08|entsprach, wurden sie mit einem neuen
+Info=09|Leichtbaukasten in für die damaligen Zeit
+Info=10|futuristisches Stromliniendesign ausgerüstet.
+Info=11|Die Lokomotive stellte zugleich auch einen
+Info=12|Leistungsbeweis der Schweizer Industrie dar,
+Info=13|der von den SBB an der Landesausstellung
+Info=14|1939 ausgestellt wurde. Von daher rührt
+Info=15|auch der Spitzname Landi-Lok. Mit einer
+Info=16|Stundenleistung von 8.170 kW war sie lange
+Info=17|Zeit die stärkste Lokomotive der Welt und
+Info=18|bis heute die leistungsstärkste Lokomotive
+Info=19|bei den SBB. Im Betrieb stellte sich jedoch
+Info=20|bald heraus, dass sich die Zugkraft der
+Info=21|Lokomotive nicht voll ausnutzen liess, weil
+Info=22|sonst die Zugvorrichtungen der Wagen rissen
+Info=23|(siehe auch Zughakenlast). 1971 erlitt die
+Info=24|Lokomotive bei einer Fahrt durch den
+Info=25|Gotthardtunnel einen Kabelbrand und wurde
+Info=26|dabei so stark beschädigt, dass eine Reparatur
+Info=27|nicht mehr in Frage kam. Die Lok wurde optisch
+Info=28|wieder aufgearbeitet, ist aber nicht
+Info=29|betriebsfähig. Sie gehört der Stiftung
+Info=30|SBB Historic. Wenn das Verkehrshaus Luzern mit
+Info=31|Platzproblemen zu kämpfen hat, ist diese
+Info=32|Ae 8/14 im Freien, neben der Eisenbahnlinie
+Info=33|Immensee–Luzern, anzutreffen. Sie diente
+Info=34|seinerzeit auch als Prototyp für die SBB
+Info=34|Ae 4/6.
+File=1|8413.01 Ae8_14 M33593.Bmp
+File=2|8413.02 Ae8_14 M33593.Bmp
+[/Image]
+//----------------------------------	Be 6/8
+[Image]
+Id=8414
+Name=Be 6/8
+Autor=MFS
+Country=CH
+File=1|8414.01 Be 6_8 Krokodil M03356.Bmp
+File=2|8414.02 Be 6_8 Krokodil M03356.Bmp
+[/Image]
+//----------------------------------	Ce 6/8
+[Image]
+Id=8415
+Name=Ce 6/8
+Autor=MFS
+Country=CH
+File=1|8415.01 Ce 6_8 Krokodil M39561.Bmp
+File=2|8415.02 Ce 6_8 Krokodil M39561.Bmp
+[/Image]
+//----------------------------------	Ae 6/6
+[Image]
+Id=8416
+Name=Ae 6/6
+Autor=MFS
+Country=CH
+File=1|8416.01 Ae66 M37361.Bmp
+File=2|8416.02 Ae66 M37361.Bmp
+[/Image]
+//----------------------------------	BR 185, BLS
+[Image]
+Id=8417
+Name=BR 185, BLS
+Autor=MFS
+File=1|8417.01 BR185, BLS M36601.Bmp
+File=2|8417.02 BR185, BLS M36601.Bmp
+[/Image]
+//----------------------------------	ICN
+[Image]
+Id=8450
+Name=ICN
+Autor=MFS
+Country=CH
+Info=01|Der Neigeantrieb wird elektrisch
+Info=02|bewerkstelligt. Das erste Drehgestell
+Info=03|ist mit Kreisel und Beschleunigungssensoren
+Info=04|ausgerüstet. Die ermittelten Daten werden
+Info=05|automatisch in einen optimalen Neigewinkel
+Info=06|umgerechnet, der bis zu 8 Grad betragen
+Info=07|kann. Die Neigung wird auch an die
+Info=08|Stromabnehmer übermittelt, die sich
+Info=09|entgegengesetzt neigen müssen. Der Triebzug
+Info=10|erreicht eine Höchstgeschwindigkeit von
+Info=11|200 km/h und ist damit für die Neubaustrecken
+Info=12|im Rahmen des Projektes Bahn 2000 geeignet.
+Info=13|Auch das Zugsicherungssystem ETCS Level 2,
+Info=14|das für die Maximalgeschwindigkeit auf der
+Info=15|Neubaustrecke benötigt wird, ist vorhanden:
+Info=16|Während die 1. Serie nachgerüstet wurde, ist
+Info=16|das System bei der 2. Serie ab Werk vorhanden.
+File=1|8450.01 ICN, SBB R69150.Bmp
+File=2|8450.02 ICN, SBB R69150.Bmp
+[/Image]
+//----------------------------------	Krokodil Silber
+[Image]
+Id=8499
+Name=Krokodil
+Autor=MFS
+File=1|8499.01 Krokodil M32000.Bmp
+File=2|8499.02 Krokodil M32000.Bmp
+[/Image]
+//*************************************************************************
+//					Frankreich
+//----------------------------------	TGV POS
+[Image]
+Id=8510
+Name=TGV POS
+Autor=MFS
+Country=FR
+Engine=E
+PartNum=M:37790
+File=1|8510.01 TGV POS M37790.Bmp
+File=2|8510.02 TGV POS M37790.Bmp
+[/Image]
+//*************************************************************************
+//					Andere
+//----------------------------------	E 94 MWB
+[Image]
+Id=8700
+Name=E 94, MWB
+Autor=MFS
+Country=CH
+Engine=E
+PartNum=M:37224
+File=1|8700.01 E 94, MWB M37224.Bmp
+File=2|8700.02 E 94, MWB M37224.Bmp
+[/Image]
+//----------------------------------	E185 TX
+[Image]
+Id=8701
+Name=E185 TX
+Autor=MFS
+Country=DE
+Engine=E
+PartNum=M:37224
+File=1|8701.01 E185TX M36833.Bmp
+File=2|8701.02 E185TX M36833.Bmp
+[/Image]
+//*************************************************************************
+//					USA
+//----------------------------------	GG1 grün [M 37790]
+[Image]
+Id=8800
+Name=GG1, gr
+Autor=MFS
+Country=US
+File=1|8800.01 GG1gr M37490.Bmp
+File=2|8800.02 GG1gr M37490.Bmp
+//----------------------------------	GG1 rot [M 37492]
+[Image]
+Id=8801
+Name=GG1 rot
+Autor=MFS
+Country=US
+File=1|8801.01 GG1rt M37492.Bmp
+File=2|8801.02 GG1rt M37492.Bmp
+[/Image]
+//*************************************************************************
+//*************************************************************************
+//					Sonderfahrzeuge
+//----------------------------------	Feuerwehr [M 29751]
+[Image]
+Id=9990
+Name=Feuerwehr, BR 212
+Autor=MFS
+Country=DE
+Engine=D
+Info=01|BR 212 Feuerwehr Ausführung
+Info=02|Umbau auf ZIMO MX 642
+Info=03|Rangierfunktion mit Doppel-A Licht
+Info=04|Geplant:
+Info=05|- Rote Rücklichter
+Info=06|- Führerstandsbeleuchtung
+Info=07|- Blaues Warnlicht
+Info=08|- Digital Kupplung
+File=1|9990.01 Feuerwehr M29751.Bmp
+File=2|9990.02 Feuerwehr M29751.Bmp
+[/Image]
+//----------------------------------	Polizei [M 36793]
+[Image]
+Id=9991
+Name=Polizei, ER 20
+Autor=MFS
+Country=DE
+Engine=D
+Info=01|ER 20, Herkules Polizei Version
+Info=02|Umbau auf ZIMO MX 642
+Info=03|- Rangierfunktion mit Doppel-A Licht
+Info=04|- Rote Rücklichter
+Info=05|- Blaues Warnlicht
+Info=06|- Digital Kupplung
+Info=07|Geplant:
+Info=08|- Führerstandsbeleuchtung
+File=1|9991.01 Polizei, M36793.Bmp
+File=2|9991.02 Polizei, M36793.Bmp
+[/Image]

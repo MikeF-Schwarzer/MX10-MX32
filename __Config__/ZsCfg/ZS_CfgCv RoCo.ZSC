@@ -1,0 +1,412 @@
+//
+//	CV Listen und Sets
+//
+[FileInfo]
+Content=Config.CV
+Version=01.11.00002
+Date=2012.02.29
+Name=RoCo Cv Sets
+[/FileInfo]
+//--------------------------	Roco ICN
+[Config]
+Id=20
+Type=2
+Name=RoCo ICN
+Info=01|Spezialset für Roco ICN
+Dekoder=MX640 (Spezialausführung Roco)
+CV=2|1
+CV=3|6
+CV=4|6
+CV=9|71
+CV=56|141
+CV=112|32
+CV=121|11
+CV=122|32
+CV=146|0
+[/Config]
+//--------------------------	Roco BR01.01 Mauritzius
+[Config]
+Id=21
+Type=2
+Name=RoCo BR01.01
+Info=01|Roco BR01.01 Mauritzius
+Dekoder=MX640 (Spezialausführung Roco)
+CV=2|1
+CV=3|6
+CV=4|6
+CV=9|71
+CV=56|141
+CV=112|32
+CV=121|11
+CV=122|32
+CV=146|0
+[/Config]
+//--------------------------	Roco ÖBB 2045.15
+[Config]
+Id=22
+Type=Set
+Name=RoCo 2045.15
+Info=01|Roco 2045.15
+Dekoder=MX640
+//Fahrzeugadresse (2045 Adresse in CV17+18) 1 - 127 Default = 3
+CV=1|3
+//	Anfahrspannung 1 - 252 Default = 1
+CV=2|5
+//Beschleunigungszeit 0 - 255 Default = 2
+CV=3|2
+//Bremszeit 0 - 255 Default = 1
+CV=4|1
+//Maximalgeschwindigkeit (Default 1 = 255) 0 - 252 Default = 1
+CV=5|140
+//Mittengeschwindigkeit = ¼ bis ½ v. CV5 0 - 252 Default = 1
+CV=6|60
+//55 = HF mitt. AA, 01-99 HF mod. AA, 255-176 NF Default = 55
+CV=9|55
+//Regelungs-Cutoff, 0 = Defaultverlauf der Regelung 0 - 252 Default = 0
+CV=10|0
+//Funktionen im Analogbetrieb, Bit 0 = F1 usw. 0 - 255 Default = 0
+CV=13|0
+//Funktionen im Analogbetrieb, ohne CV 3+4 analog 0 - 127 Default = 64
+CV=14|64
+//Lange Adresse 128 - Default = 0
+CV=17|199
+//Lange Adresse -10239 Default = 0
+CV=18|253
+//Verbundadresse 0 - 127 Default = 0
+CV=19|0
+//Funktionen im Verbundbetrieb, Bit 0 = F1 usw. 0 - 255 Default = 0
+CV=21|0
+//Funktionen F0 vorw., rückw. Im Verbundbetrieb 0 - 3 Default = 0
+CV=22|0
+//Beschleunigungsvariationen 0 - 255 Default = 0
+CV=23|0
+//Bremszeitvariationen 0 - 255 Default = 0
+CV=24|0
+//Positionsabhängiges Anhalten nach Lenz ABC 0, 1 ,2, 3 Default = 0
+CV=27|1
+//RailCom Konfiguration, Channel 1 + 2 ausgesch. 0 - 3 Default = 3
+CV=28|3
+//Grundeinstellungen, Bit 1 + Bit 5 Ein = Wert 2 + 32 0 - 63 Default = 14
+CV=29|34
+//F0 = Licht vorne FLf Default = 1
+CV=33|0
+//F0 = Licht hinten FLr Default = 2
+CV=34|0
+//F1 = kupplung.wav, Kupplungsgeräusch Sample Default = 4
+CV=35|4
+//F2 = kupplung.wav, Kupplungsgeräusch Sample Default = 8
+CV=36|8
+//F3 = Horn_2043_3.wav, Horn hoher Ton Sample Default = 2
+CV=37|2
+//F4 = Horn_2043_4.wav, Horn Zweiklang Sample Default = 4
+CV=38|4
+//F5 = Ansage 2.wav, Abfahrts-Bahnhofsansage Sample Default = 8
+CV=39|8
+//F6 = PfiffAbfahrt.wav, Schaffnerpfiff Sample Default = 16
+CV=40|16
+//F7 = Dieselpumpe.wav Sample Default = 4
+CV=41|4
+//F8 = Bremsenquietschen3.wav, Bremsgeräusch Sample Default = 8
+CV=42|8
+//F9 = Sound EIN / AUS Default = 16
+CV=43|16
+//F10 = Nichts zugeordnet Default = 32
+CV=44|32
+//F11 = Nichts zugeordnet Default = 64
+CV=45|64
+//F12 = Nichts zugeordnet Default = 128
+CV=46|128
+//F13 = Nichts zugeordnet Default = 16
+CV=47|16
+//F14 = Nichts zugeordnet Default = 32
+CV=48|32
+//Signalabhängige Beschleunigung, 40x0.4=16 sek. 0 - 255 Default = 0
+CV=49|40
+//Signalabhängige Bremszeit 0 - 255 Default = 0
+CV=50|0
+//Signalabh.-Geschwindigkeitsb. für Zwischenstufen 0 - 252 Default = 20
+CV=51|20
+//Signalabh.-Geschwindigkeitsbegrenzung für U 0 - 252 Default = 40
+CV=52|40
+//Signalabh.-Geschwindigkeitsb. für Zwischenstufen 0 - 252 Default = 70
+CV=53|70
+//Signalabh.-Geschwindigkeitsbegrenzung für L 0 - 252 Default = 110
+CV=54|110
+//Signalabh.-Geschwindigkeitsb. für Zwischenstufen 0 – 252 Default = 180
+CV=55|150
+//P und I Wert der EMK Lastausgleichsregelung 0 - 199 Default = 55
+CV=56|55
+//Regelungsreferenz in 1/10 Volt, Wert 120 = 12 Volt 0 - 255 Default = 0
+CV=57|120
+//Regelungseinfluss, reduzierte Regelung 0 - 255 Default = 0
+CV=58|150
+//Signalabhängige Reaktionszeit in 1/10 sec. 0 - 255 Default = 5
+CV=59|5
+//Lampen-Helligkeit, reduziert auf 80% 0 - 255 Default = 0
+CV=60|204
+//Spezielle Funktionszuordnung für ZIMO-Decoder 0-7,67,98,99 Default = 0
+CV=61|0
+//Modifizierung der Lichteffekte 0 - 9 Default = 0
+CV=62|0
+//Modifizierung der Lichteffekte oder Nachleuchtdauer des Bremslichtes
+CV=63|0
+//
+CV=64|0
+//Trimmen der Geschwindigkeit bei Vorwärtsfahrt 0 - 255 Default = 0
+CV=66|0
+//Trimmen der Geschwindigkeit bei Rückwärtsfahrt 0 - 255 Default = 0
+CV=95|0
+//Spez. ZIMO Konfigurationsbits, Bit 2 Aus = Wert 0 0 - 255 Default = 4
+CV=112|0
+//Regelungs-Cutoff 0 - 255 Default = 0
+CV=113|0
+//Dimm-Maske 1 Bits 0 - 7 Default = 0
+CV=114|0
+//Kupplungsansteuerung 0 - 99 Default = 0
+CV=115|90
+//Automatisches Abrücken beim Entkuppeln 0-99, 0-199 Default = 0
+CV=116|199
+//Blinken für Funktionsausgänge laut CV 118 0 - 99 Default = 0
+CV=117|0
+//Blink-Maske, Zuordnung der Funktionsausgänge Bits 0 - 7 Default = 0
+CV=118|0
+//Abblend-Maske F6, Zuordnung der Funktionsausg. Bits 0 - 7 Default = 0
+CV=119|0
+//Abblend-Maske F7, Zuordnung der Funktionsausg) Bits 0 - 7 Default = 0
+CV=120|0
+//Exponentielle Beschleunigungskurve 0 - 99 Default = 0
+CV=121|0
+//Exponentielle Bremskurve 0 - 99 Default = 0
+CV=122|0
+//Adaptives Beschleunigungs- und Bremsverfahren 0 - 99 Default = 0
+CV=123|0
+//Rangiertastenfunktionen Bits 0-4, 6 Default = 0
+CV=124|0
+//Effekte auf FLf Lampen vorn Default = 0
+CV=125|0
+//Effekte auf FLr Lampen hinten Default = 0
+CV=126|0
+//Effekte auf FA1 Default = 0
+CV=127|48
+//Effekte auf FA2 Default = 0
+CV=128|48
+//Effekte auf FA3 Default = 0
+CV=129|0
+//Effekte auf FA4 Default = 0
+CV=130|0
+//Effekte auf FA5 Default = 0
+CV=131|0
+//Effekte auf FA6 Default = 0
+CV=132|0
+//FA4 als Achsdetektor oder als Ausgang für Smoke 0 oder 1 Default = 0
+CV=133|0
+//Asymmetrieschwelle für Anhalten durch Lenz ABC 0.1 - 1.4 V Default = 106
+CV=134|106
+//Geschwindigkeitsregelung km/h, Aktivierung usw. 2 - 20 Default = 0
+CV=135|0
+//Geschwindigkeitsregelung km/h, Kontrollzahl Auslesen keine Eichfahrt
+CV=136|128
+//Kennlinie Raucherzeuger, PWM im Stillstand 0 - 255 Default = 0
+CV=137|0
+//Kennlinie Raucherzeuger, PWM bei Fahrt 0 - 255 Default = 0
+CV=138|0
+//Kennlinie Raucherzeuger, PWM Beschleunigung 0 - 255 Default = 0
+CV=139|0
+//Distanzgesteuertes Anhalten, Auswahl der Bremsf. 0 - 255 Default = 0
+CV=140|11
+//Distanzgesteuertes Anhalten, der Bremsweg 0 - 255 Default = 0
+CV=141|8
+//Distanzgest. Anhalten, Komp. Schnellfahrt, ABC 0 - 255 Default = 12
+CV=142|8
+//Distanzgest. Anhalten, Komp. Schnellfahrt, HLU 0 - 255 Default = 0
+CV=143|0
+//Programmier- und Update-Sperren, 0 = keine Bits 6 - 7 Def. = 0 od. 255
+CV=144|0
+//Alternative Methode der Motoransteuerung 0,1,10,11,12 Default = 0
+CV=145|0
+//Motorbremse, 0 = keine Motorbremse 0 - 9 Default = 0
+CV=151|0
+//Dimm-Maske 2 Bits 0 - 5 Default = 0
+CV=152|0
+//Servo-Ausgänge Protokoll 0 - 3 Default = 0
+CV=161|0
+//Servo 1 Endstellung links 0 - 255 Default = 49
+CV=162|49
+//Servo 1 Endstellung rechts 0 - 255 Default = 205
+CV=163|205
+//Servo 1 Mittelstellung 0 - 255 Default = 127
+CV=164|127
+//Servo 1 Umlaufzeit in 1/10 sec., 30 = 3 Sekunden 0 - 255 Default = 30
+CV=165|30
+//Servo 2 Endstellung links 0 - 3 Default = 49
+CV=166|49
+//Servo 2 Endstellung rechts 0 - 255 Default = 205
+CV=167|205
+//Servo 2 Mittelstellung 0 - 255 Default = 127
+CV=168|127
+//Servo 2 Umlaufzeit in 1/10 sec., 30 = 3 Sekunden 0 - 255 Default = 30
+CV=169|30
+//Funktionszuordnung Servo 1, 0 = ausser Betrieb 90 - 93 Default = 0
+CV=181|0
+//Funktionszuordnung Servo 1, 0 = ausser Betrieb 90 - 93 Default = 0
+CV=182|0
+//
+//SOUND
+//
+//Auswahl des Loktyps, Diesellok 1,2,101-2 Einzeldiesellok
+CV=265|101
+//Gesamt-Lautstärke, bis 100 Verzehrungsfrei 0 - 255 Default = 65
+CV=266|65
+//Dampflok: Dampfschlag simulierter Achsdedektor 0 - 255 Default = 70
+CV=267|70
+//Dampflok: echter Achsdedektor = 1 0 - 255 Default = 0
+CV=268|0
+//Dampflok: Betonung Führungsschlag 0 - 255 Default = 0
+CV=269|0
+//Dampflok: noch keine Funktion 0 - 255 Default = ?
+CV=270|0
+//Dampflok: Überlappungseffekt bei Schnellfahrt 0 - 30 Default = 16
+CV=271|16
+//Dampflok: Entwässerungsdauer in 1/10 sec. 0 - 255 Default = 50
+CV=272|50
+//Dampflok: Entwässerungs-Anfahrverzög. 1/10 sec. 0 - 255 Default = 0
+CV=273|0
+//Dampflok: Entwässerungs-Stillstandzeit 1/10 sec. 0 - 255 Default = 30
+CV=274|30
+//Fahrger.-Lautstärke bei unbelasteter Langsamfahrt 0 - 255 Default = 60
+CV=275|200
+//Fahrger.-Lautstärke bei unbelasteter Schnellfahrt 0 - 255 Default = 80
+CV=276|200
+//Abhängigkeit des Fahrgeräusches von Last 0 - 255 Default = 0
+CV=277|0
+//Laständerung Schwellwert 0 - 255 Default = 0
+CV=278|0
+//Laständerung Reaktionszeit 0 - 255 Default = 0
+CV=279|0
+//Lasteinfluss für Dieselloks (0 = kein Einfluss) 0 - 255 Default = 0
+CV=280|0
+//Volles Beschleunigungsgeräusch, 1 = bei 1 Fahrst. 0 - 255 Default = 1
+CV=281|1
+//Dauer des Beschleunigungsgeräusch in 1/10 sec. 0 - 255 Default = 30
+CV=282|30
+//Lautstärke für volles Beschleunigungsgeräusch 0 - 255 Default = 255
+CV=283|255
+//Geräuschreduktion Verzögerung, 1 = bei 1 Fahrst. 0 - 255 Default = 1
+CV=284|1
+//Verzögerung der Geräuschdauer in 1/10 sec. 0 – 255 Default = 30
+CV=285|30
+//Lautstärke bei Verzögerung 20 = leise aber nicht 0 0 - 255 Default = 20
+CV=286|20
+//Schwelle für Bremsquietschen, interne Fahrstufen 0 - 255 Default = 20
+CV=287|60
+//Bremsquietschen Mindestfahrzeit in 1/10 sec. 0 - 255 Default = 50
+CV=288|50
+//E-Lok Thyristorst.: Stufeneffekt der Tonhöhe 1 - 255 Default = 1
+CV=289|1
+//E-Lok Thyristorst.: Tonhöhe bei mittlerer Geschw. 0 - 100 Default = 40
+CV=290|40
+//E-Lok Thyristorst.: Tonhöhe bei max. Geschw. 0 - 100 Default = 100
+CV=291|100
+//E-Lok Thyristorst.: Fahrstufe für mittlere Geschw. 0 - 255 Default = 100
+CV=292|100
+//E-Lok Thyristorst.: Lautstärke bei gleichm. Fahrt 0 - 255 Default = 30
+CV=293|30
+//E-Lok Thyristorst.: Lautstärke bei Beschleunigung 0 - 255 Default = 100
+CV=294|100
+//E-Lok Thyristorst,: Lautstärke bei Verzögerung 0 - 255 Default = 50
+CV=295|50
+//E-Lok: Max. Lautstärke des Motorgeräusches 0 - 255 Default = 100
+CV=296|100
+//E-Lok: Fahrstufe wo hörbares Motorger. beginnt 0 - 255 Default = 30
+CV=297|30
+//E-Lok: Fahrstufe wo volles Motorgeräusch beginnt 0 - 255 Default = 128
+CV=298|128
+//E-Lok: Tonhöhenabhängigkeit von Geschwindigk. 0 - 255 Default = 100
+CV=299|100
+//
+CV=300|0
+//
+CV=301|0
+//75=Messfahrt vorwärts, 76= Messfahrt rückwärts 75 oder 76 Last-Eichfahrt
+CV=302|0
+//EIN / AUS Taste für Fahr- und Zufallsgeräusche 0 - 12 Default = 8
+CV=310|9
+//EIN / AUS Taste für Funktionsgeräusche 0 - 12 Default = 0
+CV=311|9
+//Dampflok: Entwässerungsgeräusch - Taste 0 - 12 Default = 4
+CV=312|0
+//*MUTE* EIN / AUS Taste für Geräusche 0 - 255 Default = 8
+CV=313|0
+//*MUTE* Ein- / Ausblendezeit in 1/10 sec. 0 - 255 Default = 0
+CV=314|0
+//Zufallsgenerator Z1, Mindest-Intervall, 'Zisch.Wav'
+CV=315|20
+//Zufallsgenerator Z1, Höchst-Intervall 0 - 255 Default = 60
+CV=316|40
+//Zufallsgenerator Z1 Abspieldauer, 0 = Sample 1x
+CV=317|0
+//Zufallsgenerator Z2, Mindest-Intervall, 'Dieselpumpe.Wav'
+CV=318|40
+//Zufallsgenerator Z2, Höchst-Intervall 0 - 255 Default = 80
+CV=319|80
+//Zufallsgenerator Z2, Abspieldauer, 0 = Sample 1x
+CV=320|0
+//Zufallsgenerator Z3, Mindest-Intervall
+CV=321|20
+//Zufallsgenerator Z3, Höchst-Intervall 0 - 255 Default = 80
+CV=322|80
+//Zufallsgenerator Z3, Abspieldauer, 0 = Sample 1x
+CV=323|5
+//Zufallsgenerator Z4, Mindest-Intervall
+CV=324|20
+//Zufallsgenerator Z4, Höchst-Intervall 0 - 255 Default = 80
+CV=325|80
+//Zufallsgenerator Z4, Abspieldauer, 0 = Sample 1x
+CV=326|5
+//Zufallsgenerator Z5, Mindest-Intervall
+CV=327|20
+//Zufallsgenerator Z5, Höchst-Intervall 0 - 255 Default = 80
+CV=328|80
+//Zufallsgenerator Z5, Abspieldauer, 0 = Sample 1x
+CV=329|5
+//Zufallsgenerator Z6, Mindest-Intervall
+CV=330|40
+//Zufallsgenerator Z6, Höchst-Intervall 0 - 255 Default = 80
+CV=331|80
+//Zufallsgenerator Z6, Abspieldauer, 0 = Sample 1x
+CV=332|0
+//Zufallsgenerator Z7, Mindest-Intervall
+CV=333|40
+//Zufallsgenerator Z7, Höchst-Intervall 0 - 255 Default = 80
+CV=334|80
+//Zufallsgenerator Z7, Abspieldauer, 0 = Sample 1x
+CV=335|0
+//Zufallsgenerator Z8, Mindest-Intervall
+CV=336|40
+//Zufallsgenerator Z8, Höchst-Intervall 0 - 255 Default = 80
+CV=337|80
+//Zufallsgenerator Z8, Abspieldauer, 0 = Sample 1x
+CV=338|0
+//Schalteingang 1 Abspieldauer 0 - 255 sec. Default = 0
+CV=341|0
+//Schalteingang 2 Abspieldauer 0 - 255 sec. Default = 0
+CV=342|0
+//Schalteingang 3 Abspieldauer, oder Achsdetektor! 0 - 255 sec. Default = 0
+CV=343|0
+//Nachlaufzeit der Motorgeräusche in 1/10 sec. 0 - 255 Default = 0
+CV=344|0
+//Mehrsystemlok: Umschalttaste für Soundwechsel 1 - 19 Default = 0
+CV=345|0
+//E-Lok: Anfahrverzögerung Schaltwerksound 1/10 s 0 - 255 Default = 0
+CV=350|0
+//Diesellok: Rauchventilator-Geschw. bei konstanter Fahrt
+CV=351|128
+//Diesellok: Rauchventilator-Geschw. bei voller Fahrt oder Start
+CV=352|255
+//Dampf- und Dieselloks: Automat. Abschaltung des Rauchgenerators.
+CV=353|0
+//Dampfschlaghäufigkeit bei Fahrstufe 1 1 - 255 Default = 0
+CV=354|0
+//Geschwindigkeit Dampfventilator bei Stillstand 1 - 255 Default = 0
+CV=355|0
+[/Config]

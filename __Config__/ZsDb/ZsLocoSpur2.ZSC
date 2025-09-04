@@ -1,0 +1,578 @@
+//
+[FileInfo]
+Content=ZsDb.Loco
+Name=Mike
+Date=2012.01.01
+[/FileInfo]
+//****************************************
+//	DCC Default
+[Loco]
+TSE=DCC.128
+Addr=3
+Name=DCC Default
+Image=0
+Group=0
+PartNum=
+State=0
+SpeedFwd=0
+SpeedRev=0
+SpeedRng=0
+//----  Functions
+Fx=00|S|I=700
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=709
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	E103 032-9
+[Loco]
+TSE=DCC.128
+Addr=32
+Name=E103 032-9
+Image=6060
+Group=3
+PartNum=
+State=0
+Info=00|Martin Ristau
+SpeedFwd=0
+SpeedRev=0
+SpeedRng=0
+//----  Functions
+Fx=00|S|I=700
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=709
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	V200 046
+[Loco]
+TSE=DCC.128
+Addr=46
+Name=V200 046
+Image=4050
+Group=2
+PartNum=
+State=0
+Info=00|Fritz Eisenhut
+SpeedFwd=0
+SpeedRev=0
+SpeedRng=0
+//----  Functions
+Fx=00|S|I=700
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=709
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	BR 50
+[Loco]
+TSE=DCC.128
+Addr=50
+Name=BR 50
+Image=2107
+Group=1
+PartNum=
+State=0
+Info=00|Werner Hübner
+SpeedFwd=0
+SpeedRev=0
+SpeedRng=0
+//----  Functions
+Fx=00|S|I=700
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=709
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	VT 98, 798 528-6
+[Loco]
+TSE=DCC.128
+Addr=98
+Name=VT 98, 798 528-6
+Image=0
+Group=2
+PartNum=
+State=0
+Info=00|Werner Hübner
+SpeedFwd=0
+SpeedRev=0
+SpeedRng=0
+//----  Functions
+Fx=00|S|I=700
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=709
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	Ge 6/6'
+[Loco]
+TSE=DCC.128
+Addr=413
+Name=Ge 6/6'
+Image=6500
+Group=3
+PartNum=
+State=2
+SpeedFwd=0
+SpeedRev=0
+SpeedRng=0
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=855
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=709
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	V199 892-1
+[Loco]
+TSE=DCC.128
+Addr=891
+Name=V199 892-1
+Image=4012
+Group=2
+PartNum=
+State=0
+SpeedFwd=0
+SpeedRev=0
+SpeedRng=0
+//----  Functions
+Fx=00|S|I=745
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=709
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	V200 070
+[Loco]
+TSE=DCC.128
+Addr=1002
+Name=V200 070
+Image=4050
+Group=2
+PartNum=
+State=0
+Info=00|Wolfgang Rabsahl
+SpeedFwd=0
+SpeedRev=0
+SpeedRng=0
+//----  Functions
+Fx=00|S|I=700
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=709
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	KöF 1006
+[Loco]
+TSE=DCC.128
+Addr=1006
+Name=KöF 1006
+Image=4013
+Group=2
+PartNum=
+State=0
+Info=00|Wolfgang Rabsahl
+SpeedFwd=0
+SpeedRev=0
+SpeedRng=0
+//----  Functions
+Fx=00|S|I=700
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=709
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//-------------------------------
+

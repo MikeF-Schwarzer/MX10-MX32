@@ -1,0 +1,143 @@
+//
+//	CV Listen und Sets
+//
+[FileInfo]
+Content=Config.CV
+Version=01.11.00002
+Date=2012.02.29
+Name=Märklin CV Sets
+[/FileInfo]
+//--------------------------	MX64, Märklin 8350
+[Config]
+Id=13
+Type=2
+Name=MX64, M8350, Maxxon 25260
+Dekoder=MX64
+//
+Info=01|Marklin 8350/SBB Serie 460
+Info=02|Motor-Umbau auf Maxxon 25260
+Info=03|(13 mm Durchmesser) durch SB-Modellbau.
+Info=04|HINWEIS: der verwendetet Motor ist für
+Info=05|den Digitalbetrieb dieses sehr schweren
+Info=06|Fahrzeugs eigentlich etwas unterdimensioniert,
+Info=07|ebenso ist die Schwungmasse extrem klein
+Info=08|ausgefallen; daher gehort diese der Lok zu
+Info=09|den schwierig zu beherrschenden Fahrzeugen;
+Info=10|die Einstellung der CV.s spielt eine großere
+Info=11|Rolle als sonst; es bleibt auch nach Optimierung
+Info=12|ein gewisses Problem bei der Gefälle Fahrt bestehen,
+Info=13|wo das Fahrzeug zum Ruckeln neigt. Das
+Info=14|erzielbare Fahrverhalten, ist mit dem MX620
+Info=15|geringfugig besser als mit dem MX64.
+Info=16|SW-Version 30 (Marz 2007).
+CV=9:61
+CV=56:199
+CV=57:130
+CV=3:3
+CV=123:33
+[/Config]
+//--------------------------	MX620/630, Märklin 8350
+[Config]
+Id=14
+Type=2
+Name=MX620/630, M8350, Umbau Maxxon 25260
+Dekoder=MX620
+CV=9:61
+CV=56:141
+CV=57:120
+CV=3:3
+CV=123:52
+//--------------------------	MX642 MTC, Märklin Polizei
+[Config]
+Id=18
+Type=2
+Name=MX642, M29131, Umbau
+Dekoder=MX642
+//
+Info=01|Marklin Polizei Startset
+Info=02|FA0V: Licht vorne,  ws
+Info=03|FA0H: Licht hinten, ws
+Info=04|FA1:  Licht vorne,  rt
+Info=05|FA2:  Licht hinten, rt
+//Fernlicht
+CV=35:2
+CV=60:100
+CV=114:255
+CV=119:131
+//Licht Hinten Zuordnung (F2)
+CV=36:12
+CV=127:2
+CV=128:1
+//Blaulicht				(F3)
+CV=37:24
+CV=131:20
+CV=132:20
+//Rangierfunktion		(F4)
+CV=39:5
+CV=155:2
+CV=156:2
+//Kupplung
+CV=40:4
+CV=115:83
+CV=129:48
+CV=41:5
+CV=130:48
+[/Config]
+//--------------------------	MX642, BR 151, Märklin 37431
+[Config]
+Id=18
+Type=2
+Name=MX642, M97431
+Dekoder=MX642
+//
+Info=01|Marklin BR 151
+Info=02|FA0V: Licht vorne,  ws
+Info=03|FA0H: Licht hinten, ws
+Info=04|F4:  Rangierfunktion
+//Motoranpassung
+CV=9:99
+CV=56:77
+//Fernlicht
+CV=60:150
+CV=119:131
+//Rangierfunktion
+CV=38:3
+CV=124:3
+CV=155:4
+CV=156:4
+//Soundanpassung
+CV=350:1
+CV=361:20
+CV=363:12
+[/Config]
+//--------------------------	MX642, BR 101, Märklin 37374
+[Config]
+Id=19
+Type=2
+Name=MX642, M37374, Umbau
+Dekoder=MX642
+//
+Info=01|Märklin 12x, BR 101, BR 128
+Info=02|FA0V: Taste F0: Licht vorne,  ws
+Info=03|FA0H: Taste F0: Licht hinten, ws
+Info=04|FA1:  Taste F1: Licht vorne,  rt
+Info=05|FA2:  Taste F1: Licht hinten, rt
+Info=02|FA3:  Taste F2: Fernlicht vorne,  ws
+Info=03|FA4:  Taste F2: Fernlicht hinten, ws
+Info=04|F4:  Rangierfunktion
+//Motoranpassung
+CV=9:88
+CV=56:77
+//Fernlicht
+CV=60:150
+CV=119:131
+//Rangierfunktion
+CV=38:3
+CV=124:3
+CV=155:4
+CV=156:4
+//Soundanpassung
+//CV=350:1
+//CV=361:20
+//CV=363:12
+[/Config]

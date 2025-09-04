@@ -1,0 +1,853 @@
+//
+[FileInfo]
+Content=ZsDb.Panel
+Name=Mike SBF 1
+Date=2013.06.27
+[/FileInfo]
+//****************************************
+//
+//	Panel Id, Name
+//
+[Pnl]
+Id=20
+Name=Mike Schattenbhf. 1
+//
+//	Item Definition
+//	TX='Ger‰t'.'Adresse'.'Anschluﬂ' (Z.B.: MX9, 63.1)
+//	RX='Ger‰t'.'Adresse'.'Anschluﬂ' (Z.B.: MX9, 63.1)
+//	GUI=IconId.Rotate.LED
+//
+//--------------------------------
+//	Row 1
+//--------------------------------
+//	Kurve
+[Item]
+XY=1.1
+RX=MX9.10.0
+GUI=1305.7
+[/Item]
+//	Gerade
+[Item]
+XY=2.1
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=3.1
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=4.1
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=5.1
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=6.1
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=7.1
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=8.1
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=9.1
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=10.1
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Kurve
+[Item]
+XY=11.1
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=12.1
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Kurve
+[Item]
+XY=13.1
+RX=MX9.63.1
+GUI=1305.1
+[/Item]
+//--------------------------------
+//	Row 2
+//--------------------------------
+//	Weiche
+[Item]
+XY=1.2
+TX=DCCb.p.255.3
+RX=MX9.63.2
+GUI=1410.1
+[/Item]
+//	Gerade
+[Item]
+XY=2.2
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=3.2
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=4.2
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=5.2
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=6.2
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=7.2
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=8.2
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=9.2
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=10.2
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=11.2
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=12.2
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Weiche
+[Item]
+XY=13.2
+RX=MX9.63.1
+GUI=1400.1
+[/Item]
+//--------------------------------
+//	Row 3
+//--------------------------------
+//	Weiche
+[Item]
+XY=1.3
+TX=DCCb.p.255.3
+RX=MX9.63.2
+GUI=1410.1
+[/Item]
+//	Gerade
+[Item]
+XY=2.3
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=3.3
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=4.3
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=5.3
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=6.3
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=7.3
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=8.3
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=9.3
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=10.3
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=11.3
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=12.3
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Weiche
+[Item]
+XY=13.3
+RX=MX9.63.1
+GUI=1400.1
+[/Item]
+//--------------------------------
+//	Row 4
+//--------------------------------
+//	Weiche
+[Item]
+XY=1.4
+TX=DCCb.p.255.3
+RX=MX9.63.2
+GUI=1410.1
+[/Item]
+//	Gerade
+[Item]
+XY=2.4
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=3.4
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=4.4
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=5.4
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=6.4
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=7.4
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=8.4
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=9.4
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=10.4
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=11.4
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=12.4
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Weiche
+[Item]
+XY=13.4
+RX=MX9.63.1
+GUI=1400.1
+[/Item]
+//--------------------------------
+//	Row 4
+//--------------------------------
+//	Weiche
+[Item]
+XY=1.5
+TX=DCCb.p.255.3
+RX=MX9.63.2
+GUI=1410.1
+[/Item]
+//	Gerade
+[Item]
+XY=2.5
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=3.5
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=4.5
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=5.5
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=6.5
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=7.5
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=8.5
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=9.5
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=10.5
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=11.5
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=12.5
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Weiche
+[Item]
+XY=13.5
+RX=MX9.63.1
+GUI=1400.1
+[/Item]
+//--------------------------------
+//	Row 6
+//--------------------------------
+//	Weiche
+[Item]
+XY=1.6
+TX=DCCb.p.255.3
+RX=MX9.63.2
+GUI=1410.1
+[/Item]
+//	Gerade
+[Item]
+XY=2.6
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=3.6
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=4.6
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=5.6
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=6.6
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=7.6
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=8.6
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=9.6
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=10.6
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=11.6
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=12.6
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Weiche
+[Item]
+XY=13.6
+RX=MX9.63.1
+GUI=1400.1
+[/Item]
+//--------------------------------
+//	Row 7
+//--------------------------------
+//	Weiche
+[Item]
+XY=1.7
+TX=DCCb.p.255.3
+RX=MX9.63.2
+GUI=1410.1
+[/Item]
+//	Gerade
+[Item]
+XY=2.7
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=3.7
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=4.7
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=5.7
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=6.7
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=7.7
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=8.7
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=9.7
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=10.7
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=11.7
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//	Gerade
+[Item]
+XY=12.7
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Weiche
+[Item]
+XY=13.7
+RX=MX9.63.1
+GUI=1400.1
+[/Item]
+//--------------------------------
+//	Row 8
+//--------------------------------
+//	Gerade
+[Item]
+XY=1.8
+RX=MX9.63.1
+GUI=1300.1
+[/Item]
+//	Gerade
+[Item]
+XY=13.8
+RX=MX9.63.1
+GUI=1300.1
+[/Item]
+//--------------------------------
+//	Row 9
+//--------------------------------
+//	Gerade
+[Item]
+XY=1.9
+RX=MX9.63.1
+GUI=1300.1
+[/Item]
+//--------------------------------
+//	Kurve
+[Item]
+XY=4.9
+RX=MX9.63.1
+GUI=1305.7
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=5.9
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=6.9
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=7.9
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=8.9
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=9.9
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=10.9
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Kurve
+[Item]
+XY=11.9
+RX=MX9.63.1
+GUI=1305.1
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=13.9
+RX=MX9.63.1
+GUI=1300.1
+[/Item]
+//--------------------------------
+//	Row 10
+//--------------------------------
+//	Gerade
+[Item]
+XY=1.10
+RX=MX9.63.1
+GUI=1300.1
+[/Item]
+//--------------------------------
+//	Kurve
+[Item]
+XY=2.10
+RX=MX9.63.1
+GUI=1305.7
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=3.10
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Dreiweg Weiche
+[Item]
+XY=4.10
+RX=MX9.63.1
+GUI=1420.3
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=5.10
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=6.10
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=7.10
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=8.10
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=9.10
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=10.10
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Dreiweg Weiche
+[Item]
+XY=11.10
+RX=MX9.63.1
+GUI=1420.7
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=12.10
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Kurve
+[Item]
+XY=13.10
+RX=MX9.63.1
+GUI=1305.3
+[/Item]
+//--------------------------------
+//	Row 11
+//--------------------------------
+//	Gerade
+[Item]
+XY=1.11
+RX=MX9.63.1
+GUI=1300.1
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=2.11
+RX=MX9.63.1
+GUI=1300.1
+[/Item]
+//--------------------------------
+//	Kurve
+[Item]
+XY=4.11
+RX=MX9.63.1
+GUI=1305.5
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=5.11
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=6.11
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=7.11
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=8.11
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=9.11
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Gerade
+[Item]
+XY=10.11
+RX=MX9.63.1
+GUI=1300.3
+[/Item]
+//--------------------------------
+//	Kurve
+[Item]
+XY=11.11
+RX=MX9.63.1
+GUI=1305.1
+[/Item]
+//
+[/Pnl]

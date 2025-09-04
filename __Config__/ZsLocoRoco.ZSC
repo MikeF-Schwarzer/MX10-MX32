@@ -1,0 +1,103 @@
+//
+//             Lok Datenbank
+//
+[FileInfo]
+Content=ZsDb.Loco
+Name=RoCo
+[/FileInfo]
+//************	BR 80
+[Loco]
+TSE=DCC.128
+Addr=3289
+Name=BR 80
+//--	Lok Info
+PartNum=R:63289
+[/Loco]
+//************	Rh 555.1 der CSD
+[Loco]
+TSE=DCC.128
+Addr=3293
+Name=Rh 555.1 der CSD
+//--	Lok Info
+PartNum=R:63293
+[/Loco]
+//************	BR 24 der DB
+[Loco]
+TSE=DCC.128
+Addr=8210
+Name=BR 24 der DB
+//--	Lok Info
+PartNum=R:68210
+[/Loco]
+//************	Serie 61 der NSB
+[Loco]
+TSE=DCC.128
+Addr=2229
+Name=Serie 61 der NSB
+//--	Lok Info
+PartNum=R:62229
+[/Loco]
+//************	Tw1 der PKP
+[Loco]
+TSE=DCC.128
+Addr=2226
+Name=Serie 61 der NSB
+//--	Lok Info
+PartNum=R:62226
+[/Loco]
+//************	BR 57 der DRG
+[Loco]
+TSE=DCC.128
+Addr=2231
+Name=BR 57 der DRG
+//--	Lok Info
+PartNum=R:62231
+[/Loco]
+//************	BR 74 der DB
+[Loco]
+TSE=DCC.128
+Addr=2290
+Name=BR 74 der DB
+//--	Lok Info
+PartNum=R:62290
+[/Loco]
+//************	BR 64 der DB
+[Loco]
+TSE=DCC.128
+Addr=2206
+Name=BR 64 der DB
+//--	Lok Info
+PartNum=R:62206
+[/Loco]
+//************	BR 420 der DB AG
+[Loco]
+TSE=DCC.128
+Addr=3046
+Name=BR 420 der DB AG
+//--	Lok Info
+PartNum=R:63046
+[/Loco]
+//************	ET 420 der DB AG
+[Loco]
+TSE=DCC.128
+Addr=9045
+Name=ET 420 der DB AG
+//--	Lok Info
+PartNum=R:69045
+[/Loco]
+//************	ICN der SBB mit Sound
+[Loco]
+TSE=DCC.128
+Addr=3151
+Name=ICN der SBB mit Sound
+//--	Lok Info
+PartNum=R:63151
+[/Loco]
+//************	BR 110.1 der DB
+[Loco]
+TSE=DCC.128
+Addr=8350
+Name=BR 110.1 der DB
+//--	Lok Info
+PartNum=R:68350
+[/Loco]

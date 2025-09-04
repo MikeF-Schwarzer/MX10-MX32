@@ -1,0 +1,85 @@
+//
+//	Stein Config
+//
+[FileInfo]
+Content=STEIN.Cfg
+Name=Default Set
+Version=01.01.00000
+Date=2012.05.24
+[/FileInfo]
+//--------------------------	Modul
+[Modul]
+Num=1
+Name=STEIN 1
+MX9Cfg=Master
+[/Modul]
+//--------------------------	Port Config: 1
+[Port]
+Num=1
+MX9=2.3
+//	'1' = Gleisabschnitt
+Type=1
+Min=1
+Max=50
+//	RailCom Rückmeldung Ein, HLU Ein
+BiDi=1
+HLU=1
+Track=47			//	GANUMM=
+BEFORM=1
+HLUFIX=2
+[/Port]
+//
+[Port]
+Modul=0
+Num=2
+Type=1
+Min=1
+Max=50
+//	RailCom Rückmeldung Ein, HLU Aus
+BiDi=1
+HLU=0
+[/Port]
+//
+[Port]
+Modul=0
+Num=3
+Type=1
+Min=1
+Max=50
+//	RailCom Rückmeldung Aus, HLU Aus
+BiDi=0
+HLU=0
+[/Port]
+//	----	Remote Control
+[Port]
+Modul=55
+Num=4
+Type=1
+Min=1
+Max=50
+BiDi=1
+[/Port]
+//
+[Port]
+Modul=0
+Num=5
+Type=1
+Min=1
+Max=50
+BiDi=1
+[/Port]
+//	----	Signal Ausgang
+[Port]
+Modul=0
+Num=6, 7, 8, 9, 10
+//	5V Push/Pull
+Type=10
+[ZSE]
+Step1=6, off
+Wait=5
+Step2=7, on
+Wait=20
+Step6=9, off
+End
+[/ZSE]
+[/Port]

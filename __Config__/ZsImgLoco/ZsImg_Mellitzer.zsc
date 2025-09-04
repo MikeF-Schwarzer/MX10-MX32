@@ -1,0 +1,48 @@
+// ********************
+//    Fahrzeug Bilder
+// ********************
+[FileInfo]
+Content=Image.Loco
+Version=01.01.0001
+Date=2010.12.29
+Name=Mellitzer
+[/FileInfo]
+// ---------- 2016BlOr,(150x50 FW B) --------
+[Image]
+Id=6600.1
+Name=2016BlOr
+Autor=ZOFFI
+Country=AT
+Engine=D
+Type=Loco
+File=6600_01_DI_AT_2016BlOr.bmp
+Info=01|2016BlOr
+[/Image]
+// ---------- 2016BlOr,(279x92 FW B) --------
+[Image]
+Id=6600.2
+Name=2016BlOr
+File=6600_02_DI_AT_2016BlOr.bmp
+[/Image]
+// ---------- 2043BlOr,(150x50 FW B) --------
+[Image]
+Id=6601.1
+Country=AT
+Engine=D
+Name=2043BlOr
+File=6601_01_DI_AT_2043BlOr.bmp
+Type=Loco
+Autor=ZOFFI
+Info=01|2043BlOr
+[/Image]
+// ---------- 2043BlOr,(279x92 FW B) --------
+[Image]
+Id=6601.2
+Country=AT
+Engine=D
+Name=2043BlOr
+File=6601_02_DI_AT_2043BlOr.bmp
+Type=Loco
+Autor=ZOFFI
+Info=01|2043BlOr
+[/Image]

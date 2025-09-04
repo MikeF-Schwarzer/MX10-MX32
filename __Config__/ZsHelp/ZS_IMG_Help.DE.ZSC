@@ -1,0 +1,24 @@
+//
+//	Images, Help
+//
+[FileInfo]
+Content=Image.Help
+Code=DE
+Name=Deutsch
+[/FileInfo]
+//----	FAHR Help
+[Image]
+Id=20
+Type=Help
+Name=FAHR Help
+Autor=ZIMO
+File=Help 0020 FAHR.Bmp
+[/Image]
+//----	E-Mode
+[Image]
+Id=26
+Type=Help
+Name=Help
+Autor=ZIMO
+File=Help 0026 Help E-Mode.Bmp
+[/Image]

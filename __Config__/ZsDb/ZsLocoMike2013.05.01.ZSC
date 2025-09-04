@@ -1,0 +1,3740 @@
+﻿//
+[FileInfo]
+Content=ZsDb.Loco
+Name=Mike
+Date=2012.01.01
+[/FileInfo]
+//****************************************
+//	DCC Default
+[Loco]
+TSE=DCC.128
+Addr=3
+Name=DCC Default
+Image=0
+Group=0
+PartNum=
+State=0
+SpeedFwd=0
+SpeedRev=0
+SpeedRng=0
+//----  Functions
+Fx=00|S|I=700
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=709
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	BR 05 001
+[Loco]
+TSE=DCC.128
+Addr=5
+Name=BR 05 001
+Image=2040
+Group=1
+PartNum=M:37050
+State=2
+SpeedFwd=140
+SpeedRev=140
+SpeedRng=140
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=744
+Fx=02|S|I=800
+Fx=03|S|I=754
+Fx=04|S|I=855
+Fx=05|S|I=856
+Fx=06|S|I=751
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=901
+Fx=11|S|I=900
+Fx=12|S|I=900
+Fx=13|S|I=904
+Fx=14|S|I=857
+Fx=15|S|I=873
+Fx=16|S|I=870
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=145
+Name=MX645P22
+Motor=MX645P22
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	BR 06, Foto
+[Loco]
+TSE=DCC.128
+Addr=6
+Name=BR 06, Foto
+Image=2044
+Group=1
+PartNum=B:40211
+State=0
+SpeedFwd=140
+SpeedRev=140
+SpeedRng=140
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=800
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=70
+Name=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	Kittel, CidT
+[Loco]
+TSE=DCC.128
+Addr=8
+Name=Kittel, CidT
+Image=1008
+Group=1
+PartNum=M:37256
+State=0
+SpeedFwd=80
+SpeedRev=80
+SpeedRng=80
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=800
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=151
+Name=ESU OEM
+Motor=ESU OEM
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	BR 01
+[Loco]
+TSE=DCC.128
+Addr=10
+Name=BR 01
+Image=2021
+Group=1
+PartNum=M:39103
+State=0
+SpeedFwd=140
+SpeedRev=140
+SpeedRng=140
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=800
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	BR 01.01 Öl
+[Loco]
+TSE=DCC.128
+Addr=11
+Name=BR 01.01 Öl
+Image=2023
+Group=1
+PartNum=M:37951
+State=0
+SpeedFwd=140
+SpeedRev=140
+SpeedRng=140
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=800
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	T18
+[Loco]
+TSE=DCC.128
+Addr=18
+Name=T18
+Image=2011
+Group=1
+PartNum=M:37077
+State=0
+Info=00|Umbau
+SpeedFwd=0
+SpeedRev=0
+SpeedRng=0
+//----  Functions
+Fx=00|S|I=700
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=709
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=1
+LightRev=1
+HitchFwd=2
+HitchRev=2
+Modify=00|Umbau offen:
+Modify=01|Dekoder Umbau (MX645..)
+Modify=02|LED Beleuchtung,
+Modify=03|Sound Projekt
+[/Info]
+[/Loco]
+//****************************************
+//	S 3/6 King Ludwig
+[Loco]
+TSE=DCC.128
+Addr=36
+Name=S 3/6 King Ludwig
+Image=1012
+Group=1
+PartNum=M:37182
+State=0
+SpeedFwd=120
+SpeedRev=120
+SpeedRng=120
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=800
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=202
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	BR 44
+[Loco]
+TSE=DCC.128
+Addr=44
+Name=BR 44
+Image=2102
+Group=1
+PartNum=M:
+State=0
+SpeedFwd=100
+SpeedRev=100
+SpeedRng=100
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=800
+Fx=02|S|I=745
+Fx=03|S|I=0
+Fx=04|S|I=704
+Fx=05|S|I=753
+Fx=06|S|I=751
+Fx=07|S|I=772
+Fx=08|S|I=772
+Fx=09|S|I=850
+Fx=10|S|I=773
+Fx=11|S|I=777
+Fx=12|S|I=778
+Fx=13|S|I=779
+Fx=14|S|I=785
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=145
+Name=MX642
+Motor=MX642
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	V60 Werk
+[Loco]
+TSE=DCC.128
+Addr=60
+Name=V60 Werk
+Image=4010
+Group=2
+PartNum=M:37648
+State=2
+SpeedFwd=120
+SpeedRev=120
+SpeedRng=120
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=751
+Fx=02|S|I=759
+Fx=03|S|I=703
+Fx=04|S|I=806
+Fx=05|S|I=806
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=145
+Name=MX645 Draht
+Motor=MX645 Draht
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+Modify=00|Falsches Foto
+[/Info]
+[/Loco]
+//****************************************
+//	Serie-K
+[Loco]
+TSE=DCC.128
+Addr=75
+Name=Serie-K
+Image=1002
+Group=1
+PartNum=M:37059
+State=0
+SpeedFwd=80
+SpeedRev=80
+SpeedRng=80
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=800
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=151
+Name=M?rklin
+Motor=M?rklin
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	BR 78, grün
+[Loco]
+TSE=DCC.128
+Addr=78
+Name=BR 78, grün
+Image=2011
+Group=1
+PartNum=M:33072
+State=0
+SpeedFwd=100
+SpeedRev=100
+SpeedRng=100
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=800
+Fx=02|S|I=702
+Fx=03|S|I=754
+Fx=04|S|I=942
+Fx=05|S|I=753
+Fx=06|S|I=744
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	Gt 2 4x4
+[Loco]
+TSE=DCC.128
+Addr=96
+Name=Gt 2 4x4
+Image=2013
+Group=1
+PartNum=M:37967
+State=0
+SpeedFwd=80
+SpeedRev=80
+SpeedRng=80
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=800
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=151
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	BR 10, Rot
+[Loco]
+TSE=DCC.128
+Addr=100
+Name=BR 10, Rot
+Image=2045
+Group=1
+PartNum=M:37082
+State=0
+SpeedFwd=160
+SpeedRev=160
+SpeedRng=160
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=800
+Fx=02|S|I=745
+Fx=03|S|I=761
+Fx=04|S|I=704
+Fx=05|S|I=753
+Fx=06|S|I=751
+Fx=07|S|I=772
+Fx=08|S|I=772
+Fx=09|S|I=850
+Fx=10|S|I=773
+Fx=11|S|I=777
+Fx=12|S|I=778
+Fx=13|S|I=779
+Fx=14|S|I=785
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	BR 10, Blau
+[Loco]
+TSE=DCC.128
+Addr=101
+Name=BR 10, Blau
+Image=2046
+Group=1
+PartNum=M:37084
+State=3
+SpeedFwd=160
+SpeedRev=160
+SpeedRng=160
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=800
+Fx=02|S|I=745
+Fx=03|S|I=0
+Fx=04|S|I=704
+Fx=05|S|I=753
+Fx=06|S|I=751
+Fx=07|S|I=772
+Fx=08|S|I=772
+Fx=09|S|I=850
+Fx=10|S|I=773
+Fx=11|S|I=777
+Fx=12|S|I=778
+Fx=13|S|I=779
+Fx=14|S|I=785
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=1
+LightRev=2
+HitchFwd=0
+HitchRev=0
+Modify=00|Rechter vorderer 'Kotfl?gel' gebrochen.
+Modify=01|Ersatzteil beschaffen
+[/Info]
+[/Loco]
+//****************************************
+//	E 10 Reihng.
+[Loco]
+TSE=DCC.128
+Addr=110
+Name=E 10 Reihng.
+Image=6010
+Group=3
+PartNum=M:39121
+State=0
+SpeedFwd=120
+SpeedRev=120
+SpeedRng=120
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	E 18
+[Loco]
+TSE=DCC.128
+Addr=118
+Name=E 18
+Image=6005
+Group=3
+PartNum=M:39680
+State=0
+SpeedFwd=120
+SpeedRev=120
+SpeedRng=120
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	Feuerwehr
+[Loco]
+TSE=DCC.128
+Addr=122
+Name=Feuerwehr
+Image=9990
+Group=2
+PartNum=M:29750
+State=3
+SpeedFwd=120
+SpeedRev=120
+SpeedRng=120
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=205
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	Polizei
+[Loco]
+TSE=DCC.128
+Addr=133
+Name=Polizei
+Image=9991
+Group=2
+PartNum=M:29131
+State=2
+Info=00|Optimierung offen
+SpeedFwd=160
+SpeedRev=160
+SpeedRng=160
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=145
+Name=MX645
+Motor=MX
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	E 52
+[Loco]
+TSE=DCC.128
+Addr=152
+Name=E 52
+Image=6015
+Group=3
+PartNum=M:37661
+State=0
+SpeedFwd=120
+SpeedRev=120
+SpeedRng=120
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	Et 65
+[Loco]
+TSE=DCC.128
+Addr=165
+Name=Et 65
+Image=7010
+Group=6
+PartNum=M:
+State=0
+SpeedFwd=80
+SpeedRev=80
+SpeedRng=80
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	Krokodil
+[Loco]
+TSE=DCC.128
+Addr=168
+Name=Krokodil
+Image=6500
+Group=3
+PartNum=R:
+State=0
+SpeedFwd=120
+SpeedRev=120
+SpeedRng=120
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	E 69
+[Loco]
+TSE=DCC.128
+Addr=169
+Name=E 69
+Image=6002
+Group=3
+PartNum=M:37475
+State=0
+SpeedFwd=60
+SpeedRev=60
+SpeedRng=60
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	BR 701 Turm
+[Loco]
+TSE=DCC.128
+Addr=171
+Name=BR 701 Turm
+Image=9992
+Group=2
+PartNum=M:39970
+State=2
+SpeedFwd=60
+SpeedRev=60
+SpeedRng=60
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=70
+Name=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	BR 18.201
+[Loco]
+TSE=DCC.128
+Addr=182
+Name=BR 18.201
+Image=2050
+Group=1
+PartNum=M:37084
+State=0
+SpeedFwd=160
+SpeedRev=160
+SpeedRng=160
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=800
+Fx=02|S|I=745
+Fx=03|S|I=0
+Fx=04|S|I=704
+Fx=05|S|I=753
+Fx=06|S|I=751
+Fx=07|S|I=772
+Fx=08|S|I=772
+Fx=09|S|I=850
+Fx=10|S|I=773
+Fx=11|S|I=777
+Fx=12|S|I=778
+Fx=13|S|I=779
+Fx=14|S|I=785
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	E 91.9
+[Loco]
+TSE=DCC.128
+Addr=191
+Name=E 91.9
+Image=6013
+Group=3
+PartNum=M:39195
+State=0
+SpeedFwd=60
+SpeedRev=60
+SpeedRng=60
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	Xo 2
+[Loco]
+TSE=DCC.128
+Addr=199
+Name=Xo 2
+Image=5600
+Group=5
+PartNum=M:34262
+State=4
+SpeedFwd=120
+SpeedRev=120
+SpeedRng=120
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=206
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=145
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	V 100
+[Loco]
+TSE=DCC.128
+Addr=200
+Name=V 100
+Image=6003
+Group=0
+PartNum=M:36500
+State=0
+SpeedFwd=100
+SpeedRev=100
+SpeedRng=100
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	ICE 2
+[Loco]
+TSE=DCC.128
+Addr=202
+Name=ICE 2
+Image=7002
+Group=6
+PartNum=M:
+State=0
+SpeedFwd=320
+SpeedRev=320
+SpeedRng=320
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	E 103, rt
+[Loco]
+TSE=DCC.128
+Addr=203
+Name=E 103, rt
+Image=6061
+Group=3
+PartNum=M:
+State=0
+SpeedFwd=120
+SpeedRev=120
+SpeedRng=120
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	VT 08.5
+[Loco]
+TSE=DCC.128
+Addr=208
+Name=VT 08.5
+Image=5011
+Group=5
+PartNum=M:39081
+State=0
+SpeedFwd=120
+SpeedRev=120
+SpeedRng=120
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	V 200
+[Loco]
+TSE=DCC.128
+Addr=210
+Name=V 200
+Image=4050
+Group=2
+PartNum=M:30210
+State=0
+SpeedFwd=160
+SpeedRev=160
+SpeedRng=160
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	Rh 1012
+[Loco]
+TSE=DCC.128
+Addr=212
+Name=Rh 1012
+Image=6310
+Group=3
+PartNum=
+State=2
+SpeedFwd=0
+SpeedRev=0
+SpeedRng=0
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=106
+Name=MX645
+Motor=MX645
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	VT 11.5
+[Loco]
+TSE=DCC.128
+Addr=215
+Name=VT 11.5
+Image=5012
+Group=5
+PartNum=M:37605
+State=0
+SpeedFwd=120
+SpeedRev=120
+SpeedRng=120
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=70
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	Rh 1141
+[Loco]
+TSE=DCC.128
+Addr=241
+Name=Rh 1141
+Image=6310
+Group=3
+PartNum=R:
+State=0
+SpeedFwd=120
+SpeedRev=120
+SpeedRng=120
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	Blaue Mauritzius
+[Loco]
+TSE=DCC.128
+Addr=314
+Name=Blaue Mauritzius
+Image=2032
+Group=1
+PartNum=R:69281
+State=0
+SpeedFwd=150
+SpeedRev=150
+SpeedRng=150
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=850
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=70
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	BR 01 Stroml.Rot
+[Loco]
+TSE=DCC.128
+Addr=319
+Name=BR 01 Stroml.Rot
+Image=2030
+Group=1
+PartNum=M:
+State=2
+SpeedFwd=320
+SpeedRev=320
+SpeedRng=320
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=800
+Fx=03|S|I=868
+Fx=04|S|I=855
+Fx=05|S|I=856
+Fx=06|S|I=806
+Fx=07|S|I=869
+Fx=08|S|I=872
+Fx=09|S|I=850
+Fx=10|S|I=901
+Fx=11|S|I=900
+Fx=12|S|I=900
+Fx=13|S|I=870
+Fx=14|S|I=873
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=206
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=70
+Name=MX645
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	Gläserner Zug
+[Loco]
+TSE=DCC.128
+Addr=491
+Name=Gläserner Zug
+Image=7012
+Group=3
+PartNum=M:37580
+State=0
+Info=00|Noch MM2
+SpeedFwd=0
+SpeedRev=0
+SpeedRng=0
+//----  Functions
+Fx=00|S|I=700
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=709
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	BR 52, Kab.Tend.
+[Loco]
+TSE=DCC.128
+Addr=515
+Name=BR 52, Kab.Tend.
+Image=2107
+Group=1
+PartNum=M:37452
+State=0
+SpeedFwd=100
+SpeedRev=100
+SpeedRng=100
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=800
+Fx=02|S|I=744
+Fx=03|S|I=942
+Fx=04|S|I=855
+Fx=05|S|I=856
+Fx=06|S|I=868
+Fx=07|S|I=806
+Fx=08|S|I=873
+Fx=09|S|I=850
+Fx=10|S|I=870
+Fx=11|S|I=869
+Fx=12|S|I=874
+Fx=13|S|I=779
+Fx=14|S|I=857
+Fx=15|S|I=857
+Fx=16|S|I=900
+Fx=17|S|I=903
+Fx=18|S|I=903
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=70
+Name=MX645P22
+Motor=Trommelkolektor
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	BR 51
+[Loco]
+TSE=DCC.128
+Addr=516
+Name=BR 51
+Image=2107
+Group=1
+PartNum=
+State=2
+SpeedFwd=80
+SpeedRev=80
+SpeedRng=80
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=855
+Fx=03|S|I=856
+Fx=04|S|I=881
+Fx=05|S|I=857
+Fx=06|S|I=706
+Fx=07|S|I=868
+Fx=08|S|I=873
+Fx=09|S|I=850
+Fx=10|S|I=903
+Fx=11|S|I=711
+Fx=12|S|I=855
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=869
+Fx=16|S|I=872
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=145
+Name=MX645 Draht
+Motor=MX645 Draht
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=1
+LightRev=0
+HitchFwd=1
+HitchRev=5
+Modify=00|Umbau auf MX645P22
+Modify=02|Offen:
+Modify=03|R?cklicht Wei?/Rot
+Modify=04|F?hrerstandslicht
+[/Info]
+[/Loco]
+//****************************************
+//	BR 53
+[Loco]
+TSE=DCC.128
+Addr=533
+Name=BR 53
+Image=2110
+Group=1
+PartNum=M:37021
+State=4
+SpeedFwd=100
+SpeedRev=100
+SpeedRng=100
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=800
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=106
+Name=MX645
+Motor=MX645
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	BR 55
+[Loco]
+TSE=DCC.128
+Addr=556
+Name=BR 55
+Image=2015
+Group=1
+PartNum=
+State=4
+SpeedFwd=55
+SpeedRev=55
+SpeedRng=55
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=855
+Fx=03|S|I=856
+Fx=04|S|I=806
+Fx=05|S|I=858
+Fx=06|S|I=706
+Fx=07|S|I=868
+Fx=08|S|I=873
+Fx=09|S|I=850
+Fx=10|S|I=903
+Fx=11|S|I=711
+Fx=12|S|I=856
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=869
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=145
+Name=MX645Draht
+Motor=MX645Draht
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=1
+LightRev=1
+HitchFwd=1
+HitchRev=3
+Modify=00|MX645 Draht
+Modify=01|680?F St?tzko,
+Modify=02|LS: 4Ohm, 30x15mm
+Modify=03|----------
+Modify=04|Offen:
+Modify=05|Telex Kupplung
+Modify=06|F?hrerstand Licht
+Modify=07|Licht R?ckw?rts: Wei?/Rot
+[/Info]
+[/Loco]
+//****************************************
+//	Krokodil 13265
+[Loco]
+TSE=DCC.128
+Addr=685
+Name=Krokodil 13265
+Image=6500
+Group=3
+PartNum=R:
+State=2
+Info=00|Simpel Dekoder, wartet auf Umbau
+SpeedFwd=0
+SpeedRev=0
+SpeedRng=0
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=709
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	BR 94 713
+[Loco]
+TSE=DCC.128
+Addr=713
+Name=BR 94 713
+Image=1004
+Group=1
+PartNum=M:37165
+State=0
+SpeedFwd=0
+SpeedRev=0
+SpeedRng=0
+//----  Functions
+Fx=00|S|I=700
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=709
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	DB 101 003-2
+[Loco]
+TSE=DCC.128
+Addr=1013
+Name=DB 101 003-2
+Image=6051
+Group=3
+PartNum=M:
+State=0
+SpeedFwd=0
+SpeedRev=0
+SpeedRng=0
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=744
+Fx=02|S|I=942
+Fx=03|S|I=855
+Fx=04|S|I=856
+Fx=05|S|I=855
+Fx=06|S|I=742
+Fx=07|S|I=806
+Fx=08|S|I=806
+Fx=09|S|I=850
+Fx=10|S|I=857
+Fx=11|S|I=857
+Fx=12|S|I=857
+Fx=13|S|I=901
+Fx=14|S|I=900
+Fx=15|S|I=900
+Fx=16|S|I=901
+Fx=17|S|I=873
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=203
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=145
+Name=MX645
+Motor=MX645
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	Rh 1014
+[Loco]
+TSE=DCC.128
+Addr=1014
+Name=Rh 1014
+Image=6310
+Group=3
+PartNum=R:
+State=0
+SpeedFwd=120
+SpeedRev=120
+SpeedRng=120
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	ÖBB Fahne
+[Loco]
+TSE=DCC.128
+Addr=1116
+Name=ÖBB Fahne
+Image=6300
+Group=3
+PartNum=R:
+State=0
+SpeedFwd=0
+SpeedRev=0
+SpeedRng=0
+//----  Functions
+Fx=00|S|I=745
+Fx=01|S|I=744
+Fx=02|S|I=942
+Fx=03|S|I=751
+Fx=04|S|I=804
+Fx=05|S|I=804
+Fx=06|S|I=742
+Fx=07|S|I=854
+Fx=08|S|I=853
+Fx=09|S|I=850
+Fx=10|S|I=853
+Fx=11|S|I=806
+Fx=12|S|I=873
+Fx=13|S|I=857
+Fx=14|S|I=900
+Fx=15|S|I=900
+Fx=16|S|I=901
+Fx=17|S|I=873
+Fx=18|S|I=880
+Fx=19|S|I=880
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	BR 120
+[Loco]
+TSE=DCC.128
+Addr=1204
+Name=BR 120
+Image=6052
+Group=3
+PartNum=M:37605
+State=2
+SpeedFwd=120
+SpeedRev=120
+SpeedRng=120
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=751
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=853
+Fx=06|S|I=857
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=901
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=145
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	BR 150 124-6
+[Loco]
+TSE=DCC.128
+Addr=1506
+Name=BR 150 124-6
+Image=6054
+Group=3
+PartNum=M:37851
+State=4
+SpeedFwd=0
+SpeedRev=0
+SpeedRng=0
+//----  Functions
+Fx=00|S|I=700
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=709
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=145
+Name=MX645P22
+Motor=MX645P22
+[/Decoder]
+//----  Info
+[Info]
+Port=00|Stirnlicht
+Port=01|Stirnlicht
+Port=02|Spitzenlicht, Fwd.
+Port=03|Spitzenlicht, Rev.
+Port=04|Rot, Rev.
+Port=05|Telex, Fwd.
+Port=06|Telex, Rev.
+Port=07|Rot, Fwd.
+LightFwd=2
+LightRev=2
+HitchFwd=5
+HitchRev=5
+[/Info]
+[/Loco]
+//****************************************
+//	E 151
+[Loco]
+TSE=DCC.128
+Addr=1510
+Name=E 151
+Image=6054
+Group=3
+PartNum=M:39581
+State=4
+SpeedFwd=120
+SpeedRev=120
+SpeedRng=120
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=773
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=742
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	ICN
+[Loco]
+TSE=DCC.128
+Addr=2002
+Name=ICN
+Image=8450
+Group=6
+PartNum=R:
+State=0
+SpeedFwd=320
+SpeedRev=320
+SpeedRng=320
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	Herkules 1
+[Loco]
+TSE=DCC.128
+Addr=2016
+Name=Herkules 1
+Image=4100
+Group=2
+PartNum=R:
+State=0
+SpeedFwd=160
+SpeedRev=160
+SpeedRng=160
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=748
+Fx=04|S|I=0
+Fx=05|S|I=0
+Fx=06|S|I=742
+Fx=07|S|I=773
+Fx=08|S|I=764
+Fx=09|S|I=850
+Fx=10|S|I=782
+Fx=11|S|I=780
+Fx=12|S|I=776
+Fx=13|S|I=787
+Fx=14|S|I=788
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	Herkules 2
+[Loco]
+TSE=DCC.128
+Addr=2017
+Name=Herkules 2
+Image=4100
+Group=2
+PartNum=R:
+State=0
+SpeedFwd=160
+SpeedRev=160
+SpeedRng=160
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=800
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=806
+Fx=05|S|I=806
+Fx=06|S|I=706
+Fx=07|S|I=853
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=872
+Fx=11|S|I=711
+Fx=12|S|I=857
+Fx=13|S|I=901
+Fx=14|S|I=900
+Fx=15|S|I=900
+Fx=16|S|I=904
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=206
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=145
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	BR 185Tx
+[Loco]
+TSE=DCC.128
+Addr=2185
+Name=BR 185Tx
+Image=6056
+Group=3
+PartNum=P:
+State=0
+SpeedFwd=160
+SpeedRev=160
+SpeedRng=160
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	K?F II, ?BB
+[Loco]
+TSE=DCC.128
+Addr=3233
+Name=K?F II, ?BB
+Image=4001
+Group=2
+PartNum=M:
+State=4
+Info=00|Micro Sound
+SpeedFwd=0
+SpeedRev=0
+SpeedRng=0
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=744
+Fx=02|S|I=702
+Fx=03|S|I=806
+Fx=04|S|I=806
+Fx=05|S|I=942
+Fx=06|S|I=742
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=900
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=206
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=145
+Name=MX648
+Motor=MX648
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	Rh 4010
+[Loco]
+TSE=DCC.128
+Addr=4010
+Name=Rh 4010
+Image=7301
+Group=6
+PartNum=R:
+State=0
+SpeedFwd=120
+SpeedRev=120
+SpeedRng=120
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	Blauer Blitz
+[Loco]
+TSE=DCC.128
+Addr=5070
+Name=Blauer Blitz
+Image=5500
+Group=5
+PartNum=P:
+State=0
+SpeedFwd=160
+SpeedRev=160
+SpeedRng=160
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=703
+Fx=04|S|I=942
+Fx=05|S|I=705
+Fx=06|S|I=706
+Fx=07|S|I=707
+Fx=08|S|I=708
+Fx=09|S|I=850
+Fx=10|S|I=710
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=0
+Name=
+Motor=
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=0
+LightRev=0
+HitchFwd=0
+HitchRev=0
+[/Info]
+[/Loco]
+//****************************************
+//	Taurus WLB
+[Loco]
+TSE=DCC.128
+Addr=6420
+Name=Taurus WLB
+Image=6351
+Group=3
+PartNum=P:
+State=2
+SpeedFwd=160
+SpeedRev=160
+SpeedRng=160
+//----  Functions
+Fx=00|S|I=741
+Fx=01|S|I=701
+Fx=02|S|I=702
+Fx=03|S|I=942
+Fx=04|S|I=704
+Fx=05|S|I=705
+Fx=06|S|I=742
+Fx=07|S|I=777
+Fx=08|S|I=777
+Fx=09|S|I=850
+Fx=10|S|I=773
+Fx=11|S|I=711
+Fx=12|S|I=712
+Fx=13|S|I=713
+Fx=14|S|I=714
+Fx=15|S|I=715
+Fx=16|S|I=716
+Fx=17|S|I=717
+Fx=18|S|I=718
+Fx=19|S|I=719
+Fx=20|S|I=720
+Fx=21|S|I=721
+Fx=22|S|I=722
+Fx=23|S|I=723
+Fx=24|S|I=724
+Fx=25|S|I=725
+Fx=26|S|I=726
+Fx=27|S|I=727
+Fx=28|S|I=728
+Fx=29|S|I=729
+Fx=30|S|I=730
+Fx=31|S|I=731
+//----  Tacho
+[Tacho]
+Design=200
+[/Tacho]
+//----  Decoder
+[Decoder]
+Vendor=145
+Name=MX645 Draht
+Motor=MX645 Draht
+[/Decoder]
+//----  Info
+[Info]
+LightFwd=1
+LightRev=1
+HitchFwd=3
+HitchRev=3
+Modify=00|H?chst provisorischer Umbau.
+Modify=01|Offen:
+Modify=02|Umr?stung auf LED Licht vorne/r?ckw?rts
+Modify=03|Rotes R?cklicht, schaltbar
+Modify=04|F?hrerhaus Licht
+[/Info]
+[/Loco]
+//-------------------------------
+
